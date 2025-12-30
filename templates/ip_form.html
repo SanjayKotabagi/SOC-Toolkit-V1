@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>IP Scanning</h2>
+{% if error %}
+  <div class="alert alert-danger">{{ error }}</div>
+{% endif %}
+<form method="post">
+  <div class="mb-3">
+    <label class="form-label">IP address</label>
+    <input type="text" name="ip" class="form-control" placeholder="e.g. 8.8.8.8">
+  </div>
+  <button class="btn btn-primary">Scan</button>
+</form>
+{% endblock %}

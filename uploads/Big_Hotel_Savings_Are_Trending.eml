@@ -1,0 +1,358 @@
+Delivered-To: sanjaymkotabagi@gmail.com
+Received: by 2002:a2e:2ac6:0:b0:37b:8cc1:29ec with SMTP id q189csp89205ljq;
+        Wed, 10 Dec 2025 06:10:19 -0800 (PST)
+X-Google-Smtp-Source: AGHT+IGFyctfsLyVUQyg98D8am/tUUgIHz4XjbHNmJuVVE4wlKNDpEL4G+qerSYjMTGPerEjdpN0
+X-Received: by 2002:a05:6214:5284:b0:87c:1889:6a7f with SMTP id 6a1803df08f44-88863a5ec4emr31694976d6.5.1765375819199;
+        Wed, 10 Dec 2025 06:10:19 -0800 (PST)
+ARC-Seal: i=1; a=rsa-sha256; t=1765375819; cv=none;
+        d=google.com; s=arc-20240605;
+        b=G3+JcBnORHYLqy1i6L4h9FQpPnJP5lH0BN8PvqKIisYJm41o9JkR2cWvM1dPbyI5Jf
+         uffpJrtxWT4uEltDyCdwyVvPToUHmiTD6++TiVFoLKf0AR8IvSAgOZtrnnvdKZUiIkJs
+         RMfqmOVq9d1Wx+rqZbAaxWkE6PEdFbY5HCnkHQFb3jIFkNPQWJAnlJeiPvSVkJzTNc5R
+         ahA1ayuObFm60dsZ7RSoi44zUwizFSSAgL7DpdU8nlAFx0OxXrcDpb5D11UhIc49jPGT
+         2JgF7srv2PUM8L/+SkndjH+TMHmJw8Ch3NPmOGh0pzwZ8rbtW4qUWJC7P6b43bhhJeDK
+         bhww==
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=arc-20240605;
+        h=mime-version:feedback-id:x_delivery:list-unsubscribe
+         :list-unsubscribe-post:message-id:subject:reply-to:from:to:date
+         :dkim-signature:dkim-signature;
+        bh=tk5DQNSHHmFZKf6xPx5d/D9aQdUDE4KhrIhAVxvkjUA=;
+        fh=LGmxWzhOPLixu+qHJ+7qNCj/XV3JXEsAxinQP/aafhc=;
+        b=JdNbeK0gq8+vIIYo84hTQp3jdL21o+48vsHwrZeJD8I9i35Nvm8eBI1l86GJfsqmL/
+         vhSklReM5jhOUUlcSwz5PT7qBq0bzvuD/KmjlgycVa3ZzkKgJU52oHf5dmFmHHGqwbnb
+         s/NP2hc7/8JKwCQhDdGl3Je/Ov/nW9xpD9l87lj5iJuKsvStCqmhLUFAv3P01h7pbU0q
+         uf0ETQU3wkO4VzDQE3KixlEbIU5XddITe9cq6oYVuFCbm51qLmvYKAtWvu6fTPICgRuE
+         8Et3GI5CaFUddHvWj1UQ1YcJitg520w4NCNhZ+cu1hN4p692/QAz3sS0DZ7ZAvymGmb3
+         jnzQ==;
+        dara=google.com
+ARC-Authentication-Results: i=1; mx.google.com;
+       dkim=pass header.i=@easemytrip.com header.s=emt2016 header.b=stXTX4qH;
+       dkim=pass header.i=@ncdelivery01.com header.s=global header.b=twL8ottd;
+       spf=pass (google.com: domain of campaign-easemytripc-16364-8906001-26419428-i-e=gmail.com@bounce.emt.easemytrip.com designates 103.52.181.100 as permitted sender) smtp.mailfrom="campaign-easemytripc-16364-8906001-26419428-i-e=gmail.com@bounce.emt.easemytrip.com";
+       dmarc=pass (p=QUARANTINE sp=QUARANTINE dis=NONE) header.from=easemytrip.com
+Return-Path: <campaign-easemytripc-16364-8906001-26419428-i-e=gmail.com@bounce.emt.easemytrip.com>
+Received: from 100.emt.easemytrip.com (100.emt.easemytrip.com. [103.52.181.100])
+        by mx.google.com with ESMTPS id 6a1803df08f44-8886aa013d6si8313456d6.540.2025.12.10.06.10.18
+        for <sanjaymkotabagi@gmail.com>
+        (version=TLS1_3 cipher=TLS_AES_256_GCM_SHA384 bits=256/256);
+        Wed, 10 Dec 2025 06:10:19 -0800 (PST)
+Received-SPF: pass (google.com: domain of campaign-easemytripc-16364-8906001-26419428-i-e=gmail.com@bounce.emt.easemytrip.com designates 103.52.181.100 as permitted sender) client-ip=103.52.181.100;
+Authentication-Results: mx.google.com;
+       dkim=pass header.i=@easemytrip.com header.s=emt2016 header.b=stXTX4qH;
+       dkim=pass header.i=@ncdelivery01.com header.s=global header.b=twL8ottd;
+       spf=pass (google.com: domain of campaign-easemytripc-16364-8906001-26419428-i-e=gmail.com@bounce.emt.easemytrip.com designates 103.52.181.100 as permitted sender) smtp.mailfrom="campaign-easemytripc-16364-8906001-26419428-i-e=gmail.com@bounce.emt.easemytrip.com";
+       dmarc=pass (p=QUARANTINE sp=QUARANTINE dis=NONE) header.from=easemytrip.com
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
+	d=easemytrip.com; s=emt2016;
+	h=content-type:mime-version:feedback-id:list-unsubscribe:list-unsubscribe-post:
+	 message-id:subject:reply-to:from:to:from:to:subject;
+	bh=tk5DQNSHHmFZKf6xPx5d/D9aQdUDE4KhrIhAVxvkjUA=;
+	b=stXTX4qHFikKBgH5Vvv2+o4oCrtcs5V4eNcOo5q21HpbFG9+rDEBNguSr5WydQE9WyzppAZFEaE30
+	 25R2rwkSim2YvHBm1tfSWzthk/eGSjtWjcR9I2lAFo0/0LuyfAvmGuTSe+Xn0o+pzpo+sTCVlDw2BL
+	 ywpCvA9EAedrqLr0=
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
+	d=ncdelivery01.com; s=global;
+	h=content-type:mime-version:feedback-id:list-unsubscribe:list-unsubscribe-post:
+	 message-id:subject:reply-to:from:to:from:to:subject;
+	bh=tk5DQNSHHmFZKf6xPx5d/D9aQdUDE4KhrIhAVxvkjUA=;
+	b=twL8ottdXPZgAJzSsbxJluNLWwZfoQ6lr2MF3oDhtPy8hsqB/uBr9q50egS1OdrUf6abRwFYdGovc
+	 wbqZQ1hW2q0hMmwtS0+sqWXpiMerWWeb4Hu2mban9O9cZLxna95RSu6Cf8uQHZTW9QzeKyOvJJRe0n
+	 HY/jb1CMP/y7Xz+8=
+Date: Wed, 10 Dec 2025 19:40:18 +0530
+To: sanjaymkotabagi@gmail.com
+From: =?UTF-8?B?RWFzZU15VHJpcA==?= <connect@easemytrip.com>
+Reply-To: =?UTF-8?B?RWFzZU15VHJpcA==?= <connect@easemytrip.com>
+Subject: Big Hotel Savings Are Trending
+Message-ID: <809650885126419428@bounce.emt.easemytrip.com>
+List-Unsubscribe-Post: List-Unsubscribe=One-Click
+List-Unsubscribe: <https://unsub-cee.netcorecloud.net/vtrack?ul=AQRSA1wGB1tFVR4SVgpZVUBdW10WA1UCVFkmU11ZClUdUQlfGU5JUg==&ml=CwtWBFUCBB8JGB4=&sl=cU4pcTBOYDBFNy81SwhdXwseVV8WTFICQFULTURKCkkdUQlfGQI=&clientid=16364&c=000>, <mailto:uns-easemytripc-16364-8906001-26419428-i-83afa4472624748532c56291b808427c@bounce.emt.easemytrip.com?subject=Unsubscribe>
+X-Mailer: NetcoreCloud Mailer
+X_DELIVERY: 16364_8906_1
+Feedback-ID: 8906:16364:20251210151218:nczc
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+	boundary="b1_78188c12e0784dbf31297ef6bee63022"
+
+
+
+
+--b1_78188c12e0784dbf31297ef6bee63022
+Content-Type: text/plain; charset="UTF-8"
+Content-Transfer-Encoding: 7bit
+
+Document    To Book Best Hotel Deals ₹500 Cashback*on Booking Above ₹5000 Flash Salefrom 9PM to 12AM Daily Flat 20% OFF*on 1st Hotel Bookings HOTELPLUS OFFERFlat 20% OFF*on Hotels Post-Flight BookingsEMTSALE DEALUp to 60% OFF*on Stays F&B Offerson Selected HotelsMeal Upgradeswith Special Add-on Offers Star SelectionPremium Hotel at Top PricesStill Waiting?These Deals End At Midnight *T&Cs Apply
+
+
+--b1_78188c12e0784dbf31297ef6bee63022
+Content-Type: text/html; charset="UTF-8"
+Content-Transfer-Encoding: 8bit
+
+<!DOCTYPE html><html lang="en"><head> <meta charset="UTF-8"> <meta name="viewport" content="width=device-width, initial-scale=1.0"> <title>Document</title></head><body style="margin:0; padding:0; font-family:Arial;background-color: #fff;"><div style="display: none; white-space: nowrap; font-size: 1px; line-height: 1px; color: #ffffff; max-height: 0px; max-width: 0px; opacity: 0; overflow: hidden; mso-hide: all;">
+Unlock Up To 60% Off* + Extra Benefits
+&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;
+&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;
+&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;
+&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;
+&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;
+&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;
+&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;
+</div><img border="0" src="https://lnk2.emt.easemytrip.com/vtrack?clientid=16364&ul=
+AQRSA1wGB1tFVR4SVgpZVUBdW10WA1UCVFkmU11ZClUdUQlfGU5JUg==&ml=CwtWBFUCBB8JGFId&sl=cU4pTjBhSTB0MB4NWQ8BGlxdRBwHA0QGXkkSRllITVpcXxoC&c=0000" ><div align="center">
+<table border="0" cellpadding="0" cellspacing="0"><tr align="center"><td><a href="https://lnk2.emt.easemytrip.com/vtrack?clientid=16364&ul=
+AQRSA1wGB1tFVR4SVgpZVUBdW10WA1UCVFkmU11ZClUdUQlfGU5JUg==&ml=CwtWBFUCBB8JGFZUAFcESA==&sl=cU4lTjBhSTB0MB4NWQ8BGlxdRBwHA0QGXkkSRllITVpcXxoC&pp=aG8=&fl=W0YSQhYIGkxYFAtPWQFHV1ZCVUEPA0UXVlMOGlNXDhZFAUlCF1dDClwTTBFfFA==&ext=bmM9dm0mbT04OTA2JnU9W1VOSVFJRF0md3ZpZD0wMDE="  >Click Here</a> to see the web version</td></tr></table></div><center> <table cellspacing="0" cellpadding="0" border="0" align="center" style="width: 580px;border:1px solid #efefef;background-color:#faf5e2;"> <tbody>
+<tr><td style="background-color: #fff;"><a href="https://lnk2.emt.easemytrip.com/vtrack?clientid=16364&ul=
+AQRSA1wGB1tFVR4SVgpZVUBdW10WA1UCVFkmU11ZClUdUQlfGU5JUg==&ml=CwtWBFUCBB8JGFZUAFUKSA==&sl=cU4lTjBhSTB0MB4NWQ8BGlxdRBwHA0QGXkkSRllITVpcXxoC&pp=0&fl=W0YSQhYIGkxOExVPUgVAUVRJREALEhkAXF1J&ext=dXRtX3NvdXJjZT1uZXRjb3JlJnV0bV9tZWRpdW09cHJvbW9fZW1haWwmdXRtX2NhbXBhaWduPV9FbWFpbF8yMDI1MTIxMA=="  style="text-decoration:none;" target="_blank"><img src="https://em.easemytrip.com/b2c/img/easemytrip-logo-2025.gif" width="100%" alt="Book Now with Up to 45% OFF*!" title="EaseMyTrip!" style="display:block; margin: auto;">
+</a></td></tr> <tr><td><a href="https://lnk2.emt.easemytrip.com/vtrack?clientid=16364&ul=
+AQRSA1wGB1tFVR4SVgpZVUBdW10WA1UCVFkmU11ZClUdUQlfGU5JUg==&ml=CwtWBFUCBB8JGFZUAFYDSA==&sl=cU4lTjBhSTB0MB4NWQ8BGlxdRBwHA0QGXkkSRllITVpcXxoC&pp=0&fl=W0YSQhYIGkxOExVPUgVAUVRJREALEhkAXF1JUFVZD0ocQQdaDB9BClQBTwlWDR5HWFxVHQ==&ext=dXRtX3NvdXJjZT1uZXRjb3JlJnV0bV9tZWRpdW09cHJvbW9fZW1haWwmdXRtX2NhbXBhaWduPV9FbWFpbF8yMDI1MTIxMA=="  target="_blank" title="Book Now"><img src="https://em.easemytrip.com/b2c/img/edm-10th-dec-mailer2_01.gif" style="display:block;width:640px"> </a>
+</td></tr><tr><td><p style="margin: 0;padding: 20px 0 0px;color: #000;font-weight: 600;font-size: min(max(26px,4vw),26px);text-align: center;">To Book Best Hotel Deals </p></td></tr><tr><td style=" width: 90%; margin: 0 auto; padding: 20px; display: block;"><table style=" width: 100%; margin: 0 auto; padding-bottom: 9px;">
+<tbody><tr><td style="width: 50%;border: 1px solid #ddd;border-radius: 10px;padding: 8px; text-align: center; background: #fff;"><p style="margin: 0px;"><img src="https://em.easemytrip.com/b2c/img/icon1.png" style="width: 23%;"></p>
+<p style="font-size: 26px;color: #000;font-weight: bold;text-align: center;margin:0px">₹500 Cashback*</p><p style="font-size: 18px;text-align: center;margin: 5px 0 5px 0;">on Booking Above ₹5000</p></td>
+<td style="width:0%">&nbsp;</td><td style="width: 50%;border: 1px solid #ddd;border-radius: 10px;padding: 8px;text-align: center; background: #fff;"><p style="margin: 0px;"><img src="https://em.easemytrip.com/b2c/img/icon2.png" style="width: 23%;"></p>
+<p style="font-size: 26px;color: #000;font-weight: bold;text-align: center;margin:0px">Flash Sale</p><p style="font-size: 18px;font-weight: 500;text-align: center;margin: 5px 0 5px 0;">from <strong>9PM to 12AM</strong>
+Daily </p></td></tr></tbody></table><table style=" width: 100%; margin: 0 auto; padding-bottom: 9px; padding-top: 5px;"><tbody><tr><td style="width: 50%;border: 1px solid #ddd;border-radius: 10px;padding: 8px;text-align: center; background: #fff;"><p style="margin: 0px;">
+<img src="https://em.easemytrip.com/b2c/img/icon3.png" style="width: 23%;"></p><p style="font-size: 26px;color: #000;font-weight: bold;text-align: center;margin:0px">Flat 20% OFF*</p><p style="font-size: 18px;text-align: center;margin: 5px 0 5px 0;">on <b>
+1st</b> Hotel Bookings</p></td><td style="width:0%">&nbsp;</td><td style="width: 50%;border: 1px solid #ddd;border-radius: 10px;padding: 8px;text-align: center; background: #fff;"><p style="margin: 0px;"><img src="https://em.easemytrip.com/b2c/img/icon4.png" style="width: 23%;">
+</p><p style="font-size: 16px;text-align: center;margin: 5px 0 0px 0;font-weight: 600;">HOTELPLUS OFFER</p><p style="font-size: 26px;color: #000;font-weight: bold;text-align: center;margin:0px">Flat 20% OFF*</p>
+<p style="font-size: 15px;text-align: center;margin: 0px 0 5px 0;">on Hotels Post-Flight Bookings</p></td></tr></tbody></table><table style=" width: 100%; margin: 0 auto; padding-bottom: 9px; padding-top: 5px;"><tbody>
+<tr><td style="width: 50%;border: 1px solid #ddd;border-radius: 10px;padding: 8px;text-align: center; background: #fff;"><p style="margin: 0px;"><img src="https://em.easemytrip.com/b2c/img/icon5.png" style="width: 23%;"></p>
+<p style="font-size: 18px;font-weight: bold;text-align: center;margin: 5px 0 5px 0;">EMTSALE DEAL</p><p style="font-size: 26px;color: #000;font-weight: bold;text-align: center;margin:0px">Up to 60% OFF*</p>
+<p style="font-size: 17px;text-align: center;margin:0px">on <b>Stays</b></p></td><td style="width:0%">&nbsp;</td><td style="width: 50%;border: 1px solid #ddd;border-radius: 10px;padding: 8px;text-align: center; background: #fff;"><p style="margin: 0px;">
+<img src="https://em.easemytrip.com/b2c/img/icon6.png" style="width: 23%;"></p><p style="font-size: 26px;color: #000;font-weight: bold;text-align: center;margin:0px">F&amp;B Offers</p><p style="font-size: 18px;text-align: center;margin: 5px 0 0px 0;">on <b>
+Selected Hotels</b></p></td></tr></tbody></table><table style=" width: 100%; margin: 0 auto; padding-bottom: 9px; padding-top: 10px;"><tbody><tr><td style="width: 50%;border: 1px solid #ddd;border-radius: 10px;padding: 8px;text-align: center; background: #fff;"><p style="margin: 0px;">
+<img src="https://em.easemytrip.com/b2c/img/icon7.png" style="width: 23%;"></p><p style="font-size: 26px;color: #000;font-weight: bold;text-align: center;margin:0px">Meal Upgrades</p><p style="font-size: 17px;text-align: center;margin: 5px 0 4px 0;">with Special Add-on <b>
+Offers</b></p></td><td style="width:0%">&nbsp;</td><td style="width: 50%;border: 1px solid #ddd;border-radius: 10px;padding: 8px;text-align: center; background: #fff;"><p style="margin: 0px;"><img src="https://em.easemytrip.com/b2c/img/icon8.png" style="width: 23%;"></p>
+<p style="font-size: 26px;color: #000;font-weight: bold;text-align: center;margin:0px">Star Selection</p><p style="font-size: 16px;text-align: center;margin: 2px 0 5px 0;">Premium Hotel at <b>Top Prices</b>
+</p></td></tr></tbody></table></td></tr><tr><td><p style="margin: 0;padding: 5px 0 0px;color: #000;font-weight: 600;font-size: min(max(26px,4vw),26px);text-align: center;">Still Waiting?</p></td></tr><tr>
+<td><p style="margin: 0 auto;padding: 5px 0 28px;color: #000;font-weight: 500;font-size: min(max(26px,4vw),24px);text-align: center;width: 80%;">These Deals End At Midnight</p></td></tr><tr><td><a href="https://lnk2.emt.easemytrip.com/vtrack?clientid=16364&ul=
+AQRSA1wGB1tFVR4SVgpZVUBdW10WA1UCVFkmU11ZClUdUQlfGU5JUg==&ml=CwtWBFUCBB8JGFZUAFYDSA==&sl=cU4lTjBhSTB0MB4NWQ8BGlxdRBwHA0QGXkkSRllITVpcXxoC&pp=0&fl=W0YSQhYIGkxOExVPUgVAUVRJREALEhkAXF1JUFVZD0ocQQdaDB9BClQBTwlWDR5HWFxVHQ==&ext=dXRtX3NvdXJjZT1uZXRjb3JlJnV0bV9tZWRpdW09cHJvbW9fZW1haWwmdXRtX2NhbXBhaWduPV9FbWFpbF8yMDI1MTIxMA=="  target="_blank" title="Avail Now "><img src="https://em.easemytrip.com/b2c/img/bank-10dec25.png" style="display:block;width: 566px;margin: 0 auto;">
+</a></td></tr><tr><td><p style="margin: 0;font-size: min(max(14px,4vw),12px);padding: 20px 0 10px;text-align: center;font-weight: 400;color:#000;background: #faf5e2;"> *T&amp;Cs Apply </p></td></tr> <tr> <td width="603">
+<table cellpadding="0" cellspacing="0" width="100%" style="background-color: #fff;"><tbody> <tr> <td><img src="https://em.easemytrip.com/b2c/img/whatsup-b2c_01.png" width="100%" style="display:block;"></td>
+<td><a href="https://lnk2.emt.easemytrip.com/vtrack?clientid=16364&ul=
+AQRSA1wGB1tFVR4SVgpZVUBdW10WA1UCVFkmU11ZClUdUQlfGU5JUg==&ml=CwtWBFUCBB8JGFZUAFYCSA==&sl=cU4lTjBhSTB0MB4NWQ8BGlxdRBwHA0QGXkkSRllITVpcXxoC&pp=0&fl=W0YSQhYIGkxODAMVRAVDRBdTX19NAV8CXV4DWB8IUwsKZAdiCgpnFH8HDRYPAmt1V3lkAAM=&ext=dXRtX3NvdXJjZT1uZXRjb3JlJnV0bV9tZWRpdW09cHJvbW9fZW1haWwmdXRtX2NhbXBhaWduPV9FbWFpbF8yMDI1MTIxMA=="  target="_blank" title=" Join EaseMyTrip!"><img src="https://em.easemytrip.com/b2c/img/whatsup-b2c_02.png" width="100%" style="display:block;"></a>
+</td> <td><a href="https://lnk2.emt.easemytrip.com/vtrack?clientid=16364&ul=
+AQRSA1wGB1tFVR4SVgpZVUBdW10WA1UCVFkmU11ZClUdUQlfGU5JUg==&ml=CwtWBFUCBB8JGFZUAFYBSA==&sl=cU4lTjBhSTB0MB4NWQ8BGlxdRBwHA0QGXkkSRllITVpcXxoC&pp=0&fl=W0YSQhYIGkxODAMVRAVDRBdTX19NAV8CXV4DWB8IUwsKZAdnU2NdEgoTFgMDMUZbfkJWADY=&ext=dXRtX3NvdXJjZT1uZXRjb3JlJnV0bV9tZWRpdW09cHJvbW9fZW1haWwmdXRtX2NhbXBhaWduPV9FbWFpbF8yMDI1MTIxMA=="  target="_blank" title=" Join EMTPRO!"><img src="https://em.easemytrip.com/b2c/img/whatsup-b2c_03.png" width="100%" style="display:block;"></a>
+</td></tr> </tbody></table></td></tr> <tr> <td> <table bgcolor="#ffffff" cellpadding="0" cellspacing="0" width="100%" align="center" style="background-color:#fff; padding:15px 15px 0 15px;"> <tbody> <tr> <td>
+<table cellpadding="0" cellspacing="0" width="100%" align="center" style="background-color:#fff;"> <tbody> <tr> <td width="250"> <table cellpadding="0" cellspacing="0" width="100%" style="background-color:#fff;"> <tbody>
+<tr> <td> <img src="https://em.easemytrip.com/b2c/img/new-footer-sec_03.png" width="197" style="display:block;"> </td> </tr> <tr> <td height="10"></td> </tr> <tr> <td> <table cellpadding="0" cellspacing="0" style="background-color:#fff;"> <tbody>
+<tr> <td width="120"> <a href="https://lnk2.emt.easemytrip.com/vtrack?clientid=16364&ul=
+AQRSA1wGB1tFVR4SVgpZVUBdW10WA1UCVFkmU11ZClUdUQlfGU5JUg==&ml=CwtWBFUCBB8JGFZUAFYASA==&sl=cU4lTjBhSTB0MB4NWQ8BGlxdRBwHA0QGXkkSRllITVpcXxoC&pp=0&fl=W0YSQhYIGkxJCAMYGQNcW15cVRwBDVpMQEQJRlUXAklDQUlWAEZUClUX&ext=aWQ9Y29tLmVhc2VteXRyaXAuYW5kcm9pZD91dG1fc291cmNlPW5ldGNvcmUmdXRtX21lZGl1bT1wcm9tb19lbWFpbCZ1dG1fY2FtcGFpZ249X0VtYWlsXzIwMjUxMjEw"  target="_blank"> <img src="https://em.easemytrip.com/b2c/img/new-footer-sec_18.png" width="100%" style="display:block;"></a>
+</td> <td width="120"><a href="https://lnk2.emt.easemytrip.com/vtrack?clientid=16364&ul=
+AQRSA1wGB1tFVR4SVgpZVUBdW10WA1UCVFkmU11ZClUdUQlfGU5JUg==&ml=CwtWBFUCBB8JGFZUAFYHSA==&sl=cU4lTjBhSTB0MB4NWQ8BGlxdRBwHA0QGXkkSRllITVpcXxoC&pp=0&fl=W0YSQhYIGkxQEBcPUhcdVUlAXFdMAVgOHFkIG1FIExZWUxVXCEtBEVAUTwdbDVRcTR1SXQ0JXg1UHw9QAQhWCgMBVgdcBw==&ext=bXQ9OD91dG1fc291cmNlPW5ldGNvcmUmdXRtX21lZGl1bT1wcm9tb19lbWFpbCZ1dG1fY2FtcGFpZ249X0VtYWlsXzIwMjUxMjEw"  target="_blank"> <img src="https://em.easemytrip.com/b2c/img/new-footer-sec_19.png" width="100%" style="display:block;">
+</a> </td> </tr> </tbody> </table> </td> </tr> </tbody> </table> </td> <td width="10%"></td> <td align="right"> <table cellpadding="0" cellspacing="0" width="60%" style="background-color:#fff;"> <tbody> <tr>
+<td align="right"> <img src="https://em.easemytrip.com/b2c/img/new-footer-sec_05.png" width="95" style="display:block;"></td> </tr> <tr> <td height="10"></td> </tr> <tr> <td align="right"> <table cellpadding="0" cellspacing="0" width="100%" style="background-color:#fff;"> <tbody>
+<tr> <td width="30"><a href="https://lnk2.emt.easemytrip.com/vtrack?clientid=16364&ul=
+AQRSA1wGB1tFVR4SVgpZVUBdW10WA1UCVFkmU11ZClUdUQlfGU5JUg==&ml=CwtWBFUCBB8JGFZUAFYGSA==&sl=cU4lTjBhSTB0MB4NWQ8BGlxdRBwHA0QGXkkSRllITVpcXxoC&pp=0&fl=W0YSQhYIGkxOExVPUQVQUVtfX1lMAVgOHHUHR1V1Gm1BWxYd&ext=dXRtX3NvdXJjZT1uZXRjb3JlJnV0bV9tZWRpdW09cHJvbW9fZW1haWwmdXRtX2NhbXBhaWduPV9FbWFpbF8yMDI1MTIxMA=="  target="_blank"><img src="https://em.easemytrip.com/b2c/img/facebook-logo.png" width="95%" style="display: block;"></a>
+</td> <td width="5"></td> <td width="30"><a href="https://lnk2.emt.easemytrip.com/vtrack?clientid=16364&ul=
+AQRSA1wGB1tFVR4SVgpZVUBdW10WA1UCVFkmU11ZClUdUQlfGU5JUg==&ml=CwtWBFUCBB8JGFZUAFYFSA==&sl=cU4lTjBhSTB0MB4NWQ8BGlxdRBwHA0QGXkkSRllITVpcXxoC&pp=0&fl=W0YSQhYIGkxOExVPXgpAQFhXQlMPTFQMXh8DVUNdDkBHQA9CSg==&ext=dXRtX3NvdXJjZT1uZXRjb3JlJnV0bV9tZWRpdW09cHJvbW9fZW1haWwmdXRtX2NhbXBhaWduPV9FbWFpbF8yMDI1MTIxMA=="  target="_blank"><img src="https://em.easemytrip.com/b2c/img/insta-logo.png" width="95%" style="display: block;"></a>
+</td> <td width="5"></td> <td width="30"><a href="https://lnk2.emt.easemytrip.com/vtrack?clientid=16364&ul=
+AQRSA1wGB1tFVR4SVgpZVUBdW10WA1UCVFkmU11ZClUdUQlfGU5JUg==&ml=CwtWBFUCBB8JGFZUAFYESA==&sl=cU4lTjBhSTB0MB4NWQ8BGlxdRBwHA0QGXkkSRllITVpcXxoC&pp=0&fl=W0YSQhYIGkxOExVPTgtGQExSVRwBDVpMUB8jVUNdLkBnQA9CKlRTCloNAw0=&ext=dXRtX3NvdXJjZT1uZXRjb3JlJnV0bV9tZWRpdW09cHJvbW9fZW1haWwmdXRtX2NhbXBhaWduPV9FbWFpbF8yMDI1MTIxMA=="  target="_blank"><img src="https://em.easemytrip.com/b2c/img/youtube-logo.png" width="95%" style="display: block;"></a>
+</td> <td width="5"></td> <td width="30"><a href="https://lnk2.emt.easemytrip.com/vtrack?clientid=16364&ul=
+AQRSA1wGB1tFVR4SVgpZVUBdW10WA1UCVFkmU11ZClUdUQlfGU5JUg==&ml=CwtWBFUCBB8JGFZUAFYLSA==&sl=cU4lTjBhSTB0MB4NWQ8BGlxdRBwHA0QGXkkSRllITVpcXxoC&pp=0&fl=W0YSQhYIGkxNEwsVQwFBGlpfXR0HA0QGXkkSRllI&ext=dXRtX3NvdXJjZT1uZXRjb3JlJnV0bV9tZWRpdW09cHJvbW9fZW1haWwmdXRtX2NhbXBhaWduPV9FbWFpbF8yMDI1MTIxMA=="  target="_blank"><img src="https://em.easemytrip.com/b2c/img/twitter-logo.png" width="95%" style="display: block;"></a>
+</td> </tr> </tbody> </table> </td> </tr> </tbody> </table> </td> </tr> </tbody> </table> </td> </tr> <tr> <td height="15"></td> </tr> <tr> <td style="height:1px; border-top:1px solid #dcdcdc;"></td> </tr>
+<tr> <td height="15"></td> </tr> <tr> <td align="center"> <table cellpadding="0" cellspacing="0" width="100%" align="center" style="background-color:#fff;"> <tbody> <tr> <td width="171"> <img src="https://em.easemytrip.com/b2c/img/new-footer-sec_31.png" width="100%" style="display:block;"> </td>
+<td width="69%" valign="middle" align="right"> <table cellpadding="0" cellspacing="0" style="background-color:#fff;"> <tbody> <tr> <td align="right"><a href="https://lnk2.emt.easemytrip.com/vtrack?clientid=16364&ul=
+AQRSA1wGB1tFVR4SVgpZVUBdW10WA1UCVFkmU11ZClUdUQlfGU5JUg==&ml=CwtWBFUCBB8JGFZUAFYKSA==&sl=cU4lTjBhSTB0MB4NWQ8BGlxdRBwHA0QGXkkSRllITVpcXxoC&pp=0&fl=W0YSQhYIGkxOExVPUgVAUVRJREALEhkAXF1JUlxRBFFHQUhaEV9Z&ext=dXRtX3NvdXJjZT1uZXRjb3JlJnV0bV9tZWRpdW09cHJvbW9fZW1haWwmdXRtX2NhbXBhaWduPV9FbWFpbF8yMDI1MTIxMA=="  target="_blank"><img src="https://em.easemytrip.com/b2c/img/new-footer-sec_24.png" width="43" height="50" style="display:block;">
+</a></td> <td width="6"></td> <td align="right"><a href="https://lnk2.emt.easemytrip.com/vtrack?clientid=16364&ul=
+AQRSA1wGB1tFVR4SVgpZVUBdW10WA1UCVFkmU11ZClUdUQlfGU5JUg==&ml=CwtWBFUCBB8JGFZUAFcDSA==&sl=cU4lTjBhSTB0MB4NWQ8BGlxdRBwHA0QGXkkSRllITVpcXxoC&pp=0&fl=W0YSQhYIGkxOExVPUgVAUVRJREALEhkAXF1JXF9MBlVAHQ==&ext=dXRtX3NvdXJjZT1uZXRjb3JlJnV0bV9tZWRpdW09cHJvbW9fZW1haWwmdXRtX2NhbXBhaWduPV9FbWFpbF8yMDI1MTIxMA=="  target="_blank"><img src="https://em.easemytrip.com/b2c/img/new-footer-sec_26.png" width="45" height="50" style="display:block;"></a>
+</td> <td align="right"><a href="https://lnk2.emt.easemytrip.com/vtrack?clientid=16364&ul=
+AQRSA1wGB1tFVR4SVgpZVUBdW10WA1UCVFkmU11ZClUdUQlfGU5JUg==&ml=CwtWBFUCBB8JGFZUAFcCSA==&sl=cU4lTjBhSTB0MB4NWQ8BGlxdRBwHA0QGXkkSRllITVpcXxoC&pp=0&fl=W0YSQhYIGkxOExVPUgVAUVRJREALEhkAXF1JVkVLTA==&ext=dXRtX3NvdXJjZT1uZXRjb3JlJnV0bV9tZWRpdW09cHJvbW9fZW1haWwmdXRtX2NhbXBhaWduPV9FbWFpbF8yMDI1MTIxMA=="  target="_blank"><img src="https://em.easemytrip.com/b2c/img/new-footer-sec_27.png" width="45" height="50" style="display:block;"></a>
+</td> <td align="right"><a href="https://lnk2.emt.easemytrip.com/vtrack?clientid=16364&ul=
+AQRSA1wGB1tFVR4SVgpZVUBdW10WA1UCVFkmU11ZClUdUQlfGU5JUg==&ml=CwtWBFUCBB8JGFZUAFcBSA==&sl=cU4lTjBhSTB0MB4NWQ8BGlxdRBwHA0QGXkkSRllITVpcXxoC&pp=0&fl=W0YSQhYIGkxOExVPUgVAUVRJREALEhkAXF1JRlFRD05SSxUd&ext=dXRtX3NvdXJjZT1uZXRjb3JlJnV0bV9tZWRpdW09cHJvbW9fZW1haWwmdXRtX2NhbXBhaWduPV9FbWFpbF8yMDI1MTIxMA=="  target="_blank"><img src="https://em.easemytrip.com/b2c/img/new-footer-sec_28.png" width="45" height="50" style="display:block;"> </a>
+</td> <td align="right"><a href="https://lnk2.emt.easemytrip.com/vtrack?clientid=16364&ul=
+AQRSA1wGB1tFVR4SVgpZVUBdW10WA1UCVFkmU11ZClUdUQlfGU5JUg==&ml=CwtWBFUCBB8JGFZUAFcASA==&sl=cU4lTjBhSTB0MB4NWQ8BGlxdRBwHA0QGXkkSRllITVpcXxoC&pp=0&fl=W0YSQhYIGkxOExVPUgVAUVRJREALEhkAXF1JV1FaEBY=&ext=dXRtX3NvdXJjZT1uZXRjb3JlJnV0bV9tZWRpdW09cHJvbW9fZW1haWwmdXRtX2NhbXBhaWduPV9FbWFpbF8yMDI1MTIxMA=="  target="_blank"><img src="https://em.easemytrip.com/b2c/img/new-footer-sec_29.png" width="45" height="50" style="display:block;"> </a>
+</td> </tr> </tbody> </table> </td> </tr> </tbody> </table> </td> </tr> <tr> <td height="15"></td> </tr> <tr> <td style="height:1px;border-top:1px solid #dcdcdc;"></td> </tr> <tr> <td height="15"></td> </tr>
+</tbody> </table> </td> </tr> <tr> <td> <table bgcolor="#ffffff" cellpadding="0" cellspacing="0" width="100%" align="center" style="background-color:#fff; padding:0px;"> <tbody><tr> <td> <table bgcolor="#ffffff" cellpadding="0" cellspacing="0" width="100%" align="center" style="background-color:#fff; padding:0px;"> <tbody>
+<tr> <td align="center"></td> </tr> <tr> <td align="center"><img src="https://em.easemytrip.com/b2c/img/copyright-footer-sec_038.png" width="100%" style="display:block;"></td> </tr> <tr> <td style="height:10px"></td>
+</tr> </tbody></table> </td> </tr> <tr> <td height="10"></td></tr> </tbody></table> </td> </tr> </tbody> </table> </center><br/><p style="font-size: 12px; color: #666; text-align: center;">
+  We have you enjoy receiving news and special offer emails from EasemyTrip
+<br>
+  If you no longer wish to receive these emails, please 
+  <a href="https://lnk2.emt.easemytrip.com/vtrack?clientid=16364&ul=
+AQRSA1wGB1tFVR4SVgpZVUBdW10WA1UCVFkmU11ZClUdUQlfGU5JUg==&ml=CwtWBFUCBB8JGFZUAFcLSA==&sl=cU4zTjBhSTB0MB4NWQ8BGlxdRBwHA0QGXkkSRllITVpcXxoC&pp=0&fl=W0YSQl8dGg9XD1BPUglHGlxRQ1cPG0MRWkBIV19VTFxSQQNfHEZHCkkHTQ==&ext=cD1zbXVuc3ViJm1pZD04OTA2JnVpZD1bVU5JUUlEXSZ3dmlkPTAwMQ==" >click here</a>
+</p>
+
+
+
+<title>
+  <!--<select><select width="1px;">
+  <div class="jd-info">
+  <h1 class="info-position">Modes of payment available at EaseMyTrip for online bookings are:</h1>
+  <p class="info-org">Credit/Debit Cards
+  Visa, Master, Amex, Maestro & RuPay</p>
+  </div>Contact Us,Facebook,Twitter,Youtube,LinkedIn,Instagram
+  <div class="jd-info">
+  <p class="jd-timeVal">By accessing or using this site or using any of its services, you are agreed on terms and conditions mentioned below, including any supplementary guidelines and future modifications.> EaseMyTrip may change, alter or remove any part of these below written Terms and Conditions without any prior notice. All rights and responsibilities of the User and/or EMT with respect to any &mdash;services to be provided&mdash; by EMT will be limited to the range of this agreement. EMT has all the rights to con&mdash;clude the access to any of its services at any point of time, without
+any prior
+notice, for any reason. There are certain products or services to be provided by third party suppliers. Besides this agreement, User has to under&mdash;stand and agreed to the TOS of such suppliers. Such TOS will be&mdash; provided and updated by EMT and shall be considered to be the part of this agreement. The User should read and accept the relevant TOS for the service/ product availed by him. Services of EaseMyTrip are offered to the User on the condition of accepting it without any modification. For removing any doubt, it is clarified&mdash; that by availing the Services of EMT means User
+is agreed to
+this Agreement and the TOS. If User does not agree with any part of it, he should not avail EMT's Services.
+  <span class="label-gold"> </span></p>
+  <p class="time-stamp">NetBan&rsquo;king</p>
+  </div>
+  <div class="jd-info jd-action-panel">User's Liability for the Awareness for This Agr&rsquo;eement
+  &nbsp;</div>
+  <div id="sharePopuphead" class="share-prompt prompt">&nbsp;</div>
+  <div class="similar-job-checkbox">
+  <div id="smjltLink" class="bell-parent">
+  <div id="bellIcon" class="bell">&nbsp;</div>
+  <p class="paragraph ng-link">Wal&rsquo;let</p>
+  </div>
+  </div>
+  <div class="job-details ng-box-pure">
+  <div class="candidate-profile">
+  <div class="row">
+  <div class="col">
+  <p class="head">
+  MobKwik, PhonePe, AmazonPay & Others
+  </p>
+  <p class="value">By using EMT's website and app, User allows EMT and its agents to access third party sites, includ&rsquo;ing Banks and other payment gateways, designated by them or on their behalf to retrieve requested details. While registering, the User should choo&rsquo;se a password and maintain its privacy. The User is comp&rsquo;letely respons&rsquo;ible for any activity held during using the password or account. It is the duty of the User to intimate EMT urgently in written in case of experiencing unau&rsquo;thorized use of the account or other security breaching. EMT will not be
+responsible for any
+loss occurred due to unauthorized use of his passw&mdash;ord or account.
+  </p>
+  </div>
+  <div class="col">
+  <p class="head">
+  UPI </p>
+  <p class="value">
+  <a href="https://lnk2.emt.easemytrip.com/vtrack?clientid=16364&ul=
+AQRSA1wGB1tFVR4SVgpZVUBdW10WA1UCVFkmU11ZClUdUQlfGU5JUg==&ml=CwtWBFUCBB8JGFFYABg=&sl=cU4lTjBhSTB0MB4NWQ8BGlxdRBwHA0QGXkkSRllITVpcXxoC&pp=0&fl=W0YSQhYIGkxOExVPUgVAUVRJREALEhkAXF1J&ext=" ></a> -
+  </p>
+  </div>
+  <div class="col">
+  <p class="head"></p>
+  <p class="value">
+  GooglePay </p>
+  </div>
+  </div>
+  <div class="row">
+  <div class="col">
+  <p class="head">H&mdash;SBC, RBL, ICICI and Other bank for EMI</p>
+  <p class="value">Pay with PayPal</p>
+  </div>
+  <div class="col">
+  <p class="head"></p>
+  <p class="value">He&mdash;re&rsquo;s the e&mdash;xtensive list of crucial documents that every individual needs to submit for tourist visa application processing.
+
+  Tourist Ap&mdash;plication Form
+  Passport photocopies with min&mdash;imum validity of 3 to 6 months and 2 blank pages
+  Travel insurance
+  Valid evid&mdash;ence for finances
+  Accommodation proof
+  Return flight ticket proof
+  Essential civil documents
+  Other supporting documents
+  </p>
+  </div>
+  <div class="col">
+  <p class="head"></p>
+  <p class="value"></p>
+  </div>
+  <a href="https://lnk2.emt.easemytrip.com/vtrack?clientid=16364&ul=
+AQRSA1wGB1tFVR4SVgpZVUBdW10WA1UCVFkmU11ZClUdUQlfGU5JUg==&ml=CwtWBFUCBB8JGFFYABg=&sl=cU4lTjBhSTB0MB4NWQ8BGlxdRBwHA0QGXkkSRllITVpcXxoC&pp=0&fl=W0YSQhYIGkxOExVPUgVAUVRJREALEhkAXF1J&ext=" ></a>
+  </div>
+  <div class="row">
+  In case of yo&mdash;ur use of this we&mdash;bsite, you agree that:
+  </div>
+  </div>
+  <article class="job-description">
+  <section>
+  <p class="heading jdMain">Th&mdash;ere are multiple reasons that can lead to visa rejections. Some of them include:-
+
+  Incomplete App&mdash;lication
+  Violation of Embassy Rules
+  Issu&mdash;es in Passport
+  Not Meeting the Criteria
+  Submission of Incomplete Travel Details
+  Insufficient Trav&mdash;el Insurance
+  Inadequate Amount of Funds
+  Issues in Visa in Interview
+  These are the common r&mdash;easons that can cause visa rejections. Therefore, we highly reco&mdash;mmend you to be very careful and precise while filling your visa applications.
+
+  </p>
+  <p class="heading">
+  You have the legal authority to create an obli&rsquo;gatory legal requirement and enter into these Terms of Use.
+  </p>
+  <div class="paragraph">
+  <div>
+  <p>
+  You will use the website only to m&rsquo;ake lawful bookings for you or other person for whom you are officially approved to do these kinds of bookings. You will also inform other persons about the Terms and Cond&rsquo;ition of the websit
+  </p>
+  <p><strong>You will provide ac&rsquo;curate information about every official document and other important details like name and DOB to the site in case of planning trip with it</strong></p>
+  <p><strong>...</strong></p>
+  <p>
+  In case of any error or mistake in the process of info&rsquo;rmation, you will be solely responsible for the same. </p>
+  <ul>
+  <li></li>
+  <li>
+  All information provided by you to this site should be accurate, updated and complete,
+  </li>
+  <li></li>
+  <li></li>
+  </ul>
+  <p>&nbsp;</p>
+  <div class="jd-info">
+  <div class="jd-info">
+  <p></p>
+  <p><strong>If you have a&rsquo;n account on this site, you are advised to secure it with your login details, including login ID and password. You will be entirely respon&rsquo;sible for any use or misuse of your account.
+  </strong></p>
+  <ul>
+  <li></li>
+  <li></li>
+  <li>
+  EaseMyTrip reserves the right to deny access to its We&rsquo;bsite to anyone, at any time without any notice and for any reason, including, but not restricted to, for the violation of its Terms of Use.
+  </li>
+  <li></li>
+  <li>
+  On transa&rsquo;cting wit&rsquo;h this site, you will receive an e-mail from EaseMyTrip for the status of your transaction. The e-mail will be s&rsquo;ent to the e-mail address provided by you and EaseMyTrip is not responsible for the receipt of the supposed e-mail in your inbox. Be careful in providing right e-mail I'd.
+  </li>
+  </ul>
+  <p><strong>Facts & Fi&rsquo;gures </strong></p>
+  <ul>
+  <li>The customer acknowledges that the SMS sent by EaseMyTri&rsquo;p is an added facility for the convenience of the customers. It is not compu&rsquo;lsory as per the law to provide SMS service alerts to the cus&rsquo;tomers. If you don't receive any SMS for any reason, EaseMyTrip is not liable for the same.</li>
+  <li></li>
+  <li></li>
+  <li></li>
+  <li>
+  This user a&rsquo;greement integrates the terms and conditions for EaseMyTrip (Easy Trip Pl&rsquo;anners Ltd.) and its affiliate companies to provide services to the User(s) looking for purchasing any of the products and/ or services of EMT by using its website or other channels like sales persons, mobile app, custo&rsquo;mer support center, agents, information campaigns etc. User and EMT are referred as 'pa&rsquo;rty' in the agreement while collectively referred as 'par&rsquo;ties'.
+  </li>
+  </ul>
+  <p>&nbsp;</p>
+  </div>
+  <div>&nbsp;</div>
+  </div>
+  </div>
+  </section>
+  </article>
+  <div class="job-description">
+  <p class="heading"></p>
+  <ul class="interlinking-ul">
+  <li class="interlinking-li no-link"><span class="paragraph anchor"></span></li>
+  <li class="interlinking-li no-link"><span class="paragraph anchor"> </span></li>
+  <li class="interlinking-li no-link"><span class="paragraph anchor"> </span></li>
+  </ul>
+  </div>
+  <div class="job-description">
+  <p class="heading"></p>
+  <ul class="interlinking-ul">
+  <li class="interlinking-li no-link"><span class="paragraph anchor"></span></li>
+  <li class="interlinking-li no-link"><span class="paragraph anchor">M&rsquo;any products and services displayed on the Site may not be available for booking in your location or country. So, the reference to any such products and services on the site d&rsquo;oes not imply in your &rsquo;particular geographical location. Products and services also are subje&rsquo;ct to availability and the company is not responsible if any product is unavailable or sold out.</span></li>
+  </ul>
+  </div>
+  <div class="job-description keyword">
+  <p class="heading">You acknow&rsquo;ledge that EaseMyTrip is a conciliator, whic&rsquo;h is not accountable for any 3rd party obligations due to rates, quality, and all ot&rsquo;her instances. You particularly agree that use of the services and the site is at your solitary risk. It is your duty to assess the exactness, comprehensic&rsquo;veness and ex&rsquo;pediency of all advice, opinions, services, merchandise and other information provided on the site. We don't assure that the service will be uninterrupted or error-free.</p>
+  <ul class="interlinking-ul">
+  <li class="interlinking-li"><span class="paragraph anchor white"> </span></li>
+  <li class="interlinking-li"><span class="paragraph anchor white"> </span></li>
+  <li class="interlinking-li"><span class="paragraph anchor white"> </span></li>
+  </ul>
+  </div>
+  <div class="jd-info jd-action-panel sticky-section">&nbsp;</div>
+  </div>
+  </div>
+  <</select>-->
+</title>
+</body></html>
+
+
+
+--b1_78188c12e0784dbf31297ef6bee63022--

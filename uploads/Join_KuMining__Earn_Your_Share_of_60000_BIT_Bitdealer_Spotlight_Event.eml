@@ -1,0 +1,525 @@
+Delivered-To: sanjaymkotabagi@gmail.com
+Received: by 2002:a05:651c:400a:b0:37b:8cc1:29ec with SMTP id 10csp1512568ljl;
+        Mon, 24 Nov 2025 06:40:40 -0800 (PST)
+X-Google-Smtp-Source: AGHT+IE+FowlScOP/nUKif0kkt8nuJ8CHc2ChTbeHTDs9tMWkreux+Pt03G8tAYxhy93heg2rCaj
+X-Received: by 2002:a17:90b:35cc:b0:33b:cfac:d5c6 with SMTP id 98e67ed59e1d1-34733f487f1mr10706326a91.29.1763995239785;
+        Mon, 24 Nov 2025 06:40:39 -0800 (PST)
+ARC-Seal: i=1; a=rsa-sha256; t=1763995239; cv=none;
+        d=google.com; s=arc-20240605;
+        b=Js1qoagxQcY54oWK84Hzo2Cywtnf1dF1f267T8hWuaN0AHFFbuFRdEhy3x64BKvw+9
+         YLl+wcX8RyWAGit2/u906tHyIZm3VD4HB0l1z6I6KOFnXSxTYGwBOK2YyredLlpyq6+f
+         wSUxqhUGR3BUkzi34nRus5ukAUXxCCX3gT46yG7VkblIrcoaDhUYQ+wq3gAHAgq2RyI2
+         S1aze/RT7oRAkvZFioIzSE3PaPlqb6g3C3rF7EeDrydNtbYnb3wcnjy2iVcEzujUUid+
+         xcZr4Q/USSiHvzU6I9UeWZlHfrjVP3PRAwdjqD7k/2jMcnN4ugktVknxyE9SoNNWKwCN
+         HcDw==
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=arc-20240605;
+        h=precedence:list-unsubscribe-post:list-unsubscribe:feedback-id
+         :reply-to:custom_args:sesame_open:mime-version:subject:message-id:to
+         :from:date:sender:dkim-signature;
+        bh=9pSojn1Gvbg7zhdCOZoJXOjZ3YnZHr/6oRbOb1kwocE=;
+        fh=LGmxWzhOPLixu+qHJ+7qNCj/XV3JXEsAxinQP/aafhc=;
+        b=UPeQIab35xjtXhYDSX/NmlXBVUBIsNRZmb4gu3/1jj3V0i5QfrJXGnMoIpEqKNeOw/
+         Qo0++2NIDUXqQp6P2aWNaxtUR8WAWfzkeOkerSmaT9ThnKBVIGoF6Aiz8+yW+rMQdV54
+         2jEeGgWh91V7LmCAMOc0zJLuMr9y2GTA4n2vPNE0mrKdmBcIMcZ9emEBA3QsqiVMofiF
+         dthqoxu9+UblRU14/OFZhaqGQlF6HBx7OC8l2tOeFWJ9f1YgS/7PbIMSQj3xgsGCZVvS
+         CHejKejeoZ6lBEY6i2iNIj08CCfbnA3f8cQKWTsjRST7kmc7phtxjUNOzHiL2LBl/ucZ
+         1HMQ==;
+        dara=google.com
+ARC-Authentication-Results: i=1; mx.google.com;
+       dkim=pass header.i=@campaign-news.com header.s=mail header.b=avwWpfo1;
+       spf=pass (google.com: domain of ku-info@campaign-news.com designates 101.44.172.238 as permitted sender) smtp.mailfrom=ku-info@campaign-news.com;
+       dmarc=pass (p=REJECT sp=REJECT dis=NONE) header.from=campaign-news.com
+Return-Path: <ku-info@campaign-news.com>
+Received: from hwsg1c238.email.engagelab.com (hwsg1c238.email.engagelab.com. [101.44.172.238])
+        by mx.google.com with ESMTPS id d2e1a72fcca58-7c3f096015fsi6855582b3a.626.2025.11.24.06.40.39
+        for <sanjaymkotabagi@gmail.com>
+        (version=TLS1_2 cipher=ECDHE-ECDSA-AES128-GCM-SHA256 bits=128/128);
+        Mon, 24 Nov 2025 06:40:39 -0800 (PST)
+Received-SPF: pass (google.com: domain of ku-info@campaign-news.com designates 101.44.172.238 as permitted sender) client-ip=101.44.172.238;
+Authentication-Results: mx.google.com;
+       dkim=pass header.i=@campaign-news.com header.s=mail header.b=avwWpfo1;
+       spf=pass (google.com: domain of ku-info@campaign-news.com designates 101.44.172.238 as permitted sender) smtp.mailfrom=ku-info@campaign-news.com;
+       dmarc=pass (p=REJECT sp=REJECT dis=NONE) header.from=campaign-news.com
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/simple; d=campaign-news.com;
+ i=@campaign-news.com; q=dns/txt; s=mail; t=1763995237; h=sender : date
+ : from : to : message-id : subject : mime-version : content-type :
+ reply-to : list-unsubscribe : from : list-unsubscribe-post;
+ bh=qen/bP7efsVYElHKug3JncBKQsf4oYNOLkdamxmR+us=;
+ b=avwWpfo1jMr00QsgTNiXU56J5lB3vjf3nUgdt867TnpTZTG4xQqEaM7JCPPn+J+C/bhmd
+ pJ3n+9UbFmkuctMgBF8XGoVi8ltnpzvbBHLqCf3sOGVkSIFqBNllOLLmZ+1Bx+292TVQl2A
+ e7GERNwX+1UQz/JWjfsnUQcy7+sgBjU=
+Sender: ku-info@campaign-news.com
+Received: from web.api (Unknown [127.0.0.1])         by Inbound Server with ESMTPA id 81410D7C-81AB-4298-BB1E-0F0282633FF8.1         envelope-from <ku-info@campaign-news.com> (authenticated bits=0); Mon, 24 Nov 2025 21:34:56 +0800
+Date: Mon, 24 Nov 2025 21:34:56 +0800 (CST)
+From: Kuinfo <ku-info@campaign-news.com>
+To: sanjaymkotabagi@gmail.com
+Message-ID: <1763991296029_106519_15611_8646.sc-10_43_7_149-inbound46@campaign-news.com>
+Subject: =?utf-8?q?Join_KuMining_=26_Earn_Your_Share_of_60=2C000_BIT_=E2=80=94_Bit?=
+ =?utf-8?q?dealer_Spotlight_Event?=
+MIME-Version: 1.0
+Content-Type: multipart/alternative; boundary="----=_Part_1685783_1284372267.1763991296010"
+sesame_open: 3de0be30478255bab0a4c78a5a664774
+custom_args: eyJtZXNzYWdlSWQiOiJiMjQ4ZjcwOC0wZDk0LTRkMzItOTZhMC01ZjkwMjFmNTU4NDkifQ==
+REPLY-TO: Kuinfo <ku-info@campaign-news.com>
+X-ENGAGELAB-UUID: 1763991296029_106519_15611_8646.sc-10_43_7_149-inbound46$sanjaymkotabagi@gmail.com
+X-ENGAGELAB-LOG: 1763991296029_106519_15611_8646.sc-10_43_7_149-inbound46$sanjaymkotabagi@gmail.com#sanjaymkotabagi@gmail.com#808573#106519#0#
+X-ENGAGELAB-NEW: MTc2Mzk5MTI5NjAyOV8xMDY1MTlfMTU2MTFfODY0Ni5zYy0xMF80M183XzE0OS1pbmJvdW5kNDYkc2FuamF5bWtvdGFiYWdpQGdtYWlsLmNvbSNzYW5qYXlta290YWJhZ2lAZ21haWwuY29tIzgwODU3MyMxMDY1MTkjMCM=
+Feedback-ID: 808573:106519:1:sc_cn
+List-Unsubscribe: <mailto:0_808573_1763991296029_106519_15611_8646.sc-10_43_7_149-inbound46@campaign-news.com>, <https://track01.engagelab.com/track/unsubscribe.do?p=eyJ0cmFja19kb21haW4iOiAidHJhY2swMS5lbmdhZ2VsYWIuY29tIiwgInVzZXJfaWQiOiAxMDY1MTksICJ0YXNrX2lkIjogIiIsICJlbWFpbF9pZCI6ICIxNzYzOTkxMjk2MDI5XzEwNjUxOV8xNTYxMV84NjQ2LnNjLTEwXzQzXzdfMTQ5LWluYm91bmQ0NiRzYW5qYXlta290YWJhZ2lAZ21haWwuY29tIiwgInBhZ2VfaWQiOiAtMSwgInNpZ24iOiAiMDk0Njk3OTA3OThmMzNkMzM0NzIzZGQwMzA5YTNhMWEiLCAidXNlcl9oZWFkZXJzIjoge30sICJsYWJlbCI6IDAsICJjdXN0b21fYXJncyI6IHsibWVzc2FnZUlkIjogImIyNDhmNzA4LTBkOTQtNGQzMi05NmEwLTVmOTAyMWY1NTg0OSJ9LCAicmVhbF90eXBlIjogIiIsICJuZXRlYXNlIjogImZhbHNlIiwgIm91dF9pcCI6ICIxMDEuNDQuMTcyLjIzOCIsICJjb250ZW50X3R5cGUiOiAiIiwgInJlY2VpdmVyIjogInNhbmpheW1rb3RhYmFnaUBnbWFpbC5jb20iLCAibWFpbGxpc3RfaWQiOiAwLCAib3ZlcnNlYXMiOiAiIiwgImNhdGVnb3J5X2lkIjogODA4NTczLCAib3V0X3Bvb2xfaWQiOiAxNTh9>
+List-Unsubscribe-Post: List-Unsubscribe=One-Click
+Precedence: bulk
+
+
+------=_Part_1685783_1284372267.1763991296010
+Content-Type: text/html; charset="UTF-8"
+Content-Transfer-Encoding: quoted-printable
+
+<style>
+    @import 'https://assets.staticimg.com/natasha/npm/@kux/font/css.css';
+  </style>
+<style>
+    .responsive-padding {
+      padding: 0 12px;
+    }
+
+    .responsive-padding table:not([cellpadding]) td,
+    .responsive-padding table:not([cellpadding]) th {
+      padding: unset;
+    }
+
+    @media screen and (max-width: 600px) {
+      .responsive-padding {
+        padding: 0 12px !important;
+      }
+
+      .responsive-header,
+      .responsive-footer {
+        display: none;
+        height: 0;
+        display: none !important;
+        height: 0 !important;
+      }
+    }
+  </style>
+<div style=3D"background-color: #f3f3f3; font-family: Roboto, 'PingFangSC-R=
+egular', sans-serif, Arial;">
+<div class=3D"responsive-padding" style=3D"max-width: 576px; margin: 0 auto=
+; height: 3px; min-height: 3px; max-height: 3px; background-color: #01bc8d;=
+ padding: 0 12px;">&nbsp;</div>
+<div class=3D"responsive-padding" style=3D"margin: 0 auto; max-width: 576px=
+; background-color: #ffffff; padding: 0 12px;">
+<table style=3D"border-spacing: 0; border: 0;" border=3D"0" align=3D"center=
+">
+<tbody>
+<tr>
+<td style=3D"padding: 0; margin: 0; vertical-align: top; text-align: left;"=
+ align=3D"left">
+<table style=3D"max-width: 576px; width: 100%; margin: 0 auto; border-spaci=
+ng: 0;" border=3D"0" align=3D"center">
+<tbody>
+<tr>
+<td style=3D"text-align: left;" align=3D"left"><img style=3D"width: 114px; =
+height: 26px; margin-top: 24px; margin-bottom: 24px; object-fit: cover; dis=
+play: block;" src=3D"https://assets.staticimg.com/cms/media/42SMSB4Pi9leG8N=
+qwZ5guFuhUuF8IUlwMtiyQd2PE.png" width=3D"114" height=3D"26"></td>
+</tr>
+</tbody>
+</table>
+
+<table style=3D"background-color: #fff; color: #000; max-width: 576px; marg=
+in: 0 auto; width: 100%;" border=3D"0" align=3D"center">
+<tbody>
+<tr>
+<td class=3D"pad" style=3D"width: 100%; padding-right: 0; padding-left: 0;">
+<div style=3D"width: 100%;"><img style=3D"display: block; height: 321px; bo=
+rder: 0px; width: 570px;" title=3D"Image" src=3D"https://assets.staticimg.c=
+om/cms/media/D4JVPE70RPxhheEBH2D5dVE5SHZGttI5zN7voCVkB.jpg" alt=3D"Image" w=
+idth=3D"600"></div>
+</td>
+</tr>
+</tbody>
+</table>
+<table style=3D"background-color: #fff; color: #000; max-width: 576px; marg=
+in: 0 auto;" border=3D"0" align=3D"center">
+<tbody>
+<tr>
+<td class=3D"column column-1" style=3D"font-weight: 400; text-align: left; =
+padding-bottom: 28px; padding-top: 28px; vertical-align: top; border: 0;" w=
+idth=3D"100%">
+<table class=3D"text_block block-1" style=3D"word-break: break-word; border=
+-spacing: 0px; height: 23px;" border=3D"0" width=3D"100%">
+<tbody>
+<tr style=3D"height: 23px;">
+<td class=3D"pad" style=3D"padding-left: 20px; padding-right: 20px;">
+<div style=3D"font-family: Roboto, 'PingFangSC-Regular', sans-serif, Arial;=
+">
+<div class=3D"" style=3D"font-size: 12px; font-family: Roboto, 'PingFangSC-=
+Regular', sans-serif, Arial; mso-line-height-alt: 18px; line-height: 1.5;">
+<p style=3D"margin: 0; text-align: center; font-size: 12px; mso-line-height=
+-alt: 18px; line-height: 1;"><strong><span style=3D"font-size: 22px; color:=
+ #1d1d1d;">KuMinning Airdrop Campaign</span></strong></p>
+</div>
+</div>
+</td>
+</tr>
+</tbody>
+</table>
+<table class=3D"text_block block-2" style=3D"word-break: break-word; border=
+-spacing: 0;" border=3D"0" width=3D"100%">
+<tbody>
+<tr>
+<td class=3D"pad" style=3D"padding-top: 12px;">
+<div style=3D"font-family: Roboto, 'PingFangSC-Regular', sans-serif, Arial;=
+">
+<div class=3D"" style=3D"font-size: 12px; text-align: center; font-family: =
+Roboto, 'PingFangSC-Regular', sans-serif, Arial; mso-line-height-alt: 18px;=
+ color: #989898; line-height: 1.5;">
+<div data-page-id=3D"Bl5OdzCFioQuNNxH2TIlVSJHgOh" data-lark-html-role=3D"ro=
+ot" data-docx-has-block-data=3D"false">
+<div class=3D"ace-line ace-line old-record-id-AeSadcNFKoH348x5PuMlOft4g3e" =
+style=3D"text-align: left;"><span style=3D"color: #000000;">Dear KuMiner,</=
+span></div>
+<div class=3D"ace-line ace-line old-record-id-H4QTd9RPUowXPgxVD8kl6Mosgyg" =
+style=3D"text-align: left;"><span style=3D"color: #000000;">We&rsquo;re exc=
+ited to announce the <strong>KuMining x Bitdealer IEO Event</strong>, where=
+ both new and existing users can earn their share of <strong>60,000 BIT</st=
+rong> simply by purchasing real BTC &amp; DOGE cloud hashrate.</span></div>
+<div class=3D"ace-line ace-line old-record-id-JAvtdX3iYoDg16xDrCPlkdkug1b" =
+style=3D"text-align: left;"><span style=3D"color: #000000;"><strong>Join Ku=
+Mining and Buy Hashrate &mdash; Share 60,000 BIT!</strong> </span></div>
+<div class=3D"ace-line ace-line old-record-id-JAvtdX3iYoDg16xDrCPlkdkug1b" =
+style=3D"text-align: left;"><span style=3D"color: #000000;"><strong>Real BT=
+C &amp; DOGE hashrate &mdash; participate to earn rewards.</strong> </span>=
+</div>
+<div class=3D"ace-line ace-line old-record-id-JAvtdX3iYoDg16xDrCPlkdkug1b" =
+style=3D"text-align: left;"><span style=3D"color: #000000;"><strong>Event P=
+eriod:</strong><em> 11.24, 17:00 UTC+8 &ndash; 11.27, 12:00 UTC+8</em></spa=
+n></div>
+</div>
+</div>
+</div>
+</td>
+</tr>
+</tbody>
+</table>
+<table class=3D"button_block block-3" style=3D"border-spacing: 0;" border=
+=3D"0" width=3D"100%">
+<tbody>
+<tr>
+<td class=3D"pad" style=3D"padding-top: 20px; text-align: center;">
+<div class=3D"alignment"><a style=3D"display: inline-block; height: 44px; p=
+adding: 0 40px; border-radius: 44px; background-color: #01bc8d; color: whit=
+e; font-size: 16px; font-family: Roboto, 'PingFangSC-Regular', sans-serif, =
+Arial; font-weight: 600; line-height: 44px; word-wrap: break-word; text-dec=
+oration: none;" href=3D"https://www.kucoin.com/campaigns/KuMining_BIT_Token=
+_Airdrop" target=3D"_blank" rel=3D"noopener">&nbsp;Join Now</a></div>
+</td>
+</tr>
+</tbody>
+</table>
+</td>
+</tr>
+<tr>
+<td style=3D"font-weight: 400; text-align: left; padding-bottom: 28px; padd=
+ing-top: 28px; vertical-align: top; border: 0px;">
+<div style=3D"font-family: Roboto, 'PingFangSC-Regular', sans-serif, Arial;=
+">
+<div class=3D"" style=3D"font-size: 12px; font-family: Roboto, 'PingFangSC-=
+Regular', sans-serif, Arial; mso-line-height-alt: 18px; line-height: 1.5;">
+<div data-page-id=3D"Bl5OdzCFioQuNNxH2TIlVSJHgOh" data-lark-html-role=3D"ro=
+ot" data-docx-has-block-data=3D"false">
+<h2 class=3D"heading-2 ace-line old-record-id-Wu8HdR5qVoPfhJx4q8HlLAzTg2G">=
+<strong>=F0=9F=94=A5 Event 1: New User Exclusive &mdash; Share 40,000 BIT</=
+strong></h2>
+<div class=3D"ace-line ace-line old-record-id-G10LdFXkxoXkGxxP773lGH6ygQf">=
+During the event period, all new KuMining users who place their <strong>fir=
+st-ever</strong> cloud mining hashrate order will share a prize pool of <st=
+rong>40,000 BIT</strong>.</div>
+<div class=3D"ace-line ace-line old-record-id-TQyTdtzCeo0fz3xD2DmltlkVgOg">=
+<strong>Rules:</strong></div>
+<ol class=3D"list-number1">
+<li class=3D"ace-line ace-line old-record-id-TUdld5CzGoGcJaxN1solcbPWgNg" d=
+ata-list=3D"number">
+<div>All users purchasing KuMining cloud mining for the first time are elig=
+ible &mdash; no registration-time limit.</div>
+</li>
+<li class=3D"ace-line ace-line old-record-id-KK4Id8PrYoSLGHxQKSklAiJggVf" d=
+ata-list=3D"number">
+<div>Rewards will be distributed proportionally based on each user&rsquo;s =
+total purchase amount during the event period.</div>
+</li>
+<li class=3D"ace-line ace-line old-record-id-KK4Id8PrYoSLGHxQKSklAiJggVf" d=
+ata-list=3D"number"><strong>Reward Formula:</strong> <em>Individual BIT Rew=
+ard =3D (User&rsquo;s Total Purchase Amount / Total Purchase Amount of All =
+Eligible Users) &times; 40,000 BIT</em></li>
+</ol>
+</div>
+<div data-page-id=3D"Bl5OdzCFioQuNNxH2TIlVSJHgOh" data-lark-html-role=3D"ro=
+ot" data-docx-has-block-data=3D"false">
+<h2 class=3D"heading-2 ace-line old-record-id-OgyJdLDpioykbExtISTlsuI0gsb">=
+<strong>=E2=9A=A1 Event 2: Returning Users &mdash; Share 20,000 BIT</strong=
+></h2>
+<div class=3D"ace-line ace-line old-record-id-JzDVdvvWYoTruTxPAezlas1ggbf">=
+Existing KuMining users who repurchase any cloud mining hashrate product du=
+ring the event will share a total pool of <strong>20,000 BIT</strong>.</div>
+<div class=3D"ace-line ace-line old-record-id-NPrddDUJOoVabuxKpj1lQHiKgbh">=
+<strong>Rules:</strong></div>
+<ol class=3D"list-number1">
+<li class=3D"ace-line ace-line old-record-id-XpEWdthmIoSJyKxaVtOlHPCcghd" d=
+ata-list=3D"number">
+<div>Eligible users must have purchased any KuMining cloud mining product a=
+t least once before the event period.</div>
+</li>
+<li class=3D"ace-line ace-line old-record-id-KtBndlJ2Wopo2ax25DzlyFYlgJh" d=
+ata-list=3D"number">
+<div>Rewards will be distributed proportionally based on each user&rsquo;s =
+total purchase amount during the event period.</div>
+</li>
+<li class=3D"ace-line ace-line old-record-id-KtBndlJ2Wopo2ax25DzlyFYlgJh" d=
+ata-list=3D"number">
+<div><strong>Reward Formula:</strong> <em>Individual BIT Reward =3D (User&r=
+squo;s Total Purchase Amount / Total Purchase Amount of All Eligible Users)=
+ &times; 20,000 BIT</em></div>
+</li>
+</ol>
+</div>
+<div data-page-id=3D"Bl5OdzCFioQuNNxH2TIlVSJHgOh" data-lark-html-role=3D"ro=
+ot" data-docx-has-block-data=3D"false">
+<div class=3D"ace-line ace-line old-record-id-RP8MdBfquoudr2xAtq2lRPcqgrg">=
+If you have any questions, feel free to contact our support team.</div>
+<div class=3D"ace-line ace-line old-record-id-SWyDdT7dbo4ABHxFn08lQZ7Pg0f">=
+Join now and claim your share of BIT!</div>
+<div class=3D"ace-line ace-line old-record-id-Pn1YdA0oXoHWs0x4dOplOUiagtb">=
+Best regards, <strong>The KuMining Team</strong></div>
+</div>
+<p style=3D"margin: 0; text-align: center; font-size: 12px; mso-line-height=
+-alt: 18px; line-height: 1;"><strong><span style=3D"font-size: 22px; color:=
+ #1d1d1d;">&nbsp;</span></strong></p>
+</div>
+</div>
+</td>
+</tr>
+</tbody>
+</table>
+<table style=3D"background-color: #fff; color: #000; max-width: 576px; marg=
+in: 0 auto;" border=3D"0" align=3D"center">
+<tbody>
+<tr>
+<td class=3D"column column-1" style=3D"font-weight: 400; text-align: left; =
+padding-bottom: 0px; vertical-align: top; border: 0;" width=3D"100%">
+<table class=3D"text_block block-1" style=3D"word-break: break-word; border=
+-spacing: 0;" border=3D"0" width=3D"100%">
+<tbody>
+<tr>
+<td class=3D"pad" style=3D"line-height: 1;" align=3D"center"><span style=3D=
+"font-size: 24px;"><strong><span style=3D"font-size: 22px; color: #000;">Qu=
+estions?</span></strong></span></td>
+</tr>
+</tbody>
+</table>
+<table class=3D"text_block block-2" style=3D"word-break: break-word; border=
+-spacing: 0;" border=3D"0" width=3D"100%">
+<tbody>
+<tr>
+<td class=3D"pad" style=3D"padding-top: 12px;">
+<div style=3D"font-family: Roboto, 'PingFangSC-Regular', sans-serif, Arial;=
+">
+<div class=3D"" style=3D"font-size: 12px; text-align: center; font-family: =
+Roboto, 'PingFangSC-Regular', sans-serif, Arial; mso-line-height-alt: 18px;=
+ color: #989898; line-height: 1.5;">
+<p style=3D"margin: 0; mso-line-height-alt: 27px;"><span style=3D"font-size=
+: 14px;">Just reply to this email and we&rsquo;ll get right back to you!</s=
+pan></p>
+</div>
+</div>
+</td>
+</tr>
+</tbody>
+</table>
+<table class=3D"text_block block-4" style=3D"word-break: break-word; border=
+-spacing: 0;" border=3D"0" width=3D"100%">
+<tbody>
+<tr>
+<td class=3D"pad" style=3D"padding-top: 8px; padding-bottom: 28px;">
+<div style=3D"font-family: Roboto, 'PingFangSC-Regular', sans-serif, Arial;=
+">
+<div class=3D"" style=3D"font-size: 12px; font-family: Roboto, 'PingFangSC-=
+Regular', sans-serif, Arial; mso-line-height-alt: 21.6px; color: #989898; l=
+ine-height: 1.8;">
+<p style=3D"margin: 0; font-size: 14px; text-align: center; mso-line-height=
+-alt: 25.2px;"><span style=3D"font-size: 14px;">Find more answers in our <a=
+ style=3D"color: #01bc8d;" title=3D"example" href=3D"Example Domain" target=
+=3D"_blank" rel=3D"noopener">Help Center</a></span></p>
+</div>
+</div>
+</td>
+</tr>
+</tbody>
+</table>
+</td>
+</tr>
+</tbody>
+</table>
+
+<div style=3D"margin: 0 auto; max-width: 576px; background: #ffffff;">
+<div style=3D"height: 1px; min-height: 1px; max-height: 1px; background-col=
+or: rgba(237,237,237,0.5);">&nbsp;</div>
+</div>
+<table style=3D"max-width: 576px; width: 100%; background: #ffffff; margin:=
+ 20px auto 12px; border-spacing: 0;" border=3D"0" align=3D"center">
+<tbody>
+<tr>
+<td style=3D"padding: 0 0; padding-bottom: 12px;" align=3D"center">
+<div data-page-id=3D"Bl5OdzCFioQuNNxH2TIlVSJHgOh" data-lark-html-role=3D"ro=
+ot" data-docx-has-block-data=3D"false">
+<h2 class=3D"heading-2 ace-line old-record-id-DT8edMBNMoKTxSx55rJlweirguf" =
+style=3D"text-align: left;"><span style=3D"color: #7e8c8d;"><strong>=F0=9F=
+=93=8C Notes</strong></span></h2>
+<ol class=3D"list-number1">
+<li class=3D"ace-line ace-line old-record-id-B2vZdwwlxojFqlxpijfl8XcagSf" s=
+tyle=3D"color: #7e8c8d; text-align: left;" data-list=3D"number">
+<div><span style=3D"color: #7e8c8d;">New and returning users can only parti=
+cipate in their respective reward pools.</span></div>
+</li>
+<li class=3D"ace-line ace-line old-record-id-EgaGdbHNUorALtxkLEylGDxugnf" s=
+tyle=3D"color: #7e8c8d; text-align: left;" data-list=3D"number">
+<div><span style=3D"color: #7e8c8d;">Rewards will be issued within 15 days =
+after the event ends and released gradually based on contract mining output=
+.</span></div>
+</li>
+<li class=3D"ace-line ace-line old-record-id-OB4WdzKEgo5jVix03jblVK6Jgfd" s=
+tyle=3D"color: #7e8c8d; text-align: left;" data-list=3D"number">
+<div><span style=3D"color: #7e8c8d;">Sub-accounts and main accounts will be=
+ treated as a single participant.</span></div>
+</li>
+<li class=3D"ace-line ace-line old-record-id-BbfTdGkAfogzx0xUvJzlcFH0g2c" s=
+tyle=3D"color: #7e8c8d; text-align: left;" data-list=3D"number">
+<div><span style=3D"color: #7e8c8d;">Rewards will be withheld for users eng=
+aging in fraudulent behavior, including duplicate or fake accounts.</span><=
+/div>
+</li>
+<li class=3D"ace-line ace-line old-record-id-EwEBd7kAgopgkZxIuyYlgbX9gpB" s=
+tyle=3D"color: #7e8c8d; text-align: left;" data-list=3D"number">
+<div><span style=3D"color: #7e8c8d;">Attempts to improperly obtain rewards =
+will result in disqualification.</span></div>
+</li>
+<li class=3D"ace-line ace-line old-record-id-Bpk5dpns0oEXawxnoZFl1FbWg8f" s=
+tyle=3D"color: #7e8c8d; text-align: left;" data-list=3D"number">
+<div><span style=3D"color: #7e8c8d;">All participants must comply with the =
+KuCoin Terms of Use. KuCoin/KuMining reserves all final interpretation righ=
+ts.</span></div>
+</li>
+<li class=3D"ace-line ace-line old-record-id-KZYqdffGUoTwZBxFCXxlfI27g9g" s=
+tyle=3D"color: #7e8c8d;" data-list=3D"number">
+<div style=3D"text-align: left;"><span style=3D"color: #7e8c8d;">Asset inve=
+stments involve risks. Please evaluate your financial situation and risk to=
+lerance carefully.</span></div>
+</li>
+</ol>
+</div>
+</td>
+</tr>
+<tr>
+<td style=3D"padding-bottom: 20px;" align=3D"center">
+<div style=3D"height: 32px;"><a style=3D"border: 0; margin: 0; text-decorat=
+ion: none; margin-right: 20px; display: inline-block; height: 32px; width: =
+94px;" href=3D"https://apps.apple.com/US/app/id1378956601?mt=3D8" target=3D=
+"_blank" rel=3D"noopener"> <img src=3D"https://assets.staticimg.com/cms/med=
+ia/8cFlKy2QIltotMHJFjP8xX3HyFkrcMtvPgkEoPD4A.png" width=3D"94" height=3D"32=
+"> </a> <a style=3D"border: 0; margin: 0; text-decoration: none; display: i=
+nline-block; height: 32px; width: 94px;" href=3D"https://play.google.com/st=
+ore/apps/details?id=3Dcom.kubi.kucoin&amp;hl=3Den&amp;gl=3DUS" target=3D"_b=
+lank" rel=3D"noopener"> <img src=3D"https://assets.staticimg.com/cms/media/=
+7HT12tOGdpOMxgow9evkDtBSMaMKCWBJiVYpJMyyK.png" width=3D"94" height=3D"32"> =
+</a></div>
+</td>
+</tr>
+<tr>
+<td style=3D"padding: 0 0; padding-bottom: 12px;" align=3D"center">
+<p style=3D"margin: 0 auto; color: #a5a5a5; font-size: 12px; font-family: R=
+oboto, 'PingFangSC-Regular', sans-serif, Arial; font-weight: 400; line-heig=
+ht: 1.3; word-wrap: break-word;">Join our global communities</p>
+</td>
+</tr>
+<tr>
+<td align=3D"center">
+<div style=3D"padding: 0 0; padding-bottom: 16px;"><a style=3D"border: 0; m=
+argin: 0; text-decoration: none; margin-right: 22px;" href=3D"https://twitt=
+er.com/KuCoinCom" target=3D"_blank" rel=3D"noopener"> <img src=3D"https://a=
+ssets.staticimg.com/cms/media/4LoCrHO9Hq45APMFx7SHULHuxuxflZqxd79CpWZi3.png=
+" width=3D"24" height=3D"24"> </a> <a style=3D"border: 0; margin: 0; text-d=
+ecoration: none; margin-right: 22px;" href=3D"https://www.linkedin.com/comp=
+any/kucoin/" target=3D"_blank" rel=3D"noopener"> <img src=3D"https://assets=
+.staticimg.com/cms/media/23pwgSiFonWdPhkT6ESCG9vbjZEgSpwwKXVI9MfWs.png" wid=
+th=3D"24" height=3D"24"> </a> <a style=3D"border: 0; margin: 0; text-decora=
+tion: none; margin-right: 22px;" href=3D"https://www.facebook.com/" target=
+=3D"_blank" rel=3D"noopener"> <img src=3D"https://assets.staticimg.com/cms/=
+media/2qYpxUuZeA5XqgdofI67AYBjDncInILhQ7ban8V37.png" width=3D"24" height=3D=
+"24"> </a> <a style=3D"border: 0; margin: 0; text-decoration: none; margin-=
+right: 22px;" href=3D"https://t.me/Kucoin_Exchange" target=3D"_blank" rel=
+=3D"noopener"> <img src=3D"https://assets.staticimg.com/cms/media/2vSotegnx=
+G3STboY1wk5R9aBk0eU2naSmxajWWubx.png" width=3D"24" height=3D"24"> </a> <a s=
+tyle=3D"border: 0; margin: 0; text-decoration: none; margin-right: 22px;" h=
+ref=3D"https://www.youtube.com/c/KuCoinExchange" target=3D"_blank" rel=3D"n=
+oopener"> <img src=3D"https://assets.staticimg.com/cms/media/8KoJWUrzEx8WiT=
+svhXy37vcWsuFHSovEjeBgsiGr0.png" width=3D"24" height=3D"24"> </a> <a style=
+=3D"border: 0; margin: 0; text-decoration: none;" href=3D"https://www.insta=
+gram.com/kucoinexchange/" target=3D"_blank" rel=3D"noopener"> <img src=3D"h=
+ttps://assets.staticimg.com/cms/media/5if2oDpVno3hLKPSBs3Ytihlm6FEW7yUxL7Su=
+T32C.png" width=3D"24" height=3D"24"> </a></div>
+</td>
+</tr>
+<tr>
+<td style=3D"padding-bottom: 16px;">
+<div style=3D"height: 1px; min-height: 1px; max-height: 1px; background-col=
+or: #ededed; width: 100%;">&nbsp;</div>
+</td>
+</tr>
+<tr>
+<td style=3D"padding: 0 0;" align=3D"center">
+<p style=3D"margin: 0 auto; color: #c5c5c5; font-size: 12px; font-family: R=
+oboto, 'PingFangSC-Regular', sans-serif, Arial; font-weight: 400; line-heig=
+ht: 1.3; word-wrap: break-word;">&copy; 2017 - 2025 KuCoin.com. All Rights =
+Reserved.</p>
+</td>
+</tr>
+</tbody>
+</table>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class=3D"responsive-footer" style=3D"height: 40px;">&nbsp;</div>
+</div><center><table cellpadding=3D"0" cellspacing=3D"0" border=3D"0" width=
+=3D"100%"><tbody><tr><td align=3D"center" style=3D"overflow:hidden;font-siz=
+e:0;padding:0;margin:0;line-height:0;"><img width=3D"1" height=3D"1" style=
+=3D"width:1px;height:1px" alt=3D"" src=3D"https://track01.engagelab.com/tra=
+ck/open2/eNolj81qxDAMhN_F9GgbyZH_9tTrPkMpRraSkG5-oNk9lGXfvWnDDAiGQR_zkSD52G=
+mltMIYupzR5QAuF4Tg8Tg-IJYUKNi9GYRCXYkFKZtprdtjFQpvO69f_LPctjtXHqf3ceFptm1bl=
+IZDauB57_8AgJbIYnTWdUn9Qw8TBRFqALWHxCJxaJQ9U2UJTgTP1v2b2-140K8jj_3M9QQ8X_qp=
+ln7fj_Aq6qKqozRESAYkkyHpnMmBwfghg8PB-0RZvfQ5T6NPn7-Fx0Y2.gif"/></td></tr></=
+tbody></table></center><center><table width=3D"100%" align=3D"center" style=
+=3D"max-width:900px;margin:0 auto;width:100%;"><tbody><tr align=3D"center">=
+</tr><tr align=3D"center"><td style=3D"border-top:1px #e5e5e5 solid;padding=
+-top:15px;padding-bottom:15px;" width=3D"560"><table border=3D"0" cellspaci=
+ng=3D"0" cellpadding=3D"0" align=3D"center"><tbody><tr><td style=3D"backgro=
+und-color:#ddd;border:1px #ddd solid;border-radius:4px;padding:3px 15px;tex=
+t-align:center;"><a style=3D"color:#a6a6a6;background:#ddd;font-size:12px;t=
+ext-decoration:none;" href=3D"https://track01.engagelab.com/track/unsubscri=
+be.do?p=3DeyJ0cmFja19kb21haW4iOiAidHJhY2swMS5lbmdhZ2VsYWIuY29tIiwgInVzZXJfa=
+WQiOiAxMDY1MTksICJ0YXNrX2lkIjogIiIsICJlbWFpbF9pZCI6ICIxNzYzOTkxMjk2MDI5XzEw=
+NjUxOV8xNTYxMV84NjQ2LnNjLTEwXzQzXzdfMTQ5LWluYm91bmQ0NiRzYW5qYXlta290YWJhZ2l=
+AZ21haWwuY29tIiwgInBhZ2VfaWQiOiAtMSwgInNpZ24iOiAiMDk0Njk3OTA3OThmMzNkMzM0Nz=
+IzZGQwMzA5YTNhMWEiLCAidXNlcl9oZWFkZXJzIjoge30sICJsYWJlbCI6IDAsICJjdXN0b21fY=
+XJncyI6IHsibWVzc2FnZUlkIjogImIyNDhmNzA4LTBkOTQtNGQzMi05NmEwLTVmOTAyMWY1NTg0=
+OSJ9LCAicmVhbF90eXBlIjogIiIsICJuZXRlYXNlIjogImZhbHNlIiwgIm91dF9pcCI6ICIxMDE=
+uNDQuMTcyLjIzOCIsICJjb250ZW50X3R5cGUiOiAiIiwgInJlY2VpdmVyIjogInNhbmpheW1rb3=
+RhYmFnaUBnbWFpbC5jb20iLCAibWFpbGxpc3RfaWQiOiAwLCAib3ZlcnNlYXMiOiAiIiwgImNhd=
+GVnb3J5X2lkIjogODA4NTczLCAib3V0X3Bvb2xfaWQiOiAxNTh9" target=3D"_blank" rel=
+=3D"noopener">click to unsubscribe</a></td></tr></tbody></table></td></tr><=
+/tbody></table></center>
+------=_Part_1685783_1284372267.1763991296010--
+
+
+

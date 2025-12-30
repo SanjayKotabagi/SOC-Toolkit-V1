@@ -1,0 +1,1132 @@
+Delivered-To: sanjaymkotabagi@gmail.com
+Received: by 2002:a05:651c:2121:b0:37a:1824:6494 with SMTP id a33csp1776117ljq;
+        Mon, 10 Nov 2025 09:29:10 -0800 (PST)
+X-Google-Smtp-Source: AGHT+IHxPYOxsvhy55Zrk6WGDfzlGq/eFjGMmBCL1ckCrm4eUPvyl3xV93v8JNmspWHUgF7q1tzZ
+X-Received: by 2002:a05:6a21:33a7:b0:32d:b90f:cdab with SMTP id adf61e73a8af0-353a1de1427mr12097831637.19.1762795749903;
+        Mon, 10 Nov 2025 09:29:09 -0800 (PST)
+ARC-Seal: i=1; a=rsa-sha256; t=1762795749; cv=none;
+        d=google.com; s=arc-20240605;
+        b=Mfaav+Hh/x2Ag2QnLaJ9RtTpTQz1HLX4Ms/iAOzURmeVgHgKhPIiQdHfGeh49jPJES
+         HUF2wjvVW31eNoCTFPE74V5SiGUHHWPrHPomVfff9AVTJBACpIxn9IrwGQuCaoU0Wtv0
+         MPbFM2FaCig6jWZAwPk7gS3m44+kjIximFQ9Brn1H9fajaZyKAGZ0OyNxXyb38phbR1K
+         mYhArXPjM56qhxDO7VLsAQn/fZ/FxkakuwxSqXVMbKVGXvDe118+SME3Z8XQ+Sn1I5n+
+         P4Vm3zvD8qvVbSAhGoCUwdXzUxMXch3vNqDuGhkFFIt4BqPGuiC+zg+1edUgv8SPvEq7
+         pEcw==
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=arc-20240605;
+        h=reply-to:message-id:mime-version:list-unsubscribe-post
+         :list-unsubscribe:list-id:from:feedback-id:date:subject:to
+         :dkim-signature:dkim-signature;
+        bh=TExG+NwOzBmAA3ozX26+exWkmXQPN88A7q3tch2EnGM=;
+        fh=nEEv0Bngz450fXQf832Yxg3vcEcLByrUoqRs5UU6CWM=;
+        b=V5VQ2Ud6EuWR8FzDZIqHhuOZ7bSjR8hCuhrm5/L7dBTdJgX7ZynDHHIrnHLO6fn8kQ
+         gPSpYZI4GqyWD/N8Jvt8mH6ZJ/i9KmpeMhCMcp5P9VPLWbbXGR6Wq6vINIg6TGreJDoP
+         jAOILQba9/Jiou9wSnVaZANxCP5Uw4W4GIrbhfVMiy6rwwIdMmiw90fakOpPK+4rtJvz
+         Rvu4cBC+XvExy+5tSfF+bgckSyg4vpIUT+RJDQp/K8qbXijwnZ0lXODHgdAULWAMmcPQ
+         7eQaJvQvkW/nbeTBgYoz45fmGvNQrwKy9lFMyf1s9dUD44rVYytpCdvuWZxY6zzgU4gC
+         Yg0Q==;
+        dara=google.com
+ARC-Authentication-Results: i=1; mx.google.com;
+       dkim=pass header.i=@aishots.quest header.s=brevo1 header.b=eTNA8SaS;
+       dkim=pass header.i=@mailin.fr header.s=mail header.b=JcN2lYfP;
+       spf=pass (google.com: domain of bounces-grnm5-hello=aishots.quest@hl.d.sender-sib.com designates 77.32.148.38 as permitted sender) smtp.mailfrom="bounces-grnm5-hello=aishots.quest@hl.d.sender-sib.com";
+       dmarc=pass (p=NONE sp=NONE dis=NONE) header.from=aishots.quest
+Return-Path: <bounces-grnm5-hello=aishots.quest@hl.d.sender-sib.com>
+Received: from hl.d.sender-sib.com (hl.d.sender-sib.com. [77.32.148.38])
+        by mx.google.com with ESMTPS id 41be03b00d2f7-ba8fe006140si8332388a12.512.2025.11.10.09.29.07
+        for <sanjaymkotabagi@gmail.com>
+        (version=TLS1_3 cipher=TLS_AES_256_GCM_SHA384 bits=256/256);
+        Mon, 10 Nov 2025 09:29:09 -0800 (PST)
+Received-SPF: pass (google.com: domain of bounces-grnm5-hello=aishots.quest@hl.d.sender-sib.com designates 77.32.148.38 as permitted sender) client-ip=77.32.148.38;
+Authentication-Results: mx.google.com;
+       dkim=pass header.i=@aishots.quest header.s=brevo1 header.b=eTNA8SaS;
+       dkim=pass header.i=@mailin.fr header.s=mail header.b=JcN2lYfP;
+       spf=pass (google.com: domain of bounces-grnm5-hello=aishots.quest@hl.d.sender-sib.com designates 77.32.148.38 as permitted sender) smtp.mailfrom="bounces-grnm5-hello=aishots.quest@hl.d.sender-sib.com";
+       dmarc=pass (p=NONE sp=NONE dis=NONE) header.from=aishots.quest
+DKIM-Signature: a=rsa-sha256; bh=TExG+NwOzBmAA3ozX26+exWkmXQPN88A7q3tch2EnGM=;
+ c=relaxed/relaxed; d=aishots.quest;
+ h=to:cc:from:reply-to:subject:date:mime-version:content-type:list-id:list-unsubscribe:x-csa-complaints:list-unsubscribe-post:message-id:sender:x-sib-id:x-mailin-client:x-mailin-campaign:feedback-id;
+ q=dns/txt; s=brevo1; t=1762795633; v=1;
+ b=eTNA8SaSQgS7o/JpwgZvOg36ZdrS3eAbTdxZURYYlVckauflKc6FqyPqOuTJUSrOlu3Cjzy5
+ dSVO4AWwyxxRKiDCzBKYSB5Or3lRMhkini+IZJXz6Lcu69On3NmyvntDLw+EeX//5NxuYFviItP
+ uz4FdufWq6gb2jqi83U6+srsngbtGiaz1xgDgDtNj5CtNM+dkWWMKlyPFyWXPRkOTe5JJM4F9Ry
+ RVDViProEjRznEN0yDeyRPGX1lyiqejuo7+h1t3chZDRuw77sd/w61e6pr4Fl6klnyMb+uVsr85
+ 25PPKgMTLYyr+rhH5WTFqDUtmWnRwkBFrBqSYi650RomA==
+DKIM-Signature: a=rsa-sha256; bh=TExG+NwOzBmAA3ozX26+exWkmXQPN88A7q3tch2EnGM=;
+ c=relaxed/relaxed; d=mailin.fr;
+ h=to:cc:from:reply-to:subject:date:mime-version:content-type:list-id:list-unsubscribe:x-csa-complaints:list-unsubscribe-post:message-id:sender:x-sib-id:x-mailin-client:x-mailin-campaign:feedback-id;
+ q=dns/txt; s=mail; t=1762795633; v=1;
+ b=JcN2lYfPngUiOyCKdRqn0NI0C2RjkHZn/Nl65IEdmVyksWNbn7okBYentFd4OkxlDdqLnLaH
+ 6+zoWA9a2PxA+v06Sr0QCxRDldPQfiFsauu+9rxgKV+/9B3aLRM4TrhO8+2YZPbhoWkcX40+7BE
+ lvEeciwNZHzWCeRQA6lWYcbU=
+To: <sanjaymkotabagi@gmail.com>
+Subject: =?utf-8?q?=F0=9F=8E=A8_Adobe_Firefly_Becomes_Your_AI_Studio?=
+Content-Type: multipart/alternative; boundary="-------?=_81715-8537756006324"
+Date: Mon, 10 Nov 2025 17:27:13 +0000
+Feedback-ID: 77.32.148.38:9522865_129:9522865:Sendinblue
+From: AI Shots Team <hello@aishots.quest>
+List-Id: OTUyMjg2NS0zODQyMi0z <OTUyMjg2NS0zODQyMi0z.list-id.mailin.fr>
+List-Unsubscribe: <mailto:unsubscribe@hl.d.sender-sib.com?subject=unsub-6xtyfb14emgnj&body=6xtyfb14emgnj>,<https://grnm5.r.ag.d.sendibm3.com/mk/un/li/sh/1t6AVsdYhqSR1j22mxtzoOibdXIN8D/uWuuMKIYju2T>
+List-Unsubscribe-Post: List-Unsubscribe=One-Click
+MIME-Version: 1.0
+Message-Id: <202510111727.6xtyfb14emgnj@hl.d.sender-sib.com>
+Reply-To: <hello@aishots.quest>
+X-Csa-Complaints: csa-complaints@eco.de
+X-Mailer: Sendinblue
+X-Mailin-Campaign: 129
+X-Mailin-Client: 9522865
+X-sib-id: tXviFdSIeILkhT0Q54U3pIDFbiTuSgn21u1SDwPZjA49Yuhm4PkWefdwCR40rLvgvmhz8QxXC37eAKWPbSqDOggZSJmUdVTR6LujEhiJz3ro5N4wVsmRLI5UE9KMecmPawcmXKNTUERyJMDpGZl4PmkfBBQsmfRRJbvC_wRMgrdPoq4ui5l9UPC4eusJXNAXDb4jf47qbvaEKRiLI0En47T3HbaxtW4VhJ4I3-8
+
+---------?=_81715-8537756006324
+Content-Transfer-Encoding: quoted-printable
+Content-Type: text/plain; charset=UTF-8
+
+**LEARNING SPOTLIGHT**
+
+**Here=E2=80=99s what=E2=80=99s in store for you today:**
+
+**=F0=9F=93=B0 AI NEWS**
+
+
+- =F0=9F=8E=A8 Adobe Firefly Becomes Your AI Studio=20
+- =F0=9F=8C=8DAmazon=E2=80=99s Kindle Translate Opens Global Doors=20
+- =F0=9F=9A=80Microsoft=E2=80=99s Bold Bet: Humanist Superintelligence Take=
+s Shape
+**=C2=A0**[**Unlock the Power of n8n and See Advance AI Agents in Action**]=
+(https://grnm5.r.ag.d.sendibm3.com/mk/cl/f/sh/1t6Af4OiGsDg0cBmJhHwctJ1vzZ3O=
+5/4trwYrgUwMMX)=C2=A0
+
+=F0=9F=9A=80 **2-in-1 AI Masterclass on exclusive plug-n-play AI Agent : In=
+side the AI Lab**
+
+=C2=A0
+
+[**On Tuesday, 11th November, 9AM EST**](https://grnm5.r.ag.d.sendibm3.com/=
+mk/cl/f/sh/1t6Af4OiGsE8LKOCi3Nrn9MrJoXn69/juBfDeBdUvEc)
+
+Step into the future of automation!
+In this exclusive session, you=E2=80=99ll **learn n8n** =E2=80=94 the no-co=
+de workflow tool powering next-gen automations =E2=80=94 and [**explore 12+=
+ Advanced Plug n Play AI Agents**](https://grnm5.r.ag.d.sendibm3.com/mk/cl/=
+f/sh/1t6Af4OiGsEag2ad6PTmxPQghdWWoD/ce1plwE2HlFn) built for real-world role=
+s like Sales, Branding, Consulting, and Support.
+
+=C2=A0
+
+=F0=9F=92=A1 **What you=E2=80=99ll see inside:**
+=E2=9C=85 How AI Agents automate business tasks in minutes
+=E2=9C=85 How n8n connects tools, APIs, and data =E2=80=94 no coding requir=
+ed
+=E2=9C=85 Live demos of pre-built Plug n Play Agents ready to customize
+
+=F0=9F=8E=AF **Join and experience how businesses are scaling with AI.**
+
+=C2=A0
+
+=C2=A0[=F0=9F=91=89=C2=A0**Register Now** ](https://grnm5.r.ag.d.sendibm3.c=
+om/mk/cl/f/sh/1t6Af4OiGsF30kn3UlZi7fUW5SVGWH/gXnmtL05X0H0)and take your fir=
+st step into AI-powered automation.
+
+
+[ **ENROL NOW**](https://grnm5.r.ag.d.sendibm3.com/mk/cl/f/sh/1t6Af4OiGsFVL=
+SzTt7fdHvYLTHU0EL/1bE1XTPffsh1)=20
+**LATEST DEVELOPMENTS**
+**=F0=9F=8E=A8All In One. All Creative: Adobe Firefly Becomes Your AI Studi=
+o**
+
+Adobe Firefly has been transformed into a full-featured creative AI studio=
+=E2=80=94offering everything from concept to delivery in a single place. At=
+ its recent premier, Adobe highlighted key upgrades and capabilities that m=
+ake this shift possible.
+
+**Key highlights:**
+
+Firefly now supports image, video, audio, vector graphics and more=E2=80=94=
+enabling creators to **ideate, produce and deliver** without switching tool=
+s.=C2=A0
+
+The platform incorporates both Adobe=E2=80=99s **commercial-safe models** a=
+nd third-party AI models (from Google, OpenAI, Runway and others) so creato=
+rs can pick the right tool for each task.=C2=A0
+
+New premium features: the **Firefly Image Model 5**, high-fidelity video ge=
+neration, enhanced audio/text-to-speech tools, and layered editing workflow=
+s.=C2=A0
+
+Adobe emphasises **creator safety**: All models are trained on content Adob=
+e owns or has licensed=E2=80=94so outputs are safe for commercial use.=C2=
+=A0
+
+**Why it matters:**
+For creators, agencies and brands, the traditional =E2=80=9Ctoolchain gap=
+=E2=80=9D (jumping between apps for image generation, video editing, animat=
+ion, audio) is now shrinking. Firefly is aiming to be a one-stop space for =
+creative AI workflows=E2=80=94streamlining ideation, iteration and executio=
+n. **=F0=9F=8C=8DAmazon=E2=80=99s Kindle Translate Opens Global Doors**
+
+Amazon has launched **Kindle Translate**, a new AI-powered translation serv=
+ice for authors using its self-publishing platform Kindle Direct Publishing=
+ (KDP), aimed at helping them reach international readers with minimal cost=
+ and effort.=C2=A0
+
+**What you should know:**
+
+The beta service currently supports translation between **English =E2=86=94=
+ Spanish** and **German =E2=86=92 English**.=C2=A0
+
+Authors can manage translations from the KDP dashboard: pick target languag=
+es, set pricing, preview translations and publish.=C2=A0
+
+Less than **5 % of Amazon titles** are available in more than one language =
+=E2=80=94 Kindle Translate is designed to help bridge that gap.=C2=A0
+
+Translated works will be clearly labelled as =E2=80=9CKindle Translate=E2=
+=80=9D editions and are eligible for programs like KDP Select and Kindle Un=
+limited.=C2=A0
+
+The service is currently free in beta, making it especially valuable for in=
+dependent authors looking to expand globally.=C2=A0
+
+**Why it matters:**
+For indie authors and publishers, this is a game-changer =E2=80=94 turning =
+language from a barrier into an opportunity. By making translation accessib=
+le and integrated into the publishing workflow, Amazon may open up new mark=
+ets and readerships, while offering more multilingual titles to global audi=
+ences.=20
+**SPOTLIGHT OF THE WEEK**
+=C2=A0
+
+
+###[**=F0=9F=93=A9 Let AI Build Your LinkedIn=E2=80=94You Just Watch It Gro=
+w! =F0=9F=9A=80**](https://grnm5.r.ag.d.sendibm3.com/mk/cl/f/sh/1t6Af4OiGsG=
+Q0tOKfprTcRg0EvRTeT/8zyGGWPO05lX)
+
+Your LinkedIn profile could be=C2=A0**bringing you clients, job offers, and=
+ new opportunities**=E2=80=94but only if it=E2=80=99s optimized and active.
+
+That=E2=80=99s where AI comes in.=C2=A0**The AI-Powered LinkedIn Toolkit**=
+=C2=A0does the hard work for you, helping you=C2=A0**build a standout profi=
+le, create engaging posts, and grow your network effortlessly.**
+
+
+=C2=A0=E2=9C=85=C2=A0**AI-Optimized Profile Templates**=C2=A0=E2=80=93 Attr=
+act recruiters & clients instantly
+=C2=A0=E2=9C=85=C2=A0**30-Day AI Content Calendar**=C2=A0=E2=80=93 Never wo=
+nder what to post again
+=C2=A0=E2=9C=85=C2=A0**100+ AI-Generated Prompts & Hashtags**=C2=A0=E2=80=
+=93 More reach, less effort
+=C2=A0=E2=9C=85=C2=A0**DM & Networking Scripts**=C2=A0=E2=80=93 Build conne=
+ctions that open doors
+=C2=A0=E2=9C=85=C2=A0**Performance Tracker**=C2=A0=E2=80=93 See your progre=
+ss & improve fast
+
+
+=F0=9F=9A=80=C2=A0**81% OFF =E2=80=93 Limited Time Only!******=C2=A0$209=C2=
+=A0**=E2=86=92=C2=A0**[**NOW JUST $29!**](https://grnm5.r.ag.d.sendibm3.com=
+/mk/cl/f/sh/1t6Af4OiGsGsLbal4BxOmhjpckQDMX/GmxOMUF6bJch?utm_source=3Dbrevo&=
+utm_campaign=3D21Aug-AIEssentials-Newsletter&utm_medium=3Demail&utm_id=3D43=
+7)
+
+
+=F0=9F=93=A5=C2=A0**Instant Download =E2=80=93 No Waiting, Just Results!**
+
+=F0=9F=91=87[=C2=A0**Let AI Take Over=E2=80=94Get Your Toolkit Now!**](http=
+s://grnm5.r.ag.d.sendibm3.com/mk/cl/f/sh/1t6Af4OiGsHn11zbqu9F7DrUOONgmf/iNf=
+a4pn1UGiq)
+
+
+[ Get Yours Now](https://grnm5.r.ag.d.sendibm3.com/mk/cl/f/sh/7nVU1aA2nfsZp=
+YjcWCwxYJ2Jn1XKvLl/ovEvCLqKzPtm) **=F0=9F=9A=80Microsoft=E2=80=99s Bold Bet=
+: Humanist Superintelligence Takes Shape**
+
+Microsoft has officially launched the **MAI Superintelligence Team**, a new=
+ internal division aimed at developing advanced AI systems that go beyond h=
+uman capabilities=E2=80=94but remain firmly under human control. The team i=
+s led by Mustafa Suleyman, CEO of Microsoft AI, who committed =E2=80=9Ca lo=
+t of money=E2=80=9D to the effort and emphasized that their mission is not =
+to build an unconstrained general intelligence, but one that is practical, =
+problem-oriented and built to serve humanity.=C2=A0
+
+
+**Key points to know:**
+
+This new initiative rejects the narrative of a race to indefinite Artificia=
+l General Intelligence (AGI). Instead, it focuses on **=E2=80=9Chumanist su=
+perintelligence=E2=80=9D**=E2=80=94AI systems designed to assist humans, ta=
+ckle real-world challenges like healthcare and clean energy, and operate un=
+der rigorous alignment and control.=C2=A0
+
+
+The team will begin with domain-specific applications (rather than open-end=
+ed intelligence), such as medical diagnosis, scientific discovery, and adva=
+nced planning, aiming to achieve =E2=80=9Cexpert-level performance=E2=80=9D=
+ in certain fields within the next two to three years.
+
+
+Microsoft sees this move as both strategic and philosophical: while it rema=
+ins in partnership with OpenAI, it is branching out with its own advanced r=
+esearch, seeking independence in the long run.=C2=A0
+
+
+**Why it matters:**
+In the rapidly evolving AI race, Microsoft is signalling a new phase=E2=80=
+=94one defined by scale *and* caution. By building powerful AI under the ba=
+nner of human-centric values, the company aims to play a leading role not j=
+ust in tools, but in shaping how advanced AI is built, deployed and control=
+led. For our readers, this means a shift: we=E2=80=99re no longer only talk=
+ing about =E2=80=98smarter chatbots=E2=80=99=E2=80=94we=E2=80=99re looking =
+at machines aiming to make breakthroughs in medicine, science and the funda=
+mentals of human well-being.=20
+**QUICK HITS**
+**=F0=9F=93=B0 Everything else in AI today**
+=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=
+=3D=3D=3D=3D=3D=3D=3D=3D
+
+=C2=A0
+
+
+- =F0=9F=92=B0 **Anthropic** projects up to **$70B in revenue by 2028**, si=
+gnaling massive enterprise AI growth ahead.=20
+- =F0=9F=8E=AC **OpenAI=E2=80=99s Sora** rolls out on **Android** across 7 =
+countries, bringing text-to-video creation to mobile users.=20
+- =F0=9F=9B=8D=EF=B8=8F **Shopify** reports **7=C3=97 more AI-driven traffi=
+c** and **11=C3=97 higher AI-powered purchases** this year.=20
+- =F0=9F=92=A1 **Cognition** debuts **Codemaps**, an AI tool that visually =
+maps codebases for faster software understanding. AI Shots
+Tisch Way #110San Jose, CA 95128
+
+=C2=A0
+
+You've received it because you've subscribed to our newsletter.
+
+Unsubscribe
+
+
+---------?=_81715-8537756006324
+Content-Transfer-Encoding: quoted-printable
+Content-Type: text/html; charset=UTF-8
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org=
+/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns=3D"http://www.w3.org/1999/xhtml" xmlns:v=3D"urn:schemas-microso=
+ft-com:vml" xmlns:o=3D"urn:schemas-microsoft-com:office:office"><head><meta=
+ http-equiv=3D"Content-Type" content=3D"text/html; charset=3Dutf-8"><meta h=
+ttp-equiv=3D"X-UA-Compatible" content=3D"IE=3Dedge"><meta name=3D"format-de=
+tection" content=3D"telephone=3Dno"><meta name=3D"viewport" content=3D"widt=
+h=3Ddevice-width, initial-scale=3D1.0"><title>=F0=9F=8E=A8 Adobe Firefly Be=
+comes Your AI Studio</title><style type=3D"text/css" emogrify=3D"no">#outlo=
+ok a { padding:0; } .ExternalClass { width:100%; } .ExternalClass, .Externa=
+lClass p, .ExternalClass span, .ExternalClass font, .ExternalClass td, .Ext=
+ernalClass div { line-height: 100%; } table td { border-collapse: collapse;=
+ mso-line-height-rule: exactly; } .editable.image { font-size: 0 !important=
+; line-height: 0 !important; } .nl2go_preheader { display: none !important;=
+ mso-hide:all !important; mso-line-height-rule: exactly; visibility: hidden=
+ !important; line-height: 0px !important; font-size: 0px !important; } body=
+ { width:100% !important; -webkit-text-size-adjust:100%; -ms-text-size-adju=
+st:100%; margin:0; padding:0; } img { outline:none; text-decoration:none; -=
+ms-interpolation-mode: bicubic; } a img { border:none; } table { border-col=
+lapse:collapse; mso-table-lspace:0pt; mso-table-rspace:0pt; } th { font-wei=
+ght: normal; text-align: left; } *[class=3D"gmail-fix"] { display: none !im=
+portant; } </style><style type=3D"text/css" emogrify=3D"no"> @media (max-wi=
+dth: 600px) { .gmx-killpill { content: ' \03D1';} } </style><style type=3D"=
+text/css" emogrify=3D"no">@media (max-width: 600px) { .gmx-killpill { conte=
+nt: ' \03D1';} .r0-o { border-style: solid !important; margin: 0 auto 0 aut=
+o !important; width: 320px !important } .r1-i { background-color: #ffffff !=
+important } .r2-o { border-style: solid !important; margin: 0 auto 0 auto !=
+important; width: 100% !important } .r3-c { box-sizing: border-box !importa=
+nt; display: block !important; valign: top !important; width: 100% !importa=
+nt } .r4-o { border-style: solid !important; width: 100% !important } .r5-i=
+ { padding-bottom: 15px !important; padding-top: 15px !important } .r6-c { =
+box-sizing: border-box !important; text-align: center !important; valign: t=
+op !important; width: 100% !important } .r7-i { padding-bottom: 0px !import=
+ant; padding-left: 15px !important; padding-right: 15px !important; padding=
+-top: 0px !important } .r8-i { padding-left: 0px !important; padding-right:=
+ 0px !important } .r9-c { box-sizing: border-box !important; text-align: le=
+ft !important; valign: top !important; width: 100% !important } .r10-o { bo=
+rder-bottom-color: #000000 !important; border-bottom-width: 2px !important;=
+ border-left-color: #000000 !important; border-left-width: 2px !important; =
+border-right-color: #000000 !important; border-right-width: 2px !important;=
+ border-style: solid !important; border-top-color: #000000 !important; bord=
+er-top-width: 2px !important; margin: 0 auto 0 0 !important; margin-bottom:=
+ 5px !important; margin-top: 10px !important; width: 100% !important } .r11=
+-i { background-color: #000000 !important; padding-bottom: 15px !important;=
+ padding-top: 15px !important; text-align: left !important } .r12-i { backg=
+round-color: #fefefe !important; padding-bottom: 15px !important; padding-l=
+eft: 12px !important; padding-right: 5px !important; padding-top: 15px !imp=
+ortant; text-align: left !important } .r13-o { border-style: solid !importa=
+nt; margin: 0 auto 0 auto !important; margin-bottom: 3px !important; margin=
+-top: 8px !important; width: 100% !important } .r14-i { background-color: #=
+000000 !important; padding-bottom: 2px !important; padding-left: 15px !impo=
+rtant; padding-right: 15px !important; padding-top: 2px !important } .r15-o=
+ { border-style: solid !important; margin-bottom: 0px !important; margin-to=
+p: 0px !important; width: 100% !important } .r16-i { background-color: #fff=
+fff !important; padding-left: 0px !important; padding-right: 0px !important=
+; padding-top: 0px !important } .r17-o { border-style: solid !important; ma=
+rgin: 0 auto 0 0 !important; margin-bottom: 15px !important; margin-top: 15=
+px !important; width: 100% !important } .r18-i { padding-top: 0px !importan=
+t; text-align: center !important } .r19-c { box-sizing: border-box !importa=
+nt; padding-bottom: 15px !important; padding-left: 0px !important; padding-=
+right: 0px !important; padding-top: 15px !important; text-align: center !im=
+portant; valign: top !important; width: 100% !important } .r20-o { border-s=
+tyle: solid !important; margin: 0 auto 0 0 !important; margin-bottom: 15px =
+!important; width: 100% !important } .r21-i { padding-bottom: 0px !importan=
+t; padding-left: 0px !important; padding-right: 0px !important; padding-top=
+: 0px !important; text-align: center !important } .r22-c { box-sizing: bord=
+er-box !important; padding: 0 !important; text-align: center !important; va=
+lign: top !important; width: 100% !important } .r23-o { border-style: solid=
+ !important; margin: 0 auto 0 auto !important; margin-bottom: 15px !importa=
+nt; margin-top: 15px !important; width: 100% !important } .r24-i { padding:=
+ 0 !important; text-align: center !important } .r25-r { background-color: #=
+000000 !important; border-radius: 4px !important; border-width: 0px !import=
+ant; box-sizing: border-box; height: initial !important; padding: 0 !import=
+ant; padding-bottom: 12px !important; padding-top: 12px !important; text-al=
+ign: center !important; width: 100% !important } .r26-c { box-sizing: borde=
+r-box !important; padding-bottom: 11px !important; padding-left: 0px !impor=
+tant; padding-right: 0px !important; padding-top: 0px !important; text-alig=
+n: left !important; valign: top !important; width: 100% !important } .r27-o=
+ { background-size: auto !important; border-style: solid !important; margin=
+: 0 auto 0 auto !important; margin-bottom: 0px !important; margin-top: 0px =
+!important; width: 100% !important } .r28-i { padding-bottom: 15px !importa=
+nt; padding-left: 0px !important; padding-right: 0px !important; padding-to=
+p: 15px !important } .r29-o { border-style: solid !important; margin: 0 aut=
+o 0 auto !important; margin-bottom: 15px !important; margin-top: 13px !impo=
+rtant; width: 100% !important } .r30-i { text-align: center !important } .r=
+31-r { background-color: #000000 !important; border-color: #666666 !importa=
+nt; border-radius: 8px !important; border-width: 0px !important; box-sizing=
+: border-box; height: initial !important; padding-bottom: 18px !important; =
+padding-left: 3px !important; padding-right: 3px !important; padding-top: 1=
+8px !important; text-align: center !important; width: 100% !important } .r3=
+2-i { background-color: #000000 !important; padding-left: 0px !important; p=
+adding-right: 0px !important; padding-top: 0px !important } .r33-i { backgr=
+ound-color: #000000 !important; padding-bottom: 0px !important; padding-lef=
+t: 0px !important; padding-right: 0px !important; padding-top: 0px !importa=
+nt; text-align: center !important } body { -webkit-text-size-adjust: none }=
+ .nl2go-responsive-hide { display: none } .nl2go-body-table { min-width: un=
+set !important } .mobshow { height: auto !important; overflow: visible !imp=
+ortant; max-height: unset !important; visibility: visible !important } .res=
+p-table { display: inline-table !important } .magic-resp { display: table-c=
+ell !important } } </style><style type=3D"text/css">p, h1, h2, h3, h4, ol, =
+ul, li { margin: 0; } .nl2go-default-textstyle { color: #3b3f44; font-famil=
+y: arial,helvetica,sans-serif; font-size: 16px; line-height: 1.5; word-brea=
+k: break-word } .default-button { color: #ffffff; font-family: arial,helvet=
+ica,sans-serif; font-size: 16px; font-style: normal; font-weight: normal; l=
+ine-height: 1.15; text-decoration: none; word-break: break-word } a, a:link=
+ { color: #0092ff; text-decoration: underline } .default-heading1 { color: =
+#1F2D3D; font-family: arial,helvetica,sans-serif; font-size: 36px; font-wei=
+ght: 400; word-break: break-word } .default-heading2 { color: #1F2D3D; font=
+-family: arial,helvetica,sans-serif; font-size: 32px; font-weight: 400; wor=
+d-break: break-word } .default-heading3 { color: #1F2D3D; font-family: aria=
+l,helvetica,sans-serif; font-size: 24px; font-weight: 400; word-break: brea=
+k-word } .default-heading4 { color: #1F2D3D; font-family: arial,helvetica,s=
+ans-serif; font-size: 18px; font-weight: 400; word-break: break-word } a[x-=
+apple-data-detectors] { color: inherit !important; text-decoration: inherit=
+ !important; font-size: inherit !important; font-family: inherit !important=
+; font-weight: inherit !important; line-height: inherit !important; } .no-s=
+how-for-you { border: none; display: none; float: none; font-size: 0; heigh=
+t: 0; line-height: 0; max-height: 0; mso-hide: all; overflow: hidden; table=
+-layout: fixed; visibility: hidden; width: 0; } </style><!--[if mso]><xml> =
+<o:OfficeDocumentSettings> <o:AllowPNG/> <o:PixelsPerInch>96</o:PixelsPerIn=
+ch> </o:OfficeDocumentSettings> </xml><![endif]--><style type=3D"text/css">=
+a:link{color: #0092ff; text-decoration: underline;}</style></head><body bgc=
+olor=3D"#ffffff" text=3D"#3b3f44" link=3D"#0092ff" yahoo=3D"fix" style=3D"b=
+ackground-color: #ffffff;"> <table cellpadding=3D"0" border=3D"0" cellspaci=
+ng=3D"0" style=3D"mso-hide:all; display:none;">
+<tr><td>PLUS: Amazon=E2=80=99s Kindle Translate Opens Global Doors&zwnj; &n=
+bsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &=
+nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; =
+&nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj;=
+ &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj=
+; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwn=
+j; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zw=
+nj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&z=
+wnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&=
+zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;=
+&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy=
+;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &sh=
+y;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &s=
+hy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &=
+shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; =
+&shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp;=
+ &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp=
+; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbs=
+p; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nb=
+sp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &n=
+bsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &=
+nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; =
+&nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj;=
+ &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj=
+; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwn=
+j; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zw=
+nj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&z=
+wnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&=
+zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;=
+&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy=
+;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &sh=
+y;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &s=
+hy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &=
+shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; =
+&shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp;=
+ &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp=
+; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbs=
+p; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nb=
+sp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &n=
+bsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &=
+nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; =
+&nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj;=
+ &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj=
+; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwn=
+j; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zw=
+nj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&z=
+wnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&=
+zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;=
+&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy=
+;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &sh=
+y;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &s=
+hy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;</td></tr></table> <!--[if mso]> <=
+img width=3D"1" height=3D"1" src=3D"https://grnm5.r.ag.d.sendibm3.com/mk/op=
+/sh/1t6AVse4sR7ZnGEfJR2aFJ0TDU8SZF/QFXgBTZKBX45" /> <![endif]-->
+	<!--[if !mso]> <!----> <img style=3D"display:none" src=3D"https://grnm5.r.=
+ag.d.sendibm3.com/mk/op/sh/1t6AVse4sR7ZnGEfJR2aFJ0TDU8SZF/QFXgBTZKBX45" /> =
+<!-- <![endif]-->  <table cellspacing=3D"0" cellpadding=3D"0" border=3D"0" =
+role=3D"presentation" class=3D"nl2go-body-table" width=3D"100%" style=3D"ba=
+ckground-color: #ffffff; width: 100%;"><tr><td> <table cellspacing=3D"0" ce=
+llpadding=3D"0" border=3D"0" role=3D"presentation" width=3D"600" align=3D"c=
+enter" class=3D"r0-o" style=3D"table-layout: fixed; width: 600px;"><tr><td =
+valign=3D"top" class=3D"r1-i" style=3D"background-color: #ffffff;"> <table =
+cellspacing=3D"0" cellpadding=3D"0" border=3D"0" role=3D"presentation" widt=
+h=3D"100%" align=3D"center" class=3D"r2-o" style=3D"table-layout: fixed; wi=
+dth: 100%;"><tr><th width=3D"100%" valign=3D"top" class=3D"r3-c" style=3D"f=
+ont-weight: normal;"> <table cellspacing=3D"0" cellpadding=3D"0" border=3D"=
+0" role=3D"presentation" width=3D"600" align=3D"center" class=3D"r2-o" styl=
+e=3D"table-layout: fixed; width: 600px;"><tr><td class=3D"r5-i" style=3D"fo=
+nt-size: 0px; line-height: 0px; padding-bottom: 15px; padding-top: 15px;"> =
+<img src=3D"https://grnm5.img.ag.d.sendibm3.com/im/sh/H6LFtKvhEmrY.png?u=3D=
+WtVElij8PJZGcPbOZgTkkUyu8wtSFhdp" width=3D"600" border=3D"0" style=3D"displ=
+ay: block; width: 100%;" sib_img_id=3D"0"></td> </tr></table></th> </tr></t=
+able><table cellspacing=3D"0" cellpadding=3D"0" border=3D"0" role=3D"presen=
+tation" width=3D"100%" align=3D"center" class=3D"r2-o" style=3D"table-layou=
+t: fixed; width: 100%;"><tr><td class=3D"r7-i"> <table width=3D"100%" cells=
+pacing=3D"0" cellpadding=3D"0" border=3D"0" role=3D"presentation"><tr><th w=
+idth=3D"100%" valign=3D"top" class=3D"r3-c" style=3D"font-weight: normal;">=
+ <table cellspacing=3D"0" cellpadding=3D"0" border=3D"0" role=3D"presentati=
+on" width=3D"100%" class=3D"r4-o" style=3D"table-layout: fixed; width: 100%=
+;"><tr><td valign=3D"top" class=3D"r8-i" style=3D"padding-left: 1px; paddin=
+g-right: 1px;"> <table width=3D"100%" cellspacing=3D"0" cellpadding=3D"0" b=
+order=3D"0" role=3D"presentation"><tr><td class=3D"r9-c" align=3D"left"> <t=
+able cellspacing=3D"0" cellpadding=3D"0" border=3D"0" role=3D"presentation"=
+ width=3D"100%" class=3D"r10-o" style=3D"background-color: #000000; border-=
+bottom-color: #000000; border-bottom-width: 2px; border-collapse: separate;=
+ border-left-color: #000000; border-left-width: 2px; border-radius: 0px; bo=
+rder-right-color: #000000; border-right-width: 2px; border-style: solid; bo=
+rder-top-color: #000000; border-top-width: 2px; margin-bottom: 5px; margin-=
+top: 10px; table-layout: fixed; width: 100%;"><tr><td align=3D"left" valign=
+=3D"top" class=3D"r11-i nl2go-default-textstyle" style=3D"color: #3b3f44; f=
+ont-family: arial,helvetica,sans-serif; font-size: 16px; line-height: 1.5; =
+word-break: break-word; background-color: #000000; border-radius: -2px; pad=
+ding-bottom: 15px; padding-top: 15px; text-align: left;"> <div><p style=3D"=
+margin: 0; text-align: center;"><span style=3D"color: #FDFBFB; font-size: 1=
+8px;"><strong>LEARNING SPOTLIGHT</strong></span></p></div> </td> </tr></tab=
+le></td> </tr></table></td> </tr></table></th> </tr></table></td> </tr></ta=
+ble><table cellspacing=3D"0" cellpadding=3D"0" border=3D"0" role=3D"present=
+ation" width=3D"100%" align=3D"center" class=3D"r2-o" style=3D"table-layout=
+: fixed; width: 100%;"><tr><td class=3D"r7-i"> <table width=3D"100%" cellsp=
+acing=3D"0" cellpadding=3D"0" border=3D"0" role=3D"presentation"><tr><th wi=
+dth=3D"100%" valign=3D"top" class=3D"r3-c" style=3D"font-weight: normal;"> =
+<table cellspacing=3D"0" cellpadding=3D"0" border=3D"0" role=3D"presentatio=
+n" width=3D"100%" class=3D"r4-o" style=3D"table-layout: fixed; width: 100%;=
+"><tr><td valign=3D"top" class=3D"r8-i" style=3D"padding-left: 1px; padding=
+-right: 1px;"> <table width=3D"100%" cellspacing=3D"0" cellpadding=3D"0" bo=
+rder=3D"0" role=3D"presentation"><tr><td class=3D"r9-c" align=3D"left"> <ta=
+ble cellspacing=3D"0" cellpadding=3D"0" border=3D"0" role=3D"presentation" =
+width=3D"100%" class=3D"r10-o" style=3D"background-color: #fefefe; border-b=
+ottom-color: #000000; border-bottom-width: 2px; border-collapse: separate; =
+border-left-color: #000000; border-left-width: 2px; border-radius: 0px; bor=
+der-right-color: #000000; border-right-width: 2px; border-style: solid; bor=
+der-top-color: #000000; border-top-width: 2px; margin-bottom: 5px; margin-t=
+op: 10px; table-layout: fixed; width: 100%;"><tr><td align=3D"left" valign=
+=3D"top" class=3D"r12-i nl2go-default-textstyle" style=3D"color: #3b3f44; f=
+ont-family: arial,helvetica,sans-serif; font-size: 16px; line-height: 1.5; =
+word-break: break-word; background-color: #fefefe; border-radius: -2px; pad=
+ding-bottom: 15px; padding-left: 12px; padding-right: 5px; padding-top: 15p=
+x; text-align: left;"> <div><p style=3D"margin: 0;"><span style=3D"color: #=
+0E0606;"><strong>Here=E2=80=99s what=E2=80=99s in store for you today:</str=
+ong></span></p><p style=3D"margin: 0; font-style: normal; font-weight: 400;=
+ text-decoration-style: initial; text-decoration-thickness: initial;"><br><=
+strong>=F0=9F=93=B0 AI NEWS</strong></p><ul style=3D"margin: 0; --tw-ring-s=
+hadow: 0 0 #0000; --tw-shadow-colored: 0 0 #0000; --tw-shadow: 0 0 #0000; f=
+ont-style: normal; font-weight: 400; text-decoration-style: initial; text-d=
+ecoration-thickness: initial;"><li style=3D"margin: 0;">=F0=9F=8E=A8 Adobe =
+Firefly Becomes Your AI Studio</li><li style=3D"margin: 0;">=F0=9F=8C=8DAma=
+zon=E2=80=99s Kindle Translate Opens Global Doors</li><li style=3D"margin: =
+0;">=F0=9F=9A=80Microsoft=E2=80=99s Bold Bet: Humanist Superintelligence Ta=
+kes Shape</li></ul></div> </td> </tr></table></td> </tr></table></td> </tr>=
+</table></th> </tr></table></td> </tr></table><table cellspacing=3D"0" cell=
+padding=3D"0" border=3D"0" role=3D"presentation" width=3D"100%" align=3D"ce=
+nter" class=3D"r13-o" style=3D"table-layout: fixed; width: 100%;"><tr class=
+=3D"nl2go-responsive-hide"><td height=3D"8" style=3D"font-size: 8px; line-h=
+eight: 8px;">=C2=AD</td> </tr><tr><td class=3D"r14-i" style=3D"background-c=
+olor: #000000; padding-bottom: 2px; padding-left: 2px; padding-right: 2px; =
+padding-top: 2px;"> <table width=3D"100%" cellspacing=3D"0" cellpadding=3D"=
+0" border=3D"0" role=3D"presentation"><tr><th width=3D"100%" valign=3D"top"=
+ class=3D"r3-c" style=3D"background-color: #ffffff; font-weight: normal;"> =
+<table cellspacing=3D"0" cellpadding=3D"0" border=3D"0" role=3D"presentatio=
+n" width=3D"100%" class=3D"r15-o" style=3D"table-layout: fixed; width: 100%=
+;"><tr><td valign=3D"top" class=3D"r16-i" style=3D"background-color: #fffff=
+f; padding-left: 15px; padding-right: 15px;"> <table width=3D"100%" cellspa=
+cing=3D"0" cellpadding=3D"0" border=3D"0" role=3D"presentation"><tr><td cla=
+ss=3D"r9-c" align=3D"left"> <table cellspacing=3D"0" cellpadding=3D"0" bord=
+er=3D"0" role=3D"presentation" width=3D"100%" class=3D"r17-o" style=3D"tabl=
+e-layout: fixed; width: 100%;"><tr class=3D"nl2go-responsive-hide"><td heig=
+ht=3D"15" style=3D"font-size: 15px; line-height: 15px;">=C2=AD</td> </tr><t=
+r><td align=3D"center" valign=3D"top" class=3D"r18-i nl2go-default-textstyl=
+e" style=3D"color: #3b3f44; font-family: arial,helvetica,sans-serif; font-s=
+ize: 16px; word-break: break-word; line-height: 1; text-align: center;"> <d=
+iv><p style=3D"margin: 0;"><strong>=C2=A0</strong><a href=3D"https://grnm5.=
+r.ag.d.sendibm3.com/mk/cl/f/sh/1t6Af4OiGsDg0cBmJhHwctJ1vzZ3O5/4trwYrgUwMMX"=
+ target=3D"_blank" style=3D"color: #0092ff; text-decoration: underline;" si=
+b_link_id=3D"0" templating=3D"n"><strong><u>Unlock the Power of n8n and See=
+ Advance AI Agents in Action</u></strong></a>=C2=A0</p></div> </td> </tr><t=
+r class=3D"nl2go-responsive-hide"><td height=3D"15" style=3D"font-size: 15p=
+x; line-height: 15px;">=C2=AD</td> </tr></table></td> </tr><tr><td class=3D=
+"r19-c" align=3D"center" style=3D"border-radius: 10px; font-size: 0px; line=
+-height: 0px; padding-bottom: 15px; padding-top: 15px; valign: top;"> <a hr=
+ef=3D"https://grnm5.r.ag.d.sendibm3.com/mk/cl/f/sh/1t6Af4OiGsE8LKOCi3Nrn9Mr=
+JoXn69/juBfDeBdUvEc" target=3D"_blank" style=3D"color: #0092ff; text-decora=
+tion: underline;" sib_link_id=3D"1" templating=3D"n"> <img src=3D"https://g=
+rnm5.img.ag.d.sendibm3.com/im/sh/jywuE_qdtGth.png?u=3DWtVElij8PJZGcrw6m6s6q=
+Q9ACmHHERLt" width=3D"566" border=3D"0" style=3D"display: block; width: 100=
+%; border-radius: 10px;" sib_img_id=3D"1"></a> </td> </tr><tr><td class=3D"=
+r9-c" align=3D"left"> <table cellspacing=3D"0" cellpadding=3D"0" border=3D"=
+0" role=3D"presentation" width=3D"100%" class=3D"r20-o" style=3D"table-layo=
+ut: fixed; width: 100%;"><tr><td align=3D"center" valign=3D"top" class=3D"r=
+21-i nl2go-default-textstyle" style=3D"color: #3b3f44; font-family: arial,h=
+elvetica,sans-serif; font-size: 16px; line-height: 1.5; word-break: break-w=
+ord; text-align: center;"> <div><p style=3D"margin: 0; text-align: justify;=
+">=F0=9F=9A=80 <strong>2-in-1 AI Masterclass on exclusive plug-n-play AI Ag=
+ent : Inside the AI Lab</strong></p><p style=3D"margin: 0; text-align: just=
+ify;">=C2=A0</p><p style=3D"margin: 0; text-align: justify;"><a href=3D"htt=
+ps://grnm5.r.ag.d.sendibm3.com/mk/cl/f/sh/1t6Af4OiGsEag2ad6PTmxPQghdWWoD/ce=
+1plwE2HlFn" target=3D"_blank" style=3D"color: #0092ff; text-decoration: und=
+erline;" sib_link_id=3D"2" templating=3D"n"><strong><u>On Tuesday, 11th Nov=
+ember, 9AM EST</u></strong></a></p><p style=3D"margin: 0; text-align: justi=
+fy;"><br>Step into the future of automation!<br>In this exclusive session, =
+you=E2=80=99ll <strong>learn n8n</strong> =E2=80=94 the no-code workflow to=
+ol powering next-gen automations =E2=80=94 and <a href=3D"https://grnm5.r.a=
+g.d.sendibm3.com/mk/cl/f/sh/1t6Af4OiGsF30kn3UlZi7fUW5SVGWH/gXnmtL05X0H0" ta=
+rget=3D"_blank" rel=3D"noopener noreferrer" style=3D"color: #0092ff; text-d=
+ecoration: underline;" sib_link_id=3D"3" templating=3D"n"><strong><u>explor=
+e 12+ Advanced Plug n Play AI Agents</u></strong></a> built for real-world =
+roles like Sales, Branding, Consulting, and Support.</p><p style=3D"margin:=
+ 0; text-align: justify;">=C2=A0</p><p style=3D"margin: 0; text-align: just=
+ify;">=F0=9F=92=A1 <strong>What you=E2=80=99ll see inside:</strong><br>=E2=
+=9C=85 How AI Agents automate business tasks in minutes<br>=E2=9C=85 How n8=
+n connects tools, APIs, and data =E2=80=94 no coding required<br>=E2=9C=85 =
+Live demos of pre-built Plug n Play Agents ready to customize</p><p style=
+=3D"margin: 0; text-align: justify;"><br>=F0=9F=8E=AF <strong>Join and expe=
+rience how businesses are scaling with AI.</strong></p><p style=3D"margin: =
+0; text-align: justify;">=C2=A0</p><p style=3D"margin: 0; text-align: justi=
+fy;">=C2=A0<a href=3D"https://grnm5.r.ag.d.sendibm3.com/mk/cl/f/sh/1t6Af4Oi=
+GsFVLSzTt7fdHvYLTHU0EL/1bE1XTPffsh1" target=3D"_blank" rel=3D"noopener nore=
+ferrer" style=3D"color: #0092ff; text-decoration: underline;" sib_link_id=
+=3D"4" templating=3D"n"><u>=F0=9F=91=89=C2=A0</u><strong><u>Register Now</u=
+></strong> </a>and take your first step into AI-powered automation.</p></di=
+v> </td> </tr><tr class=3D"nl2go-responsive-hide"><td height=3D"15" style=
+=3D"font-size: 15px; line-height: 15px;">=C2=AD</td> </tr></table></td> </t=
+r><tr><td class=3D"r22-c" align=3D"center" style=3D"align: center; padding-=
+bottom: 15px; padding-top: 15px; valign: top;"> <table cellspacing=3D"0" ce=
+llpadding=3D"0" border=3D"0" role=3D"presentation" width=3D"141" class=3D"r=
+23-o" style=3D"background-color: #000000; border-collapse: separate; border=
+-color: #000000; border-radius: 4px; border-style: solid; border-width: 0px=
+; table-layout: fixed; width: 141px;"><tr><td height=3D"18" align=3D"center=
+" valign=3D"top" class=3D"r24-i nl2go-default-textstyle" style=3D"word-brea=
+k: break-word; background-color: #000000; border-radius: 4px; color: #fffff=
+f; font-family: arial,helvetica,sans-serif; font-size: 16px; font-style: no=
+rmal; line-height: 1.15; padding-bottom: 12px; padding-top: 12px; text-alig=
+n: center;"> <a href=3D"https://grnm5.r.ag.d.sendibm3.com/mk/cl/f/sh/1t6Af4=
+OiGsFxgBBuHTlYSBcAr6SjwP/b0fJVfcDkFb7" class=3D"r25-r default-button" targe=
+t=3D"_blank" data-btn=3D"1" style=3D"font-style: normal; font-weight: norma=
+l; line-height: 1.15; text-decoration: none; word-break: break-word; word-w=
+rap: break-word; display: block; -webkit-text-size-adjust: none; color: #ff=
+ffff; font-family: arial,helvetica,sans-serif; font-size: 16px;" sib_link_i=
+d=3D"5" templating=3D"n"> <span><strong>ENROL NOW</strong></span></a> </td>=
+ </tr></table></td> </tr></table></td> </tr></table></th> </tr></table></td=
+> </tr><tr class=3D"nl2go-responsive-hide"><td height=3D"3" style=3D"font-s=
+ize: 3px; line-height: 3px;">=C2=AD</td> </tr></table><table cellspacing=3D=
+"0" cellpadding=3D"0" border=3D"0" role=3D"presentation" width=3D"100%" ali=
+gn=3D"center" class=3D"r2-o" style=3D"table-layout: fixed; width: 100%;"><t=
+r><td class=3D"r7-i"> <table width=3D"100%" cellspacing=3D"0" cellpadding=
+=3D"0" border=3D"0" role=3D"presentation"><tr><th width=3D"100%" valign=3D"=
+top" class=3D"r3-c" style=3D"font-weight: normal;"> <table cellspacing=3D"0=
+" cellpadding=3D"0" border=3D"0" role=3D"presentation" width=3D"100%" class=
+=3D"r4-o" style=3D"table-layout: fixed; width: 100%;"><tr><td valign=3D"top=
+" class=3D"r8-i" style=3D"padding-left: 1px; padding-right: 1px;"> <table w=
+idth=3D"100%" cellspacing=3D"0" cellpadding=3D"0" border=3D"0" role=3D"pres=
+entation"><tr><td class=3D"r9-c" align=3D"left"> <table cellspacing=3D"0" c=
+ellpadding=3D"0" border=3D"0" role=3D"presentation" width=3D"100%" class=3D=
+"r10-o" style=3D"background-color: #000000; border-bottom-color: #000000; b=
+order-bottom-width: 2px; border-collapse: separate; border-left-color: #000=
+000; border-left-width: 2px; border-radius: 0px; border-right-color: #00000=
+0; border-right-width: 2px; border-style: solid; border-top-color: #000000;=
+ border-top-width: 2px; margin-bottom: 5px; margin-top: 10px; table-layout:=
+ fixed; width: 100%;"><tr><td align=3D"left" valign=3D"top" class=3D"r11-i =
+nl2go-default-textstyle" style=3D"color: #3b3f44; font-family: arial,helvet=
+ica,sans-serif; font-size: 16px; line-height: 1.5; word-break: break-word; =
+background-color: #000000; border-radius: -2px; padding-bottom: 15px; paddi=
+ng-top: 15px; text-align: left;"> <div><p style=3D"margin: 0; text-align: c=
+enter;"><span style=3D"color: #FFFFFF; font-size: 18px;"><strong>LATEST DEV=
+ELOPMENTS</strong></span></p></div> </td> </tr></table></td> </tr></table><=
+/td> </tr></table></th> </tr></table></td> </tr></table><table cellspacing=
+=3D"0" cellpadding=3D"0" border=3D"0" role=3D"presentation" width=3D"100%" =
+align=3D"center" class=3D"r13-o" style=3D"table-layout: fixed; width: 100%;=
+"><tr class=3D"nl2go-responsive-hide"><td height=3D"8" style=3D"font-size: =
+8px; line-height: 8px;">=C2=AD</td> </tr><tr><td class=3D"r14-i" style=3D"b=
+ackground-color: #000000; padding-bottom: 2px; padding-left: 2px; padding-r=
+ight: 2px; padding-top: 2px;"> <table width=3D"100%" cellspacing=3D"0" cell=
+padding=3D"0" border=3D"0" role=3D"presentation"><tr><th width=3D"100%" val=
+ign=3D"top" class=3D"r3-c" style=3D"background-color: #ffffff; font-weight:=
+ normal;"> <table cellspacing=3D"0" cellpadding=3D"0" border=3D"0" role=3D"=
+presentation" width=3D"100%" class=3D"r15-o" style=3D"table-layout: fixed; =
+width: 100%;"><tr><td valign=3D"top" class=3D"r16-i" style=3D"background-co=
+lor: #ffffff; padding-left: 15px; padding-right: 15px;"> <table width=3D"10=
+0%" cellspacing=3D"0" cellpadding=3D"0" border=3D"0" role=3D"presentation">=
+<tr><td class=3D"r9-c" align=3D"left"> <table cellspacing=3D"0" cellpadding=
+=3D"0" border=3D"0" role=3D"presentation" width=3D"100%" class=3D"r17-o" st=
+yle=3D"table-layout: fixed; width: 100%;"><tr class=3D"nl2go-responsive-hid=
+e"><td height=3D"15" style=3D"font-size: 15px; line-height: 15px;">=C2=AD</=
+td> </tr><tr><td align=3D"center" valign=3D"top" class=3D"r18-i nl2go-defau=
+lt-textstyle" style=3D"color: #3b3f44; font-family: arial,helvetica,sans-se=
+rif; font-size: 16px; word-break: break-word; line-height: 1; text-align: c=
+enter;"> <div><p style=3D"margin: 0;"><strong>=F0=9F=8E=A8All In One. All C=
+reative: Adobe Firefly Becomes Your AI Studio</strong></p></div> </td> </tr=
+><tr class=3D"nl2go-responsive-hide"><td height=3D"15" style=3D"font-size: =
+15px; line-height: 15px;">=C2=AD</td> </tr></table></td> </tr><tr><td class=
+=3D"r19-c" align=3D"center" style=3D"border-radius: 10px; font-size: 0px; l=
+ine-height: 0px; padding-bottom: 15px; padding-top: 15px; valign: top;"> <i=
+mg src=3D"https://grnm5.img.ag.d.sendibm3.com/im/sh/cQFSKzY3wSb4.jpg?u=3DWt=
+VElij8PJZGdKGoyXGSwLJQGbf6DB3x" width=3D"566" border=3D"0" style=3D"display=
+: block; width: 100%; border-radius: 10px;" sib_img_id=3D"2"></td> </tr><tr=
+><td class=3D"r26-c nl2go-default-textstyle" align=3D"left" style=3D"color:=
+ #3b3f44; font-family: arial,helvetica,sans-serif; font-size: 16px; line-he=
+ight: 1.5; word-break: break-word; padding-bottom: 11px; text-align: left; =
+valign: top;"> <div><p style=3D"margin: 0;">Adobe Firefly has been transfor=
+med into a full-featured creative AI studio=E2=80=94offering everything fro=
+m concept to delivery in a single place. At its recent premier, Adobe highl=
+ighted key upgrades and capabilities that make this shift possible.</p><p s=
+tyle=3D"margin: 0;"><strong>Key highlights:</strong></p><p style=3D"margin:=
+ 0;">Firefly now supports image, video, audio, vector graphics and more=E2=
+=80=94enabling creators to <strong>ideate, produce and deliver</strong> wit=
+hout switching tools.=C2=A0</p><p style=3D"margin: 0;">The platform incorpo=
+rates both Adobe=E2=80=99s <strong>commercial-safe models</strong> and thir=
+d-party AI models (from Google, OpenAI, Runway and others) so creators can =
+pick the right tool for each task.=C2=A0</p><p style=3D"margin: 0;">New pre=
+mium features: the <strong>Firefly Image Model 5</strong>, high-fidelity vi=
+deo generation, enhanced audio/text-to-speech tools, and layered editing wo=
+rkflows.=C2=A0</p><p style=3D"margin: 0;">Adobe emphasises <strong>creator =
+safety</strong>: All models are trained on content Adobe owns or has licens=
+ed=E2=80=94so outputs are safe for commercial use.=C2=A0</p><p style=3D"mar=
+gin: 0;"><strong>Why it matters:</strong><br>For creators, agencies and bra=
+nds, the traditional =E2=80=9Ctoolchain gap=E2=80=9D (jumping between apps =
+for image generation, video editing, animation, audio) is now shrinking. Fi=
+refly is aiming to be a one-stop space for creative AI workflows=E2=80=94st=
+reamlining ideation, iteration and execution.</p></div> </td> </tr></table>=
+</td> </tr></table></th> </tr></table></td> </tr><tr class=3D"nl2go-respons=
+ive-hide"><td height=3D"3" style=3D"font-size: 3px; line-height: 3px;">=C2=
+=AD</td> </tr></table><table cellspacing=3D"0" cellpadding=3D"0" border=3D"=
+0" role=3D"presentation" width=3D"100%" align=3D"center" class=3D"r13-o" st=
+yle=3D"table-layout: fixed; width: 100%;"><tr class=3D"nl2go-responsive-hid=
+e"><td height=3D"8" style=3D"font-size: 8px; line-height: 8px;">=C2=AD</td>=
+ </tr><tr><td class=3D"r14-i" style=3D"background-color: #000000; padding-b=
+ottom: 2px; padding-left: 2px; padding-right: 2px; padding-top: 2px;"> <tab=
+le width=3D"100%" cellspacing=3D"0" cellpadding=3D"0" border=3D"0" role=3D"=
+presentation"><tr><th width=3D"100%" valign=3D"top" class=3D"r3-c" style=3D=
+"background-color: #ffffff; font-weight: normal;"> <table cellspacing=3D"0"=
+ cellpadding=3D"0" border=3D"0" role=3D"presentation" width=3D"100%" class=
+=3D"r15-o" style=3D"table-layout: fixed; width: 100%;"><tr><td valign=3D"to=
+p" class=3D"r16-i" style=3D"background-color: #ffffff; padding-left: 15px; =
+padding-right: 15px;"> <table width=3D"100%" cellspacing=3D"0" cellpadding=
+=3D"0" border=3D"0" role=3D"presentation"><tr><td class=3D"r9-c" align=3D"l=
+eft"> <table cellspacing=3D"0" cellpadding=3D"0" border=3D"0" role=3D"prese=
+ntation" width=3D"100%" class=3D"r17-o" style=3D"table-layout: fixed; width=
+: 100%;"><tr class=3D"nl2go-responsive-hide"><td height=3D"15" style=3D"fon=
+t-size: 15px; line-height: 15px;">=C2=AD</td> </tr><tr><td align=3D"center"=
+ valign=3D"top" class=3D"r18-i nl2go-default-textstyle" style=3D"color: #3b=
+3f44; font-family: arial,helvetica,sans-serif; font-size: 16px; word-break:=
+ break-word; line-height: 1; text-align: center;"> <div><p style=3D"margin:=
+ 0;"><strong>=F0=9F=8C=8DAmazon=E2=80=99s Kindle Translate Opens Global Doo=
+rs</strong></p></div> </td> </tr><tr class=3D"nl2go-responsive-hide"><td he=
+ight=3D"15" style=3D"font-size: 15px; line-height: 15px;">=C2=AD</td> </tr>=
+</table></td> </tr><tr><td class=3D"r6-c" align=3D"center"> <table cellspac=
+ing=3D"0" cellpadding=3D"0" border=3D"0" role=3D"presentation" width=3D"554=
+" class=3D"r27-o" style=3D"border-collapse: separate; border-radius: 10px; =
+margin-bottom: 0px; margin-top: 0px; table-layout: fixed; width: 554px;"><t=
+r><td class=3D"r28-i" style=3D"border-radius: 10px; font-size: 0px; line-he=
+ight: 0px; padding-bottom: 15px; padding-top: 15px;"> <img src=3D"https://g=
+rnm5.img.ag.d.sendibm3.com/im/sh/YpSfbHirWEs2.png?u=3DWtVElij8PJZGdmbXAxep2=
+GTgKR2vBum1" width=3D"554" border=3D"0" style=3D"display: block; width: 100=
+%; border-radius: 10px;" sib_img_id=3D"3"></td> </tr></table></td> </tr><tr=
+><td class=3D"r26-c nl2go-default-textstyle" align=3D"left" style=3D"color:=
+ #3b3f44; font-family: arial,helvetica,sans-serif; font-size: 16px; line-he=
+ight: 1.5; word-break: break-word; padding-bottom: 11px; text-align: left; =
+valign: top;"> <div><p style=3D"margin: 0;">Amazon has launched <strong>Kin=
+dle Translate</strong>, a new AI-powered translation service for authors us=
+ing its self-publishing platform Kindle Direct Publishing (KDP), aimed at h=
+elping them reach international readers with minimal cost and effort.=C2=A0=
+</p><p style=3D"margin: 0;"><strong>What you should know:</strong></p><p st=
+yle=3D"margin: 0;">The beta service currently supports translation between =
+<strong>English =E2=86=94 Spanish</strong> and <strong>German =E2=86=92 Eng=
+lish</strong>.=C2=A0</p><p style=3D"margin: 0;">Authors can manage translat=
+ions from the KDP dashboard: pick target languages, set pricing, preview tr=
+anslations and publish.=C2=A0</p><p style=3D"margin: 0;">Less than <strong>=
+5 % of Amazon titles</strong> are available in more than one language =E2=
+=80=94 Kindle Translate is designed to help bridge that gap.=C2=A0</p><p st=
+yle=3D"margin: 0;">Translated works will be clearly labelled as =E2=80=9CKi=
+ndle Translate=E2=80=9D editions and are eligible for programs like KDP Sel=
+ect and Kindle Unlimited.=C2=A0</p><p style=3D"margin: 0;">The service is c=
+urrently free in beta, making it especially valuable for independent author=
+s looking to expand globally.=C2=A0</p><p style=3D"margin: 0;"><strong>Why =
+it matters:</strong><br>For indie authors and publishers, this is a game-ch=
+anger =E2=80=94 turning language from a barrier into an opportunity. By mak=
+ing translation accessible and integrated into the publishing workflow, Ama=
+zon may open up new markets and readerships, while offering more multilingu=
+al titles to global audiences.</p></div> </td> </tr></table></td> </tr></ta=
+ble></th> </tr></table></td> </tr><tr class=3D"nl2go-responsive-hide"><td h=
+eight=3D"3" style=3D"font-size: 3px; line-height: 3px;">=C2=AD</td> </tr></=
+table><table cellspacing=3D"0" cellpadding=3D"0" border=3D"0" role=3D"prese=
+ntation" width=3D"100%" align=3D"center" class=3D"r2-o" style=3D"table-layo=
+ut: fixed; width: 100%;"><tr><td class=3D"r7-i"> <table width=3D"100%" cell=
+spacing=3D"0" cellpadding=3D"0" border=3D"0" role=3D"presentation"><tr><th =
+width=3D"100%" valign=3D"top" class=3D"r3-c" style=3D"font-weight: normal;"=
+> <table cellspacing=3D"0" cellpadding=3D"0" border=3D"0" role=3D"presentat=
+ion" width=3D"100%" class=3D"r4-o" style=3D"table-layout: fixed; width: 100=
+%;"><tr><td valign=3D"top" class=3D"r8-i" style=3D"padding-left: 1px; paddi=
+ng-right: 1px;"> <table width=3D"100%" cellspacing=3D"0" cellpadding=3D"0" =
+border=3D"0" role=3D"presentation"><tr><td class=3D"r9-c" align=3D"left"> <=
+table cellspacing=3D"0" cellpadding=3D"0" border=3D"0" role=3D"presentation=
+" width=3D"100%" class=3D"r10-o" style=3D"background-color: #000000; border=
+-bottom-color: #000000; border-bottom-width: 2px; border-collapse: separate=
+; border-left-color: #000000; border-left-width: 2px; border-radius: 0px; b=
+order-right-color: #000000; border-right-width: 2px; border-style: solid; b=
+order-top-color: #000000; border-top-width: 2px; margin-bottom: 5px; margin=
+-top: 10px; table-layout: fixed; width: 100%;"><tr><td align=3D"left" valig=
+n=3D"top" class=3D"r11-i nl2go-default-textstyle" style=3D"color: #3b3f44; =
+font-family: arial,helvetica,sans-serif; font-size: 16px; line-height: 1.5;=
+ word-break: break-word; background-color: #000000; border-radius: -2px; pa=
+dding-bottom: 15px; padding-top: 15px; text-align: left;"> <div><p style=3D=
+"margin: 0; text-align: center;"><span style=3D"color: #FFFBFB; font-size: =
+18px;"><strong>SPOTLIGHT OF THE WEEK</strong></span></p></div> </td> </tr><=
+/table></td> </tr></table></td> </tr></table></th> </tr></table></td> </tr>=
+</table><table cellspacing=3D"0" cellpadding=3D"0" border=3D"0" role=3D"pre=
+sentation" width=3D"100%" align=3D"center" class=3D"r13-o" style=3D"table-l=
+ayout: fixed; width: 100%;"><tr class=3D"nl2go-responsive-hide"><td height=
+=3D"8" style=3D"font-size: 8px; line-height: 8px;">=C2=AD</td> </tr><tr><td=
+ class=3D"r14-i" style=3D"background-color: #000000; padding-bottom: 2px; p=
+adding-left: 2px; padding-right: 2px; padding-top: 2px;"> <table width=3D"1=
+00%" cellspacing=3D"0" cellpadding=3D"0" border=3D"0" role=3D"presentation"=
+><tr><th width=3D"100%" valign=3D"top" class=3D"r3-c" style=3D"background-c=
+olor: #ffffff; font-weight: normal;"> <table cellspacing=3D"0" cellpadding=
+=3D"0" border=3D"0" role=3D"presentation" width=3D"100%" class=3D"r15-o" st=
+yle=3D"table-layout: fixed; width: 100%;"><tr><td valign=3D"top" class=3D"r=
+16-i" style=3D"background-color: #ffffff; padding-left: 15px; padding-right=
+: 15px;"> <table width=3D"100%" cellspacing=3D"0" cellpadding=3D"0" border=
+=3D"0" role=3D"presentation"><tr><td class=3D"r9-c" align=3D"left"> <table =
+cellspacing=3D"0" cellpadding=3D"0" border=3D"0" role=3D"presentation" widt=
+h=3D"100%" class=3D"r17-o" style=3D"table-layout: fixed; width: 100%;"><tr =
+class=3D"nl2go-responsive-hide"><td height=3D"15" style=3D"font-size: 15px;=
+ line-height: 15px;">=C2=AD</td> </tr><tr><td align=3D"center" valign=3D"to=
+p" class=3D"r18-i nl2go-default-textstyle" style=3D"color: #3b3f44; font-fa=
+mily: arial,helvetica,sans-serif; font-size: 16px; word-break: break-word; =
+line-height: 1; text-align: center;"> <div><p id=3D"isPasted" style=3D"marg=
+in: 0; font-style: normal; font-weight: 400; text-decoration-thickness: ini=
+tial; text-decoration-style: initial; --tw-ring-shadow: 0 0 #0000; --tw-sha=
+dow-colored: 0 0 #0000; --tw-shadow: 0 0 #0000;">=C2=A0</p><h3 dir=3D"ltr" =
+style=3D"margin: 0; font-style: normal; text-decoration-thickness: initial;=
+ text-decoration-style: initial;"><a href=3D"https://grnm5.r.ag.d.sendibm3.=
+com/mk/cl/f/sh/1t6Af4OiGsGQ0tOKfprTcRg0EvRTeT/8zyGGWPO05lX" target=3D"_blan=
+k" rel=3D"noopener noreferrer" style=3D"color: #0092ff; text-decoration: un=
+derline;" sib_link_id=3D"6" templating=3D"n"><span style=3D"font-style: nor=
+mal; text-decoration-skip-ink: none;"><strong><span style=3D"font-size: 18p=
+x;"><u>=F0=9F=93=A9 Let AI Build Your LinkedIn=E2=80=94You Just Watch It Gr=
+ow! =F0=9F=9A=80</u></span></strong></span></a></h3><p style=3D"margin: 0;"=
+><br></p><p style=3D"margin: 0; font-style: normal; font-weight: 400; text-=
+decoration-thickness: initial; text-decoration-style: initial;"><span style=
+=3D"font-weight: 400; font-style: normal; text-decoration: none;">Your Link=
+edIn profile could be=C2=A0</span><span style=3D"font-style: normal; text-d=
+ecoration: none;"><strong>bringing you clients, job offers, and new opportu=
+nities</strong></span><span style=3D"font-weight: 400; font-style: normal; =
+text-decoration: none;">=E2=80=94but only if it=E2=80=99s optimized and act=
+ive.</span></p></div> </td> </tr><tr class=3D"nl2go-responsive-hide"><td he=
+ight=3D"15" style=3D"font-size: 15px; line-height: 15px;">=C2=AD</td> </tr>=
+</table></td> </tr><tr><td class=3D"r19-c" align=3D"center" style=3D"border=
+-radius: 10px; font-size: 0px; line-height: 0px; padding-bottom: 15px; padd=
+ing-top: 15px; valign: top;"> <a href=3D"https://grnm5.r.ag.d.sendibm3.com/=
+mk/cl/f/sh/1t6Af4OiGsGsLbal4BxOmhjpckQDMX/GmxOMUF6bJch" target=3D"_blank" s=
+tyle=3D"color: #0092ff; text-decoration: underline;" sib_link_id=3D"7" temp=
+lating=3D"n"> <img src=3D"https://grnm5.img.ag.d.sendibm3.com/im/sh/e9d6n_w=
+Q04HN.png?u=3DWtVElij8PJZGeEwFNO3B8BdwOGQkAeU5" width=3D"566" border=3D"0" =
+style=3D"display: block; width: 100%; border-radius: 10px;" sib_img_id=3D"4=
+"></a> </td> </tr><tr><td class=3D"r26-c nl2go-default-textstyle" align=3D"=
+left" style=3D"color: #3b3f44; font-family: arial,helvetica,sans-serif; fon=
+t-size: 16px; line-height: 1.5; word-break: break-word; padding-bottom: 11p=
+x; text-align: left; valign: top;"> <div><p dir=3D"ltr" id=3D"isPasted" sty=
+le=3D"margin: 0; font-style: normal; font-weight: 400; text-decoration-thic=
+kness: initial; text-decoration-style: initial;"><span style=3D"font-weight=
+: 400; font-style: normal; text-decoration: none;">That=E2=80=99s where AI =
+comes in.=C2=A0</span><span style=3D"font-style: normal; text-decoration: n=
+one;"><strong>The AI-Powered LinkedIn Toolkit</strong></span><span style=3D=
+"font-weight: 400; font-style: normal; text-decoration: none;">=C2=A0does t=
+he hard work for you, helping you=C2=A0</span><span style=3D"font-style: no=
+rmal; text-decoration: none;"><strong>build a standout profile, create enga=
+ging posts, and grow your network effortlessly.</strong></span></p><p dir=
+=3D"ltr" style=3D"margin: 0; font-style: normal; font-weight: 400; text-dec=
+oration-thickness: initial; text-decoration-style: initial;"><br></p><p dir=
+=3D"ltr" style=3D"margin: 0; font-style: normal; font-weight: 400; text-dec=
+oration-thickness: initial; text-decoration-style: initial;"><span style=3D=
+"font-weight: 400; font-style: normal; text-decoration: none;">=C2=A0=E2=9C=
+=85=C2=A0</span><span style=3D"font-style: normal; text-decoration: none;">=
+<strong>AI-Optimized Profile Templates</strong></span><span style=3D"font-w=
+eight: 400; font-style: normal; text-decoration: none;">=C2=A0=E2=80=93 Att=
+ract recruiters & clients instantly</span><span style=3D"font-weight: 400; =
+font-style: normal; text-decoration: none;"><br></span><span style=3D"font-=
+weight: 400; font-style: normal; text-decoration: none;">=C2=A0=E2=9C=85=C2=
+=A0</span><span style=3D"font-style: normal; text-decoration: none;"><stron=
+g>30-Day AI Content Calendar</strong></span><span style=3D"font-weight: 400=
+; font-style: normal; text-decoration: none;">=C2=A0=E2=80=93 Never wonder =
+what to post again</span><span style=3D"font-weight: 400; font-style: norma=
+l; text-decoration: none;"><br></span><span style=3D"font-weight: 400; font=
+-style: normal; text-decoration: none;">=C2=A0=E2=9C=85=C2=A0</span><span s=
+tyle=3D"font-style: normal; text-decoration: none;"><strong>100+ AI-Generat=
+ed Prompts & Hashtags</strong></span><span style=3D"font-weight: 400; font-=
+style: normal; text-decoration: none;">=C2=A0=E2=80=93 More reach, less eff=
+ort</span><span style=3D"font-weight: 400; font-style: normal; text-decorat=
+ion: none;"><br></span><span style=3D"font-weight: 400; font-style: normal;=
+ text-decoration: none;">=C2=A0=E2=9C=85=C2=A0</span><span style=3D"font-st=
+yle: normal; text-decoration: none;"><strong>DM & Networking Scripts</stron=
+g></span><span style=3D"font-weight: 400; font-style: normal; text-decorati=
+on: none;">=C2=A0=E2=80=93 Build connections that open doors</span><span st=
+yle=3D"font-weight: 400; font-style: normal; text-decoration: none;"><br></=
+span><span style=3D"font-weight: 400; font-style: normal; text-decoration: =
+none;">=C2=A0=E2=9C=85=C2=A0</span><span style=3D"font-style: normal; text-=
+decoration: none;"><strong>Performance Tracker</strong></span><span style=
+=3D"font-weight: 400; font-style: normal; text-decoration: none;">=C2=A0=E2=
+=80=93 See your progress & improve fast</span></p><p dir=3D"ltr" style=3D"m=
+argin: 0; font-style: normal; font-weight: 400; text-decoration-thickness: =
+initial; text-decoration-style: initial;"><br></p><p dir=3D"ltr" style=3D"m=
+argin: 0; font-style: normal; font-weight: 400; text-decoration-thickness: =
+initial; text-decoration-style: initial;"><span style=3D"font-weight: 400; =
+font-style: normal; text-decoration: none;">=F0=9F=9A=80=C2=A0</span><span =
+style=3D"font-style: normal; text-decoration: none;"><strong>81% OFF =E2=80=
+=93 Limited Time Only!</strong></span><span style=3D"font-style: normal; te=
+xt-decoration: none;"><strong><br></strong></span><span style=3D"font-weigh=
+t: 400; font-style: normal; text-decoration: none;">=C2=A0$209=C2=A0</span>=
+<span style=3D"font-style: normal; text-decoration: none;"><strong>=E2=86=
+=92=C2=A0</strong></span><a href=3D"https://grnm5.r.ag.d.sendibm3.com/mk/cl=
+/f/sh/1t6Af4OiGsHKgJnBSY3Jwxnf0ZOx4b/CsvbmjG-PWU0" target=3D"_blank" rel=3D=
+"noopener noreferrer" style=3D"color: #0092ff; text-decoration: none;" sib_=
+link_id=3D"8" templating=3D"n"><span style=3D"font-style: normal; text-deco=
+ration-skip-ink: none;"><u><strong>NOW JUST $29!</strong></u></span></a></p=
+><p dir=3D"ltr" style=3D"margin: 0; font-style: normal; font-weight: 400; t=
+ext-decoration-thickness: initial; text-decoration-style: initial;"><br></p=
+><p dir=3D"ltr" style=3D"margin: 0; font-style: normal; font-weight: 400; t=
+ext-decoration-thickness: initial; text-decoration-style: initial;"><span s=
+tyle=3D"font-weight: 400; font-style: normal; text-decoration: none;">=F0=
+=9F=93=A5=C2=A0</span><span style=3D"font-style: normal; text-decoration: n=
+one;"><strong>Instant Download =E2=80=93 No Waiting, Just Results!</strong>=
+</span></p><p style=3D"margin: 0; font-style: normal; font-weight: 400; tex=
+t-decoration-thickness: initial; text-decoration-style: initial;"><span sty=
+le=3D"font-weight: 400; font-style: normal; text-decoration: none;">=F0=9F=
+=91=87</span><a href=3D"https://grnm5.r.ag.d.sendibm3.com/mk/cl/f/sh/1t6Af4=
+OiGsHn11zbqu9F7DrUOONgmf/iNfa4pn1UGiq" style=3D"color: #0092ff; text-decora=
+tion: none;" sib_link_id=3D"9" templating=3D"n"><span style=3D"font-weight:=
+ 400; font-style: normal; text-decoration-skip-ink: none;"><u>=C2=A0</u></s=
+pan><span style=3D"font-style: normal; text-decoration-skip-ink: none;"><u>=
+<strong>Let AI Take Over=E2=80=94Get Your Toolkit Now!</strong></u></span><=
+/a></p></div> </td> </tr><tr><td class=3D"r6-c" align=3D"center"> <table ce=
+llspacing=3D"0" cellpadding=3D"0" border=3D"0" role=3D"presentation" width=
+=3D"160" class=3D"r29-o" style=3D"table-layout: fixed; width: 160px;"><tr c=
+lass=3D"nl2go-responsive-hide"><td height=3D"13" style=3D"font-size: 13px; =
+line-height: 13px;">=C2=AD</td> </tr><tr><td height=3D"18" align=3D"center"=
+ valign=3D"top" class=3D"r30-i nl2go-default-textstyle" style=3D"color: #3b=
+3f44; font-family: arial,helvetica,sans-serif; font-size: 16px; line-height=
+: 1.5; word-break: break-word;">  <!--[if mso]> <v:roundrect xmlns:v=3D"urn=
+:schemas-microsoft-com:vml" xmlns:w=3D"urn:schemas-microsoft-com:office:wor=
+d" href=3D"https://grnm5.r.ag.d.sendibm3.com/mk/cl/f/sh/7nVU1aA2nfsZpYjcWCw=
+xYJ2Jn1XKvLl/ovEvCLqKzPtm" style=3D"v-text-anchor:middle; height: 53px; wid=
+th: 159px;" arcsize=3D"15%" fillcolor=3D"#000000" strokecolor=3D"#000000" s=
+trokeweight=3D"1px" data-btn=3D"2" sib_link_id=3D"10" templating=3D"n"> <w:=
+anchorlock> </w:anchorlock> <v:textbox inset=3D"0,0,0,0"> <div style=3D"dis=
+play:none;"> <center class=3D"default-button"><span>Get Yours Now</span></c=
+enter> </div> </v:textbox> </v:roundrect> <![endif]-->  <!--[if !mso]><!-- =
+--> <a href=3D"https://grnm5.r.ag.d.sendibm3.com/mk/cl/f/sh/7nVU1aA2nfsZpYj=
+cWCwxYJ2Jn1XKvLl/ovEvCLqKzPtm" class=3D"r31-r default-button" target=3D"_bl=
+ank" data-btn=3D"2" style=3D"font-style: normal; font-weight: normal; line-=
+height: 1.15; text-decoration: none; word-break: break-word; border-style: =
+solid; word-wrap: break-word; display: block; -webkit-text-size-adjust: non=
+e; background-color: #000000; border-color: #666666; border-radius: 8px; bo=
+rder-width: 0px; color: #ffffff; font-family: arial,helvetica,sans-serif; f=
+ont-size: 16px; height: 18px; mso-hide: all; padding-bottom: 18px; padding-=
+left: 3px; padding-right: 3px; padding-top: 18px; width: 154px;" sib_link_i=
+d=3D"10" templating=3D"n"> <span>Get Yours Now</span></a> <!--<![endif]--> =
+</td> </tr><tr class=3D"nl2go-responsive-hide"><td height=3D"15" style=3D"f=
+ont-size: 15px; line-height: 15px;">=C2=AD</td> </tr></table></td> </tr></t=
+able></td> </tr></table></th> </tr></table></td> </tr><tr class=3D"nl2go-re=
+sponsive-hide"><td height=3D"3" style=3D"font-size: 3px; line-height: 3px;"=
+>=C2=AD</td> </tr></table><table cellspacing=3D"0" cellpadding=3D"0" border=
+=3D"0" role=3D"presentation" width=3D"100%" align=3D"center" class=3D"r13-o=
+" style=3D"table-layout: fixed; width: 100%;"><tr class=3D"nl2go-responsive=
+-hide"><td height=3D"8" style=3D"font-size: 8px; line-height: 8px;">=C2=AD<=
+/td> </tr><tr><td class=3D"r14-i" style=3D"background-color: #000000; paddi=
+ng-bottom: 2px; padding-left: 2px; padding-right: 2px; padding-top: 2px;"> =
+<table width=3D"100%" cellspacing=3D"0" cellpadding=3D"0" border=3D"0" role=
+=3D"presentation"><tr><th width=3D"100%" valign=3D"top" class=3D"r3-c" styl=
+e=3D"background-color: #ffffff; font-weight: normal;"> <table cellspacing=
+=3D"0" cellpadding=3D"0" border=3D"0" role=3D"presentation" width=3D"100%" =
+class=3D"r15-o" style=3D"table-layout: fixed; width: 100%;"><tr><td valign=
+=3D"top" class=3D"r16-i" style=3D"background-color: #ffffff; padding-left: =
+15px; padding-right: 15px;"> <table width=3D"100%" cellspacing=3D"0" cellpa=
+dding=3D"0" border=3D"0" role=3D"presentation"><tr><td class=3D"r9-c" align=
+=3D"left"> <table cellspacing=3D"0" cellpadding=3D"0" border=3D"0" role=3D"=
+presentation" width=3D"100%" class=3D"r17-o" style=3D"table-layout: fixed; =
+width: 100%;"><tr class=3D"nl2go-responsive-hide"><td height=3D"15" style=
+=3D"font-size: 15px; line-height: 15px;">=C2=AD</td> </tr><tr><td align=3D"=
+center" valign=3D"top" class=3D"r18-i nl2go-default-textstyle" style=3D"col=
+or: #3b3f44; font-family: arial,helvetica,sans-serif; font-size: 16px; word=
+-break: break-word; line-height: 1; text-align: center;"> <div><p style=3D"=
+margin: 0;"><strong>=F0=9F=9A=80Microsoft=E2=80=99s Bold Bet: Humanist Supe=
+rintelligence Takes Shape</strong></p></div> </td> </tr><tr class=3D"nl2go-=
+responsive-hide"><td height=3D"15" style=3D"font-size: 15px; line-height: 1=
+5px;">=C2=AD</td> </tr></table></td> </tr><tr><td class=3D"r19-c" align=3D"=
+center" style=3D"border-radius: 10px; font-size: 0px; line-height: 0px; pad=
+ding-bottom: 15px; padding-top: 15px; valign: top;"> <img src=3D"https://gr=
+nm5.img.ag.d.sendibm3.com/im/sh/I--AaHqns0sh.png?u=3DWtVElij8PJZGehGxZoRXE6=
+oCS5oZ9OC9" width=3D"566" border=3D"0" style=3D"display: block; width: 100%=
+; border-radius: 10px;" sib_img_id=3D"5"></td> </tr><tr><td class=3D"r26-c =
+nl2go-default-textstyle" align=3D"left" style=3D"color: #3b3f44; font-famil=
+y: arial,helvetica,sans-serif; font-size: 16px; line-height: 1.5; word-brea=
+k: break-word; padding-bottom: 11px; text-align: left; valign: top;"> <div>=
+<p style=3D"margin: 0;">Microsoft has officially launched the <strong>MAI S=
+uperintelligence Team</strong>, a new internal division aimed at developing=
+ advanced AI systems that go beyond human capabilities=E2=80=94but remain f=
+irmly under human control. The team is led by Mustafa Suleyman, CEO of Micr=
+osoft AI, who committed =E2=80=9Ca lot of money=E2=80=9D to the effort and =
+emphasized that their mission is not to build an unconstrained general inte=
+lligence, but one that is practical, problem-oriented and built to serve hu=
+manity.=C2=A0</p><p style=3D"margin: 0;"><br></p><p style=3D"margin: 0;"><s=
+trong>Key points to know:</strong></p><p style=3D"margin: 0;">This new init=
+iative rejects the narrative of a race to indefinite Artificial General Int=
+elligence (AGI). Instead, it focuses on <strong>=E2=80=9Chumanist superinte=
+lligence=E2=80=9D</strong>=E2=80=94AI systems designed to assist humans, ta=
+ckle real-world challenges like healthcare and clean energy, and operate un=
+der rigorous alignment and control.=C2=A0</p><p style=3D"margin: 0;"><br></=
+p><p style=3D"margin: 0;">The team will begin with domain-specific applicat=
+ions (rather than open-ended intelligence), such as medical diagnosis, scie=
+ntific discovery, and advanced planning, aiming to achieve =E2=80=9Cexpert-=
+level performance=E2=80=9D in certain fields within the next two to three y=
+ears.</p><p style=3D"margin: 0;"><br></p><p style=3D"margin: 0;">Microsoft =
+sees this move as both strategic and philosophical: while it remains in par=
+tnership with OpenAI, it is branching out with its own advanced research, s=
+eeking independence in the long run.=C2=A0</p><p style=3D"margin: 0;"><br><=
+/p><p style=3D"margin: 0;"><strong>Why it matters:</strong><br>In the rapid=
+ly evolving AI race, Microsoft is signalling a new phase=E2=80=94one define=
+d by scale <em>and</em> caution. By building powerful AI under the banner o=
+f human-centric values, the company aims to play a leading role not just in=
+ tools, but in shaping how advanced AI is built, deployed and controlled. F=
+or our readers, this means a shift: we=E2=80=99re no longer only talking ab=
+out =E2=80=98smarter chatbots=E2=80=99=E2=80=94we=E2=80=99re looking at mac=
+hines aiming to make breakthroughs in medicine, science and the fundamental=
+s of human well-being.</p></div> </td> </tr></table></td> </tr></table></th=
+> </tr></table></td> </tr><tr class=3D"nl2go-responsive-hide"><td height=3D=
+"3" style=3D"font-size: 3px; line-height: 3px;">=C2=AD</td> </tr></table><t=
+able cellspacing=3D"0" cellpadding=3D"0" border=3D"0" role=3D"presentation"=
+ width=3D"100%" align=3D"center" class=3D"r2-o" style=3D"table-layout: fixe=
+d; width: 100%;"><tr><td class=3D"r7-i"> <table width=3D"100%" cellspacing=
+=3D"0" cellpadding=3D"0" border=3D"0" role=3D"presentation"><tr><th width=
+=3D"100%" valign=3D"top" class=3D"r3-c" style=3D"font-weight: normal;"> <ta=
+ble cellspacing=3D"0" cellpadding=3D"0" border=3D"0" role=3D"presentation" =
+width=3D"100%" class=3D"r4-o" style=3D"table-layout: fixed; width: 100%;"><=
+tr><td valign=3D"top" class=3D"r8-i" style=3D"padding-left: 1px; padding-ri=
+ght: 1px;"> <table width=3D"100%" cellspacing=3D"0" cellpadding=3D"0" borde=
+r=3D"0" role=3D"presentation"><tr><td class=3D"r9-c" align=3D"left"> <table=
+ cellspacing=3D"0" cellpadding=3D"0" border=3D"0" role=3D"presentation" wid=
+th=3D"100%" class=3D"r10-o" style=3D"background-color: #000000; border-bott=
+om-color: #000000; border-bottom-width: 2px; border-collapse: separate; bor=
+der-left-color: #000000; border-left-width: 2px; border-radius: 0px; border=
+-right-color: #000000; border-right-width: 2px; border-style: solid; border=
+-top-color: #000000; border-top-width: 2px; margin-bottom: 5px; margin-top:=
+ 10px; table-layout: fixed; width: 100%;"><tr><td align=3D"left" valign=3D"=
+top" class=3D"r11-i nl2go-default-textstyle" style=3D"color: #3b3f44; font-=
+family: arial,helvetica,sans-serif; font-size: 16px; line-height: 1.5; word=
+-break: break-word; background-color: #000000; border-radius: -2px; padding=
+-bottom: 15px; padding-top: 15px; text-align: left;"> <div><p style=3D"marg=
+in: 0; text-align: center;"><span style=3D"color: rgb(254, 254, 254); font-=
+size: 18px;"><strong>QUICK HITS</strong></span></p></div> </td> </tr></tabl=
+e></td> </tr></table></td> </tr></table></th> </tr></table></td> </tr></tab=
+le><table cellspacing=3D"0" cellpadding=3D"0" border=3D"0" role=3D"presenta=
+tion" width=3D"100%" align=3D"center" class=3D"r13-o" style=3D"table-layout=
+: fixed; width: 100%;"><tr class=3D"nl2go-responsive-hide"><td height=3D"8"=
+ style=3D"font-size: 8px; line-height: 8px;">=C2=AD</td> </tr><tr><td class=
+=3D"r14-i" style=3D"background-color: #000000; padding-bottom: 2px; padding=
+-left: 2px; padding-right: 2px; padding-top: 2px;"> <table width=3D"100%" c=
+ellspacing=3D"0" cellpadding=3D"0" border=3D"0" role=3D"presentation"><tr><=
+th width=3D"100%" valign=3D"top" class=3D"r3-c" style=3D"background-color: =
+#ffffff; font-weight: normal;"> <table cellspacing=3D"0" cellpadding=3D"0" =
+border=3D"0" role=3D"presentation" width=3D"100%" class=3D"r15-o" style=3D"=
+table-layout: fixed; width: 100%;"><tr><td valign=3D"top" class=3D"r16-i" s=
+tyle=3D"background-color: #ffffff; padding-left: 15px; padding-right: 15px;=
+"> <table width=3D"100%" cellspacing=3D"0" cellpadding=3D"0" border=3D"0" r=
+ole=3D"presentation"><tr><td class=3D"r26-c nl2go-default-textstyle" align=
+=3D"left" style=3D"color: #3b3f44; font-family: arial,helvetica,sans-serif;=
+ font-size: 16px; line-height: 1.5; word-break: break-word; padding-bottom:=
+ 11px; text-align: left; valign: top;"> <div><p style=3D"margin: 0;"><span =
+style=3D"color: rgb(14,6,6); font-size: 24px;"><strong>=F0=9F=93=B0 Everyth=
+ing else in AI today</strong></span></p><p style=3D"margin: 0;">=C2=A0</p><=
+ul style=3D"margin: 0;"><li style=3D"margin: 0;">=F0=9F=92=B0 <strong>Anthr=
+opic</strong> projects up to <strong>$70B in revenue by 2028</strong>, sign=
+aling massive enterprise AI growth ahead.</li><li style=3D"margin: 0;">=F0=
+=9F=8E=AC <strong>OpenAI=E2=80=99s Sora</strong> rolls out on <strong>Andro=
+id</strong> across 7 countries, bringing text-to-video creation to mobile u=
+sers.</li><li style=3D"margin: 0;">=F0=9F=9B=8D=EF=B8=8F <strong>Shopify</s=
+trong> reports <strong>7=C3=97 more AI-driven traffic</strong> and <strong>=
+11=C3=97 higher AI-powered purchases</strong> this year.</li><li style=3D"m=
+argin: 0;">=F0=9F=92=A1 <strong>Cognition</strong> debuts <strong>Codemaps<=
+/strong>, an AI tool that visually maps codebases for faster software under=
+standing.</li></ul></div> </td> </tr></table></td> </tr></table></th> </tr>=
+</table></td> </tr><tr class=3D"nl2go-responsive-hide"><td height=3D"3" sty=
+le=3D"font-size: 3px; line-height: 3px;">=C2=AD</td> </tr></table><table ce=
+llspacing=3D"0" cellpadding=3D"0" border=3D"0" role=3D"presentation" width=
+=3D"100%" align=3D"center" class=3D"r13-o" style=3D"table-layout: fixed; wi=
+dth: 100%;"><tr class=3D"nl2go-responsive-hide"><td height=3D"8" style=3D"f=
+ont-size: 8px; line-height: 8px;">=C2=AD</td> </tr><tr><td class=3D"r14-i" =
+style=3D"background-color: #000000; padding-bottom: 2px; padding-left: 2px;=
+ padding-right: 2px; padding-top: 2px;"> <table width=3D"100%" cellspacing=
+=3D"0" cellpadding=3D"0" border=3D"0" role=3D"presentation"><tr><th width=
+=3D"100%" valign=3D"top" class=3D"r3-c" style=3D"background-color: #000000;=
+ font-weight: normal;"> <table cellspacing=3D"0" cellpadding=3D"0" border=
+=3D"0" role=3D"presentation" width=3D"100%" class=3D"r15-o" style=3D"table-=
+layout: fixed; width: 100%;"><tr><td valign=3D"top" class=3D"r32-i" style=
+=3D"background-color: #000000; padding-left: 15px; padding-right: 15px;"> <=
+table width=3D"100%" cellspacing=3D"0" cellpadding=3D"0" border=3D"0" role=
+=3D"presentation"><tr><td class=3D"r9-c" align=3D"left"> <table cellspacing=
+=3D"0" cellpadding=3D"0" border=3D"0" role=3D"presentation" width=3D"100%" =
+class=3D"r20-o" style=3D"table-layout: fixed; width: 100%;"><tr><td align=
+=3D"center" valign=3D"top" class=3D"r33-i nl2go-default-textstyle" style=3D=
+"color: #3b3f44; font-family: arial,helvetica,sans-serif; font-size: 16px; =
+line-height: 1.5; word-break: break-word; background-color: #000000; text-a=
+lign: center;"> <div><p style=3D"margin: 0;"><span style=3D"color: #FFFFFF;=
+ font-size: 13px;">AI Shots</span><br><span style=3D"color: #FFFFFF; font-s=
+ize: 13px;">Tisch Way #110San Jose, CA 95128</span></p><p style=3D"margin: =
+0;">=C2=A0</p><p style=3D"margin: 0;"><span style=3D"color: #FFFFFF; font-s=
+ize: 11px;">You've received it because you've subscribed to our newsletter.=
+</span></p><p style=3D"margin: 0;"><span style=3D"color: #FFFFFF; font-size=
+: 11px;">Unsubscribe</span></p></div> </td> </tr><tr class=3D"nl2go-respons=
+ive-hide"><td height=3D"15" style=3D"font-size: 15px; line-height: 15px;">=
+=C2=AD</td> </tr></table></td> </tr></table></td> </tr></table></th> </tr><=
+/table></td> </tr><tr class=3D"nl2go-responsive-hide"><td height=3D"3" styl=
+e=3D"font-size: 3px; line-height: 3px;">=C2=AD</td> </tr></table></td> </tr=
+></table></td> </tr></table> <div align=3D"center" style=3D"color: #727272;=
+ font-size: 10px;">If you wish to unsubscribe from our newsletter, click <a=
+ style=3D"color:#01a4c6;" target=3D"_blank" href=3D"https://grnm5.r.ag.d.se=
+ndibm3.com/mk/un/v2/sh/1t6AVsdYhqSR1j22mxtzoOibdXIN8D/uWuuMKIYju2T">here</a=
+></div>  </body></html>
+
+
+---------?=_81715-8537756006324--
+
