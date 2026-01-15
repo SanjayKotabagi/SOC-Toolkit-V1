@@ -1,0 +1,35 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>IP Scan Result for {{ ip }}</h2>
+
+{% if vt.error %}
+  <div class="alert alert-danger">{{ vt.error }}</div>
+{% else %}
+  <div class="mb-3">
+    <span class="badge bg-info">Risk Score: {{ vt.risk_score }}</span>
+    <span class="badge 
+      {% if vt.risk_level == 'High' %}bg-danger
+      {% elif vt.risk_level == 'Medium' %}bg-warning text-dark
+      {% else %}bg-success{% endif %}">
+      {{ vt.risk_level }} Risk
+    </span>
+  </div>
+
+  <ul class="list-group mb-3">
+    <li class="list-group-item bg-dark text-light"><strong>Country:</strong> {{ vt.country or '-' }}</li>
+    <li class="list-group-item bg-dark text-light"><strong>ASN:</strong> {{ vt.asn or '-' }}</li>
+  </ul>
+
+  <h5>Last Analysis Stats</h5>
+  <ul class="list-group mb-3">
+    {% for k, v in vt.stats.items() %}
+      <li class="list-group-item bg-dark text-light">{{ k }}: {{ v }}</li>
+    {% endfor %}
+  </ul>
+
+  {% if vt.whois %}
+    <h5>WHOIS (truncated)</h5>
+    <pre class="bg-black text-light p-3" style="white-space: pre-wrap;">{{ vt.whois }}</pre>
+  {% endif %}
+{% endif %}
+{% endblock %}

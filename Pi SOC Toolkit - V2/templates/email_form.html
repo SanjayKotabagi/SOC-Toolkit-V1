@@ -1,0 +1,46 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="container mt-4">
+  <h2>Email Investigation</h2>
+  <p class="text-muted">
+    Paste raw email headers/body OR upload a <code>.eml</code> file.
+  </p>
+
+  {% if error %}
+    <div class="alert alert-danger">{{ error }}</div>
+  {% endif %}
+
+  {% if analysis %}
+    <div class="alert alert-success">
+      <h5>Analysis Result</h5>
+      <pre style="white-space: pre-wrap;">{{ analysis }}</pre>
+    </div>
+  {% endif %}
+
+  <form method="post" enctype="multipart/form-data">
+    <div class="mb-3">
+      <label for="email_raw" class="form-label">Raw email (headers + body)</label>
+      <textarea
+        class="form-control"
+        id="email_raw"
+        name="email_raw"
+        rows="10"
+        placeholder="Paste full email source here..."
+      >{{ request.form.email_raw or '' }}</textarea>
+    </div>
+
+    <div class="mb-3">
+      <label for="eml_file" class="form-label">
+        OR upload .eml file
+      </label>
+      <input class="form-control" type="file" id="eml_file" name="eml_file" accept=".eml">
+      <div class="form-text">
+        If you choose a file, the pasted text above will be ignored.
+      </div>
+    </div>
+
+    <button type="submit" class="btn btn-primary">Analyze Email</button>
+  </form>
+</div>
+{% endblock %}

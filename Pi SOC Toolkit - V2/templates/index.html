@@ -1,0 +1,36 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="text-center mt-5">
+  <h1>SOC Analyst Toolkit</h1>
+  <p class="lead">Running on your Raspberry Pi Zero 2 W</p>
+  <div class="row mt-4">
+    <div class="col-md-4 mb-3">
+      <div class="card h-100">
+        <div class="card-body">
+          <h5 class="card-title">Email Investigation</h5>
+          <p class="card-text">Analyze raw emails or .eml files, headers, URLs, IPs, attachments and phishing risk.</p>
+          <a href="{{ url_for('email_investigation') }}" class="btn btn-primary">Open</a>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-4 mb-3">
+      <div class="card h-100">
+        <div class="card-body">
+          <h5 class="card-title">IP Scan</h5>
+          <p class="card-text">Check IP reputation, abuse score, geo info, and WHOIS.</p>
+          <a href="{{ url_for('ipscan') }}" class="btn btn-primary">Open</a>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-4 mb-3">
+      <div class="card h-100">
+        <div class="card-body">
+          <h5 class="card-title">URL Scan</h5>
+          <p class="card-text">Scan URLs with VT, view DNS data and WHOIS.</p>
+          <a href="{{ url_for('urlscan_view') }}" class="btn btn-primary">URL Scan</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+{% endblock %}

@@ -1,0 +1,74 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="container mt-4">
+  <h2>IP Scan</h2>
+  <form method="POST" class="mb-4">
+    <div class="mb-3">
+      <label class="form-label">IP address</label>
+      <input type="text" name="ip" class="form-control" placeholder="8.8.8.8">
+    </div>
+    <button class="btn btn-primary" type="submit">Scan IP</button>
+  </form>
+
+  {% if result %}
+  <hr>
+  <h4>IP: {{ result.ip }}</h4>
+
+  <h5 class="mt-3">VirusTotal</h5>
+  {% if result.vt.stats %}
+  <ul>
+    <li>Harmless: {{ result.vt.stats.harmless or 0 }}</li>
+    <li>Malicious: {{ result.vt.stats.malicious or 0 }}</li>
+    <li>Suspicious: {{ result.vt.stats.suspicious or 0 }}</li>
+  </ul>
+  {% if result.vt.link %}
+  <a href="{{ result.vt.link }}" target="_blank">Open in VT</a>
+  {% endif %}
+  {% elif result.vt.error %}
+  <p class="text-danger">{{ result.vt.error }}</p>
+  {% else %}
+  <p>{{ result.vt.info or "No VT key / data" }}</p>
+  {% endif %}
+
+  <h5 class="mt-3">AbuseIPDB</h5>
+  {% if result.abuse.abuse_confidence_score is not none %}
+  <ul>
+    <li>Abuse Confidence: {{ result.abuse.abuse_confidence_score }} / 100</li>
+    <li>Total Reports: {{ result.abuse.total_reports }}</li>
+    <li>Country: {{ result.abuse.country_code }}</li>
+    <li>ISP: {{ result.abuse.isp }}</li>
+    <li>Usage Type: {{ result.abuse.usage_type }}</li>
+  </ul>
+  {% elif result.abuse.error %}
+  <p class="text-danger">{{ result.abuse.error }}</p>
+  {% else %}
+  <p>{{ result.abuse.info or "No AbuseIPDB key / data" }}</p>
+  {% endif %}
+
+  <h5 class="mt-3">GeoIP</h5>
+  {% if result.geo.ip %}
+  <ul>
+    <li>IP: {{ result.geo.ip }}</li>
+    <li>City: {{ result.geo.city }}</li>
+    <li>Region: {{ result.geo.region }}</li>
+    <li>Country: {{ result.geo.country }}</li>
+    <li>Org: {{ result.geo.org }}</li>
+    <li>Location: {{ result.geo.loc }}</li>
+  </ul>
+  {% elif result.geo.error %}
+  <p class="text-danger">{{ result.geo.error }}</p>
+  {% endif %}
+
+  <h5 class="mt-3">WHOIS</h5>
+  {% if result.whois.raw %}
+  <pre style="white-space: pre-wrap;">
+{% for k, v in result.whois.raw.items() %}
+{{ k }}: {{ v }}
+{% endfor %}
+  </pre>
+  {% elif result.whois.error %}
+  <p class="text-danger">{{ result.whois.error }}</p>
+  {% endif %}
+  {% endif %}
+</div>
+{% endblock %}

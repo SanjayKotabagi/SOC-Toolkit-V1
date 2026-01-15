@@ -1,0 +1,6 @@
+dnspython
+Flask
+python-dotenv
+python_whois
+Requests
+Werkzeug

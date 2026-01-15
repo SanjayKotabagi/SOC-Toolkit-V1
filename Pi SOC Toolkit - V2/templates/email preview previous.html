@@ -1,0 +1,157 @@
+
+  <!-- {% if result %}
+  <hr>
+  <h4>Metadata</h4>
+  <ul>
+    <li><strong>From:</strong> {{ result.parsed.meta.from }}</li>
+    <li><strong>To:</strong> {{ result.parsed.meta.to }}</li>
+    <li><strong>Subject:</strong> {{ result.parsed.meta.subject }}</li>
+    <li><strong>Date:</strong> {{ result.parsed.meta.date }}</li>
+    <li><strong>Message-ID:</strong> {{ result.parsed.meta.message_id }}</li>
+  </ul>
+
+  <h4>Authentication (SPF / DKIM / DMARC)</h4>
+  <ul>
+    <li><strong>SPF:</strong> {{ result.parsed.auth.spf or "N/A" }}</li>
+    <li><strong>DKIM:</strong> {{ result.parsed.auth.dkim or "N/A" }}</li>
+    <li><strong>DMARC:</strong> {{ result.parsed.auth.dmarc or "N/A" }}</li>
+  </ul>
+
+  <h4>Phishing Score</h4>
+  <p>
+    <strong>Score:</strong> {{ result.phishing.score }} / 100
+  </p>
+  <ul>
+    {% for reason in result.phishing.reasons %}
+    <li>{{ reason }}</li>
+    {% endfor %}
+  </ul>
+
+  <h4>Extracted URLs</h4>
+  {% if result.parsed.urls %}
+  <ul>
+    {% for u in result.parsed.urls %}
+    <li><code>{{ u }}</code></li>
+    {% endfor %}
+  </ul>
+  {% else %}
+  <p class="text-muted">No URLs found.</p>
+  {% endif %}
+
+  <h4>Extracted IPs + Reputation</h4>
+  {% if result.parsed.ips %}
+  <table class="table table-sm table-bordered">
+    <thead>
+      <tr>
+        <th>IP</th>
+        <th>VirusTotal</th>
+        <th>AbuseIPDB</th>
+      </tr>
+    </thead>
+    <tbody>
+      {% for ip in result.parsed.ips %}
+      <tr>
+        <td>{{ ip }}</td>
+        <td>
+          {% set vt = result.ip_reputations[ip] %}
+          {% if vt.stats %}
+          Detected malicious: {{ vt.stats.malicious or 0 }}<br>
+          Suspicious: {{ vt.stats.suspicious or 0 }}<br>
+          Harmless: {{ vt.stats.harmless or 0 }}<br>
+          {% if vt.link %}
+          <a href="{{ vt.link }}" target="_blank">Open in VT</a>
+          {% endif %}
+          {% elif vt.error %}
+          <span class="text-danger">{{ vt.error }}</span>
+          {% else %}
+          {{ vt.info or "No data" }}
+          {% endif %}
+        </td>
+        <td>
+          {% set ab = result.abuseipdb[ip] %}
+          {% if ab.abuse_confidence_score is not none %}
+          Score: {{ ab.abuse_confidence_score }} / 100<br>
+          Reports: {{ ab.total_reports }}<br>
+          Country: {{ ab.country_code }}<br>
+          ISP: {{ ab.isp }}<br>
+          Usage: {{ ab.usage_type }}
+          {% elif ab.error %}
+          <span class="text-danger">{{ ab.error }}</span>
+          {% else %}
+          {{ ab.info or "No data" }}
+          {% endif %}
+        </td>
+      </tr>
+      {% endfor %}
+    </tbody>
+  </table>
+  {% else %}
+  <p class="text-muted">No IPs found.</p>
+  {% endif %}
+
+  <h4>Attachments (hashed)</h4>
+  {% if result.parsed.attachments %}
+  <table class="table table-sm table-striped">
+    <thead>
+      <tr>
+        <th>Filename</th>
+        <th>Content-Type</th>
+        <th>Size (bytes)</th>
+        <th>SHA256</th>
+      </tr>
+    </thead>
+    <tbody>
+      {% for att in result.parsed.attachments %}
+      <tr>
+        <td>{{ att.filename }}</td>
+        <td>{{ att.content_type }}</td>
+        <td>{{ att.size }}</td>
+        <td><code>{{ att.sha256 }}</code></td>
+      </tr>
+      {% endfor %}
+    </tbody>
+  </table>
+  {% else %}
+  <p class="text-muted">No attachments found.</p>
+  {% endif %}
+  
+  <ul class="nav nav-tabs" role="tablist">
+  <li class="nav-item">
+    <button class="nav-link active" data-bs-toggle="tab" data-bs-target="#text">
+      Text
+    </button>
+  </li>
+  <li class="nav-item">
+    <button class="nav-link" data-bs-toggle="tab" data-bs-target="#html-raw">
+      HTML Source
+    </button>
+  </li>
+  <li class="nav-item">
+    <button class="nav-link" data-bs-toggle="tab" data-bs-target="#html-rendered">
+      HTML Rendered
+    </button>
+  </li>
+</ul>
+
+<div class="tab-content mt-3">
+  <div class="tab-pane fade show active" id="text">
+    <pre style="white-space: pre-wrap;">{{ result.parsed.body }}</pre>
+  </div>
+
+  <div class="tab-pane fade" id="html-raw">
+    <pre style="white-space: pre-wrap;">
+{{ result.parsed.body_html | e }}
+    </pre>
+  </div>
+
+  <div class="tab-pane fade" id="html-rendered">
+    <div style="border:1px solid #ccc; padding:10px;">
+      {{ result.parsed.body_html | safe }}
+    </div>
+  </div>
+</div>
+
+
+
+</pre>
+  {% endif %} -->

@@ -1,0 +1,61 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>URL Scan Result</h2>
+
+<h5>Input URL</h5>
+<p><code>{{ input_url }}</code></p>
+
+<h5>HTTP Resolution</h5>
+{% if basic.ok %}
+  <ul class="list-group mb-3">
+    <li class="list-group-item bg-dark text-light"><strong>Final URL:</strong> {{ basic.final_url }}</li>
+    <li class="list-group-item bg-dark text-light"><strong>Title:</strong> {{ basic.title }}</li>
+    <li class="list-group-item bg-dark text-light"><strong>HTTP Status:</strong> {{ basic.http_status }}</li>
+  </ul>
+{% else %}
+  <div class="alert alert-warning">Failed to resolve URL: {{ basic.error }}</div>
+{% endif %}
+
+<h5>Local Heuristic Risk</h5>
+{% if local_risk %}
+  <div class="mb-3">
+    <span class="badge bg-info">Risk Score: {{ local_risk.risk_score }}</span>
+    <span class="badge 
+      {% if local_risk.risk_level == 'High' %}bg-danger
+      {% elif local_risk.risk_level == 'Medium' %}bg-warning text-dark
+      {% else %}bg-success{% endif %}">
+      {{ local_risk.risk_level }} Risk
+    </span>
+  </div>
+  <ul class="list-group mb-3">
+    {% for r in local_risk.reasons %}
+      <li class="list-group-item bg-dark text-light">{{ r }}</li>
+    {% else %}
+      <li class="list-group-item bg-dark text-light">No obvious red flags from local heuristics.</li>
+    {% endfor %}
+  </ul>
+{% else %}
+  <p>No local risk evaluation.</p>
+{% endif %}
+
+<h5>urlscan.io Result</h5>
+{% if urlscan.error %}
+  <div class="alert alert-warning">{{ urlscan.error }}</div>
+{% else %}
+  <ul class="list-group mb-3">
+    <li class="list-group-item bg-dark text-light"><strong>Page URL:</strong> {{ urlscan.page_url }}</li>
+    <li class="list-group-item bg-dark text-light"><strong>Risk Level:</strong> {{ urlscan.risk_level }}</li>
+    <li class="list-group-item bg-dark text-light">
+      <strong>Verdicts:</strong> {{ urlscan.verdicts }}
+    </li>
+    <li class="list-group-item bg-dark text-light">
+      <strong>Result JSON:</strong> <a href="{{ urlscan.result_url }}" target="_blank">Open urlscan report</a>
+    </li>
+  </ul>
+
+  {% if urlscan.screenshot %}
+    <h5>Screenshot</h5>
+    <img src="{{ urlscan.screenshot }}" alt="Screenshot" class="img-fluid border border-light">
+  {% endif %}
+{% endif %}
+{% endblock %}

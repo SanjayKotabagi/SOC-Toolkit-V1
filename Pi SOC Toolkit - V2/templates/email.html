@@ -1,0 +1,241 @@
+{% extends "base.html" %}
+{% block content %}
+
+
+{% if result %}
+<div style="width:100%; margin: 0%; padding:16px 24px;">
+  <h3>Email Investigation Results</h3>
+  <br>
+<h3><b>Subject:</b> {{ result.parsed.meta.subject }}</h3>
+<div class="phish-container">
+  <!-- ================= LEFT PANEL ================= -->
+  <div class="panel">
+
+    <!-- LEFT TABS -->
+    <div class="tabs">
+      <button class="active" onclick="switchTab('left-tab','l-details',this)">Details</button>
+      <button onclick="switchTab('left-tab','l-auth',this)">Authentication</button>
+      <button onclick="switchTab('left-tab','l-ips',this)">IP's</button>
+      <button onclick="switchTab('left-tab','l-urls',this)">URLs</button>
+      <button onclick="switchTab('left-tab','l-attach',this)">Attachments</button>
+      <button onclick="switchTab('left-tab','l-trans',this)">Transmission</button>
+      <button onclick="switchTab('left-tab','l-xhdr',this)">X-Headers</button>
+    </div>
+
+    <!-- LEFT CONTENT -->
+    <div id="l-details" class="left-tab tab-content active">
+      <div class="detail-row">
+  <div class="detail-label">From</div>
+  <div class="detail-value">{{ result.parsed.meta.from }}</div>
+</div>
+
+<div class="detail-row">
+  <div class="detail-label">To</div>
+  <div class="detail-value">{{ result.parsed.meta.to }}</div>
+</div>
+
+<div class="detail-row">
+  <div class="detail-label">Subject</div>
+  <div class="detail-value">{{ result.parsed.meta.subject }}</div>
+</div>
+
+<div class="detail-row">
+  <div class="detail-label">Date</div>
+  <div class="detail-value">{{ result.parsed.meta.date }}</div>
+</div>
+
+<div class="detail-row">
+  <div class="detail-label">Message-ID</div>
+  <div class="detail-value">{{ result.parsed.meta.message_id or "None" }}</div>
+</div>
+
+<hr>
+
+  <div class="detail-row">
+    <div class="detail-label">Phishing Score</div>
+    <div class="detail-value">
+      <b>{{ result.phishing.score }}/100</b>
+    </div>
+  </div>
+
+  {% if result.phishing.reasons %}
+    <ul style="margin-top:8px">
+      {% for r in result.phishing.reasons %}
+        <li>{{ r }}</li>
+      {% endfor %}
+    </ul>
+  {% endif %}
+
+    </div>
+
+<div id="l-ips" class="left-tab tab-content">
+
+{% if result.parsed.ips %}
+    {% for ip in result.parsed.ips %}
+      <div class="detail-row">
+        <div class="detail-label">IP</div>
+        <div class="detail-value">{{ ip }}</div>
+      </div>
+
+      {% set vt = result.ip_reputations[ip] %}
+      {% if vt.stats %}
+        <div class="detail-row">
+          <div class="detail-label">VT Malicious</div>
+          <div class="detail-value">{{ vt.stats.malicious or 0 }}</div>
+        </div>
+        <div class="detail-row">
+          <div class="detail-label">VT Suspicious</div>
+          <div class="detail-value">{{ vt.stats.suspicious or 0 }}</div>
+        </div>
+      {% endif %}
+
+      {% set ab = result.abuseipdb[ip] %}
+      {% if ab.abuse_confidence_score is not none %}
+        <div class="detail-row">
+          <div class="detail-label">Abuse Score</div>
+          <div class="detail-value">{{ ab.abuse_confidence_score or 0 }}/100</div>
+        </div>
+      {% endif %}
+
+      <hr>
+    {% endfor %}
+  {% else %}
+    <p>No IPs found</p>
+  {% endif %}
+
+</div>
+
+    <div id="l-auth" class="left-tab tab-content">
+      <div class="detail-row">
+  <div class="detail-label">SPF</div>
+  <div class="detail-value">{{ result.parsed.auth.spf or "N/A" }}</div>
+</div>
+<div class="detail-row">
+  <div class="detail-label">DKIM</div>
+  <div class="detail-value">{{ result.parsed.auth.dkim or "N/A" }}</div>
+</div>
+<div class="detail-row">
+  <div class="detail-label">DMARC</div>
+  <div class="detail-value">{{ result.parsed.auth.dmarc or "N/A" }}</div>
+</div>
+
+    </div>
+
+    <div id="l-urls" class="left-tab tab-content">
+      {% for u in result.parsed.urls %}
+      <div class="detail-row">
+      <div class="detail-label">URL</div>
+        <div class="detail-value"><code>{{ u }}</code></div></div>
+      {% else %}
+        <p>No URLs found</p>
+      {% endfor %}
+    </div>
+
+    <div id="l-attach" class="left-tab tab-content">
+  {% if result.parsed.attachments %}
+    {% for a in result.parsed.attachments %}
+      <div class="detail-row">
+        <div class="detail-label">Filename</div>
+        <div class="detail-value">{{ a.filename }}</div>
+      </div>
+      <div class="detail-row">
+        <div class="detail-label">SHA256</div>
+        <div class="detail-value"><code>{{ a.sha256 }}</code></div>
+      </div>
+      <hr>
+    {% endfor %}
+  {% else %}
+    <p>No attachments</p>
+  {% endif %}
+</div>
+
+
+    <div id="l-trans" class="left-tab tab-content">
+      {% for a,b in result.parsed.headers.items() %}
+      <div class="detail-row">
+      <div class="detail-label">{{ a }}</div>
+        <div>{{ b }}</code></div></div>
+      {% else %}
+        <p>No attachments</p>
+      {% endfor %}
+      <!-- <pre>{{ result.parsed.headers }}</pre> -->
+    </div>
+
+    <div id="l-xhdr" class="left-tab tab-content">
+      {% for k,v in result.parsed.headers.items() %}
+        {% if k.lower().startswith("x-") %}
+          <div class="detail-row">
+      <div class="detail-label">{{ k }}</div>
+        <div>{{ v }}</code></div></div>
+        {% endif %}
+      {% endfor %}
+    </div>
+
+  </div>
+
+  <!-- ================= RIGHT PANEL ================= -->
+  <div class="panel">
+
+    <!-- RIGHT TABS -->
+    <div class="tabs">
+      <button class="active" onclick="switchTab('right-tab','r-render',this)">Rendered</button>
+      <button onclick="switchTab('right-tab','r-html',this)">HTML</button>
+      <button onclick="switchTab('right-tab','r-text',this)">Plaintext</button>
+      <button onclick="switchTab('right-tab','r-src',this)">Source</button>
+    </div>
+
+    <!-- RIGHT CONTENT -->
+    <div id="r-render" class="right-tab tab-content active">
+      {{ result.parsed.body_html | safe }}
+    </div>
+
+    <div id="r-html" class="right-tab tab-content">
+      <pre>{{ result.parsed.body_html | e }}</pre>
+    </div>
+
+    <div id="r-text" class="right-tab tab-content">
+      <pre>{{ result.parsed.body }}</pre>
+    </div>
+
+    <div id="r-src" class="right-tab tab-content">
+      <pre>{{ result.raw_email | e }}</pre>
+    </div>
+
+  </div>
+</div>
+
+</div>
+{% endif %}
+
+{% if not result %}
+<div style="width:100%; padding:16px 24px;">
+  <h2>Email Investigation</h2>
+  <p class="text-muted">Paste raw email or upload a .eml file.</p>
+  <form method="POST" enctype="multipart/form-data" class="mb-4">
+    <div class="mb-3">
+      <label class="form-label">Mode</label>
+      <select name="mode" class="form-select">
+        <option value="raw">Paste raw email</option>
+        <option value="file">Upload .eml file</option>
+      </select>
+    </div>
+
+    <div class="mb-3">
+      <label class="form-label">Raw email data</label>
+      <textarea name="raw_email" class="form-control" rows="8"
+        placeholder="Paste full raw email including headers here..."></textarea>
+      <div class="form-text">Ignored if you choose the .eml upload mode.</div>
+    </div>
+
+    <div class="mb-3">
+      <label class="form-label">.eml file</label>
+      <input type="file" name="eml_file" accept=".eml" class="form-control">
+    </div>
+
+    <button class="btn btn-primary" type="submit">Analyze Email</button>
+  </form>
+</div>
+{% endif %}
+
+
+{% endblock %}

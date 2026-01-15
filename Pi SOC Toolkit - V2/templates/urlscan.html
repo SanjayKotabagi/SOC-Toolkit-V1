@@ -1,0 +1,142 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="container mt-4">
+  <h1 class="mb-3">URL Scan & Redirect Check</h1>
+  <p class="text-muted">
+    Check redirect chain, urlscan.io verdicts, and screenshot of the landing page.
+  </p>
+
+  <!-- Form -->
+  <form method="POST" class="mb-4">
+    <div class="input-group">
+      <input
+        type="text"
+        name="url"
+        class="form-control"
+        placeholder="https://example.com/suspicious"
+        required
+      />
+      <button class="btn btn-primary" type="submit">Scan</button>
+    </div>
+  </form>
+
+  {% if error %}
+    <div class="alert alert-danger">{{ error }}</div>
+  {% endif %}
+
+  {% if result %}
+    <hr>
+
+    <!-- Basic info -->
+    <h4>Input URL</h4>
+    <p><code>{{ result.input_url }}</code></p>
+
+    <!-- Redirect chain -->
+    {% if result.redirects %}
+      <h4>Redirect chain</h4>
+      <div class="table-responsive">
+        <table class="table table-sm table-bordered">
+          <thead>
+            <tr>
+              <th>#</th>
+              <th>URL</th>
+              <th>Status</th>
+              <th>Error</th>
+            </tr>
+          </thead>
+          <tbody>
+            {% for hop in result.redirects %}
+              <tr>
+                <td>{{ loop.index }}</td>
+                <td style="max-width: 450px; word-wrap: break-word;">
+                  <code>{{ hop.url }}</code>
+                </td>
+                <td>{{ hop.status }}</td>
+                <td>{{ hop.error or "" }}</td>
+              </tr>
+            {% endfor %}
+          </tbody>
+        </table>
+      </div>
+    {% endif %}
+
+    <!-- urlscan.io details -->
+    {% set us = result.urlscan %}
+    <h4 class="mt-4">urlscan.io Result</h4>
+
+    {% if us.error %}
+      <div class="alert alert-warning">
+        {{ us.error }}
+        {% if us.result_url %}
+          <br>
+          You can still view the scan here:
+          <a href="{{ us.result_url }}" target="_blank">{{ us.result_url }}</a>
+        {% endif %}
+      </div>
+    {% else %}
+      <!-- Links -->
+      <p>
+        Result page:
+        <a href="{{ us.result_url }}" target="_blank">{{ us.result_url }}</a>
+      </p>
+
+      <!-- Screenshot -->
+      {% if us.screenshot_url %}
+        <h5>Screenshot</h5>
+        <div class="text-center mb-3">
+          <img src="{{ us.screenshot_url }}" alt="URL Screenshot" class="img-fluid border rounded">
+        </div>
+      {% endif %}
+
+      <!-- Page info -->
+      <h5>Page Info</h5>
+      <ul>
+        <li><strong>Final URL:</strong> <code>{{ us.page.url }}</code></li>
+        <li><strong>Domain:</strong> {{ us.page.domain }}</li>
+        <li><strong>IP:</strong> {{ us.page.ip }}</li>
+        <li><strong>ASN:</strong> {{ us.page.asn }} ({{ us.page.asnname }})</li>
+        <li><strong>Country:</strong> {{ us.page.country }}</li>
+        <li><strong>Server:</strong> {{ us.page.server }}</li>
+      </ul>
+
+      <!-- Verdict -->
+      <h5>Risk / Verdict</h5>
+      <ul>
+        <li><strong>Score:</strong> {{ us.overall_verdict.score }}</li>
+        <li><strong>Malicious:</strong>
+          {% if us.overall_verdict.malicious %}
+            <span class="badge bg-danger">Yes</span>
+          {% else %}
+            <span class="badge bg-success">No</span>
+          {% endif %}
+        </li>
+        <li><strong>Tags:</strong>
+          {% if us.overall_verdict.tags %}
+            {{ us.overall_verdict.tags | join(", ") }}
+          {% else %}
+            -
+          {% endif %}
+        </li>
+      </ul>
+
+      <!-- Interesting IOCs -->
+      <h5>Extracted IOCs (from urlscan.io lists)</h5>
+
+      {% if us.lists.domains %}
+        <h6>Domains</h6>
+        <pre class="small">{{ us.lists.domains | join("\n") }}</pre>
+      {% endif %}
+
+      {% if us.lists.ips %}
+        <h6>IPs</h6>
+        <pre class="small">{{ us.lists.ips | join("\n") }}</pre>
+      {% endif %}
+
+      {% if us.lists.urls %}
+        <h6>URLs</h6>
+        <pre class="small">{{ us.lists.urls | join("\n") }}</pre>
+      {% endif %}
+    {% endif %}
+  {% endif %}
+</div>
+{% endblock %}
